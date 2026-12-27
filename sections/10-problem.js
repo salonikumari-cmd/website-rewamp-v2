@@ -8,7 +8,7 @@ export function renderProblemSection($) {
       <div>
         <h2 class="pch">You hired an SDR.<br /><em>Now you manage an SDR.</em></h2><p class="pcsub">Your SDRs spend mornings building lists and afternoons chasing replies. You spend Friday explaining why the number is short.</p>
       </div>
-      <a class="pcmore" href="#book">Book a call <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+      <a class="pcmore" href="#book">Book a call <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
     </div>
     <div class="pcrow" onMouseEnter=${$('pcIn')} onMouseLeave=${$('pcOut')} onClick=${$('stopPc')}><i class="fcur ${$('cuPcC')}" style="left: ${$('cuPcX')}px; top: ${$('cuPcY')}px" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 3l14 7.5-6.2 1.6L10 18z" fill="#141414" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><b></b></i>
       ${($('pcards') || []).map((c) => html`

@@ -16,7 +16,7 @@ export function renderHeroSection($) {
         <a class="hdr-link" href="#founders">About</a>
       </div>
       <button type="button" class="nav-burger" onClick=${$('mobOpen')} aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-      <a class="btn" href="#book" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 12px; color: #fff; font-size:15px; font-weight: 600">Book a call <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+      <a class="btn" href="#book" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px; border-radius: 0; color: #16191D; font-size: 12.5px; font-weight: 500">Book a call <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
     </div>
   </nav>
   <div style="position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; margin-top: 110px; padding: 0 24px">
