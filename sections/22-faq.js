@@ -2,7 +2,7 @@
 import { html } from '../scripts/runtime.js';
 
 export function renderFaqSection($) {
-  return html`<section id="faq" class="fq"><div class="chap"><b>12</b><span>FAQ</span><i></i></div>
+  return html`<section id="faq" class="fq"><div class="chap"><b>10</b><span>FAQ</span><i></i></div>
   <h2 class="fqtitle">Things people ask us once they trust us a bit</h2>
   <div class="fqgrid">
     <div class="fqcard">

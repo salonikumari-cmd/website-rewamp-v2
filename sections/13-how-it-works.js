@@ -1,106 +1,34 @@
-/* Chapter 04 — How It Works (#how) */
+/* Chapter 04 ? How It Works (#how) */
 import { html } from '../scripts/runtime.js';
 
 export function renderHowItWorksSection($) {
   return html`<section id="how" class="ks ${$('ksSeen')}" ref=${$('setHw')}><div class="chap"><b>04</b><span>How it works</span><i></i></div>
-  <div class="kshead"><h2>You do the first step and the last one. <em>We run everything in between.</em></h2><p class="lead">Five stages executed by our 14-agent orchestration engine and senior GTM strategists. Click any stage to inspect.</p></div>
+  <div class="kshead"><h2>You do the first step and the last one. <em>We run everything in between.</em></h2><p class="lead">Five steps from your brief to a booked meeting. They play in order; click one to jump.</p></div>
   <div class="ksgrid" onMouseEnter=${$('hwIn')} onMouseLeave=${$('hwOut')} onClick=${$('stopKs')}><i class="fcur ${$('cuKsC')}" style="left: ${$('cuKsX')}px; top: ${$('cuKsY')}px" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24"><path d="M5 3l14 7.5-6.2 1.6L10 18z" fill="#141414" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg><b></b></i>
     <div class="ksnav" role="tablist"><button type="button" role="tab" class="ksn ${$('ksn0')}" onClick=${$('ksg0')}><span>Account targeting</span><i><b style="width:${$('ksw0')}%"></b></i></button><button type="button" role="tab" class="ksn ${$('ksn1')}" onClick=${$('ksg1')}><span>Buying signals</span><i><b style="width:${$('ksw1')}%"></b></i></button><button type="button" role="tab" class="ksn ${$('ksn2')}" onClick=${$('ksg2')}><span>Personal outreach</span><i><b style="width:${$('ksw2')}%"></b></i></button><button type="button" role="tab" class="ksn ${$('ksn3')}" onClick=${$('ksg3')}><span>Follow-ups</span><i><b style="width:${$('ksw3')}%"></b></i></button><button type="button" role="tab" class="ksn ${$('ksn4')}" onClick=${$('ksg4')}><span>Booked meetings</span><i><b style="width:${$('ksw4')}%"></b></i></button></div>
-    <div class="ksbody ${$('ksSt')}">
-      <div class="ksblk ${$('ksb0')}">
-        <h3>Account targeting</h3>
-        <p class="kssub">Tell us about the customer you wish you had ten of.</p>
-        <p class="ksdesc"><span class="rvw"><span class="rv">Our multi-agent graph cross-indexes your closed-won patterns against multi-source firmographics and off-database footprints. You sign off on the list before anyone is contacted.</span></span></p>
-        <div class="ksdia k0">
-          <div class="kschips"><span style="--d:0.0s">Win-Pattern Graph</span><span style="--d:0.08s">Off-DB Footprints</span><span style="--d:0.16s">Waterfall Verification</span><span style="--d:0.24s">Stack Telemetry</span></div>
-          <svg class="kslines" viewBox="0 0 500 60" preserveAspectRatio="none" aria-hidden="true"><path d="M62.5 0V30H250V60" pathLength="1"/><path d="M187.5 0V30H250V60" pathLength="1"/><path d="M312.5 0V30H250V60" pathLength="1"/><path d="M437.5 0V30H250V60" pathLength="1"/></svg>
-          <div class="kshub"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FB4F14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></div>
-          <i class="ksstem"></i>
-          <div class="kscard">
-            <div class="kscardh"><b>Scored Target Universe</b><span class="kspill">Core Graph · <em class="kblur" style="font-style:normal">w:0.94</em></span></div>
-            <div class="kstbl">
-              <div class="ksth"><span>Account</span><span>Vertical &amp; Scale</span><span>Fit</span></div>
-              <div class="kstr ksf" style="--d:0.0s"><span><i class="ksav a1">A</i>Aegis FinTech</span><span>Regulated FinTech, 240</span><span class="ksfit">95</span></div>
-              <div class="kstr ksf" style="--d:0.32s"><span><i class="ksav a2">V</i>Vanguard Security</span><span>Cloud InfoSec, 380</span><span class="ksfit">92</span></div>
-              <div class="kstr ksf" style="--d:0.64s"><span><i class="ksav a3">M</i>MedCore Clinics</span><span>28-Clinic Group, UAE</span><span class="ksfit">89</span></div>
-              <div class="kstr ksf ksx" style="--d:0.96s"><span><i class="ksav a4">R</i>Relay Studio</span><span>SMB Agency, 35</span><span class="ksfit lo">Filtered</span></div>
-            </div>
-            <div class="kscta"><span>1,240 verified decision-makers mapped</span><b class="ksbtn">Client Sign-Off</b></div>
-          </div>
-          <div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Universe locked</b><span>1,240 verified accounts queued for signal monitoring</span></div></div>
-        </div>
-      </div>
-
-      <div class="ksblk ${$('ksb1')}">
-        <h3>Buying signals</h3>
-        <p class="kssub">We reach buyers the week the pain becomes urgent.</p>
-        <p class="ksdesc"><span class="rvw"><span class="rv">Specialized sub-agents continuously monitor executive posts, compliance milestones, regional expansions, and hiring spikes—scoring live timing before a single touch goes out.</span></span></p>
-        <div class="ksdia k1">
-          <div class="kstype"><span class="kstl">Signal Layer:</span><span class="kst on">Expansion &amp; Funding</span><span class="kst">Hiring Spikes</span><span class="kst">Social Commentary</span><span class="kst">Exec Moves</span></div>
-          <p class="kslab">SuprGTM Signal Tensor · <span class="kblur">vec#884-α</span></p>
-          <div class="kscard kssig"><span class="ksscore">95</span><div class="kssh"><i class="ksav a1">A</i><div><b>Aegis FinTech closed $32M Series B + 6 AE roles live</b><span>Multi-signal match · 2 hours ago</span></div></div>
-            <p class="ksf" style="--d:0.0s">Aegis opened 6 enterprise AE roles and appointed a new VP of Sales last month—revenue headcount is scaling faster than outbound pipeline coverage.</p>
-            <p class="ksnext ksf" style="--d:0.32s"><b>Operator Directive</b>Engage Elena Rostova, VP Sales, this week—anchor on Day-1 calendar coverage for incoming AEs.</p>
-          </div>
-          <p class="kslab">Internal Operator Pod</p>
-          <div class="kscard ksslack"><span class="ksslogo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FB4F14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></span><div><b>SuprGTM Orchestrator <em>INTERNAL</em> <span>9:14 AM</span></b><p>High-intent convergence on <strong>Aegis FinTech</strong> (score 95 · <span class="kblur">τ=0.91</span>). 1:1 draft queued for GTM Strategist sign-off.</p></div></div>
-          <div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Timing verified</b><span>Routed to GTM Strategist for human QA</span></div></div>
-        </div>
-      </div>
-
-      <div class="ksblk ${$('ksb2')}">
-        <h3>Personal outreach</h3>
-        <p class="kssub">You approve the voice before your market ever reads a word.</p>
-        <p class="ksdesc"><span class="rvw"><span class="rv">Every email and LinkedIn touch is written 1-to-1 around a verified trigger in your brand voice, then inspected by a senior GTM strategist before dispatch.</span></span></p>
-        <div class="ksdia k2">
-          <div class="kschips"><span style="--d:0.0s">Live Signal Context</span><span style="--d:0.08s">Social Footprint</span><span style="--d:0.16s">Vertical Proof</span><span style="--d:0.24s">Brand Voice Guard</span></div>
-          <svg class="kslines" viewBox="0 0 500 60" preserveAspectRatio="none" aria-hidden="true"><path d="M62.5 0V30H250V60" pathLength="1"/><path d="M187.5 0V30H250V60" pathLength="1"/><path d="M312.5 0V30H250V60" pathLength="1"/><path d="M437.5 0V30H250V60" pathLength="1"/></svg>
-          <div class="kshub"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FB4F14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></div>
-          <i class="ksstem"></i>
-          <div class="kscard ksmail">
-            <div class="kschan"><span class="on">Email</span><span>LinkedIn</span><span>Phone</span></div>
-            <div class="ksmh"><span>To</span><b>Elena Rostova · VP Sales, Aegis FinTech</b></div>
-            <div class="ksmh"><span>Subject</span><b>Pipeline coverage for the 6 incoming AEs</b></div>
-            <div class="ksmb"><p class="ksf" style="--d:0.0s">Hi Elena — congrats on the Series B.</p><p class="ksf" style="--d:0.32s">Bringing on six enterprise AEs usually means a quarter of cold list-building before they close revenue. We put 5-point vetted buyer calls straight onto new reps' calendars from week one.</p><p class="ksf" style="--d:0.64s">Worth 20 minutes next week?</p></div>
-            <div class="kscta"><span class="ksrev">✓ QA Approved by Senior GTM Strategist</span><b class="ksbtn">Dispatch</b></div>
-          </div>
-          <div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Dispatched via isolated warm domain</b><span>Dynamic deliverability guardrails active</span></div></div>
-        </div>
-      </div>
-
-      <div class="ksblk ${$('ksb3')}">
-        <h3>Follow-ups</h3>
-        <p class="kssub">Experienced GTM operators handle every reply and objection.</p>
-        <p class="ksdesc"><span class="rvw"><span class="rv">Replies across email, LinkedIn, and phone converge in one operator console. Nuanced questions, timing deferrals, and referrals get a thoughtful human response within hours.</span></span></p>
-        <div class="ksdia k3">
-          <div class="kscard ksthr"><div class="kssh"><i class="ksav a1">ER</i><div><b>Elena Rostova · VP Sales</b><span>Replied on LinkedIn · 9:42 AM</span></div></div><p>Relevant timing. How do you structure engagements, and how quickly can campaigns go live?</p></div>
-          <div class="ksdrop"><i></i></div>
-          <div class="kscard kssug"><p class="kssugl">Operator Response <span>Multi-Agent Context + Human QA</span></p><p class="ksf" style="--d:0.0s">We scope monthly volume around your target ACV on a 20-minute working session—and campaigns launch within 5 to 7 days on dedicated domains.</p><p class="ksf" style="--d:0.32s">Does Thursday at 3:00 PM work for a quick walkthrough?</p><div class="kscta"><span>Authority: Budget Owner · Intent: High</span><b class="ksbtn">Confirm &amp; Send</b></div></div>
-          <div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Human-verified reply sent</b><span> Calendar slot locked within 90 minutes</span></div></div>
-        </div>
-      </div>
-
-      <div class="ksblk ${$('ksb4')}">
-        <h3>Booked meetings</h3>
-        <p class="kssub">Confirmed on your calendar—with a 5-point Pre-Call Brief attached.</p>
-        <p class="ksdesc"><span class="rvw"><span class="rv">Your closer walks in knowing the exact signal, authority, and pain point—and your post-call feedback continuously sharpens our campaign memory.</span></span></p>
-        <div class="ksdia k4">
-          <div class="kschips"><span style="--d:0.0s">Thread Context</span><span style="--d:0.08s">Deep Account Dossier</span><span style="--d:0.16s">5-Point Gate</span><span style="--d:0.24s">Calendar + CRM Sync</span></div>
-          <svg class="kslines" viewBox="0 0 500 60" preserveAspectRatio="none" aria-hidden="true"><path d="M62.5 0V30H250V60" pathLength="1"/><path d="M187.5 0V30H250V60" pathLength="1"/><path d="M312.5 0V30H250V60" pathLength="1"/><path d="M437.5 0V30H250V60" pathLength="1"/></svg>
-          <div class="kshub"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FB4F14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></div>
-          <i class="ksstem"></i>
-          <div class="kscard ksrec">
-            <div class="kscardh"><div class="kssh"><i class="ksav a1">A</i><div><span>Calendar Handoff</span><b>Aegis FinTech · Discovery Call</b></div></div></div>
-            <div class="ksstage"><span class="d">✓</span><span class="c">5/5 Vetted</span><span>Discovery</span><span>Closing</span></div>
-            <div class="ksfld ksf" style="--d:0.0s"><span>Decision-Maker</span><b>Elena Rostova, VP Sales (Budget Owner)</b></div>
-            <div class="ksfld ksf" style="--d:0.32s"><span>Scheduled</span><b>Thu, 3:00 PM · Google Meet (Confirmed)</b></div>
-            <div class="ksfld ksf" style="--d:0.64s"><span>Quality Gate</span><b class="g">5 of 5 checks passed</b></div>
-            <div class="ksfld ksf" style="--d:0.96s"><span>AE Brief</span><b>Scaling 6 enterprise AEs post-Series B; wants managed pipeline live before reps finish onboarding.</b></div>
-          </div>
-          <div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>On your AE's calendar</b><span>5-Point Pre-Call Brief synced to Calendar &amp; CRM</span></div></div>
-        </div>
-      </div>
-    </div>
+    <div class="ksbody ${$('ksSt')}"><div class="ksblk ${$('ksb0')}"><h3>Account targeting</h3><p class="kssub">Tell us about the customer you wish you had ten of.</p><p class="ksdesc"><span class="rvw"><i class="rcur" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 3l14 7.5-6.2 1.6L10 18z" fill="#141414" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></i><span class="rvh" aria-hidden="true"><i>+</i>Hover to read how it works</span><span class="rv">We turn your answer into a scored account list from your closed-won deals and CRM. You approve it before anyone is contacted.</span></span></p><div class="ksdia k0"><div class="kschips"><span style="--d:0.0s">Closed-won deals</span><span style="--d:0.08s">CRM history</span><span style="--d:0.16s">Firmographics</span><span style="--d:0.24s">Tech stack</span></div><svg class="kslines" viewBox="0 0 500 60" preserveAspectRatio="none" aria-hidden="true"><path d="M62.5 0V30H250V60" pathLength="1"/><path d="M187.5 0V30H250V60" pathLength="1"/><path d="M312.5 0V30H250V60" pathLength="1"/><path d="M437.5 0V30H250V60" pathLength="1"/></svg><div class="kshub"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FB4F14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></div><i class="ksstem"></i><div class="kscard"><div class="kscardh"><b>Target accounts</b><span class="kspill">ICP v2</span></div>
+<div class="kstbl"><div class="ksth"><span>Account</span><span>Segment</span><span>Fit</span></div>
+<div class="kstr ksf" style="--d:0.0s"><span><i class="ksav a1">H</i>Halcyon Pay</span><span>Fintech, 180</span><span class="ksfit">94</span></div>
+<div class="kstr ksf" style="--d:0.32s"><span><i class="ksav a2">N</i>Northstar</span><span>SaaS, 320</span><span class="ksfit">91</span></div>
+<div class="kstr ksf" style="--d:0.64s"><span><i class="ksav a3">K</i>Kestrel Systems</span><span>HR tech, 140</span><span class="ksfit">88</span></div>
+<div class="kstr ksf ksx" style="--d:0.96s"><span><i class="ksav a4">B</i>Brightwave</span><span>Agency, 60</span><span class="ksfit lo">Excluded</span></div></div>
+<div class="kscta"><span>1,240 accounts match</span><b class="ksbtn">Approve list</b></div></div><div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>List approved</b><span>1,240 accounts ready for outreach</span></div></div></div></div><div class="ksblk ${$('ksb1')}"><h3>Buying signals</h3><p class="kssub">We look for people who have that problem now.</p><p class="ksdesc"><span class="rvw"><i class="rcur" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 3l14 7.5-6.2 1.6L10 18z" fill="#141414" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></i><span class="rvh" aria-hidden="true"><i>+</i>Hover to read how it works</span><span class="rv">Funding, hiring and leadership moves are checked daily, so your SDRs stop guessing who to call this week.</span></span></p><div class="ksdia k1"><div class="kstype"><span class="kstl">Type:</span><span class="kst on">Funding</span><span class="kst">Hiring</span><span class="kst">Leadership</span><span class="kst">Website visit</span></div>
+<p class="kslab">SuprGTM</p>
+<div class="kscard kssig"><span class="ksscore">92</span><div class="kssh"><i class="ksav a1">H</i><div><b>Halcyon Pay raised a $32M Series B</b><span>Funding, 2 hours ago</span></div></div>
+<p class="ksf" style="--d:0.0s">Halcyon is hiring 6 account executives, and its CRO joined from Stripe in March. The sales team is growing faster than its pipeline.</p>
+<p class="ksnext ksf" style="--d:0.32s"><b>Suggested next step</b>Reach Maya Chen, VP Sales, this week. Lead with the raise and the AE hiring push.</p></div>
+<p class="kslab">Slack</p>
+<div class="kscard ksslack"><span class="ksslogo"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FB4F14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></span><div><b>SuprGTM Signals <em>APP</em> <span>9:14 AM</span></b><p>New high-intent signal: <strong>Halcyon Pay</strong> (fit 94). Sequence drafted and waiting for SDR review.</p></div></div><div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Signal scored</b><span>Added to this week's outreach</span></div></div></div></div><div class="ksblk ${$('ksb2')}"><h3>Personal outreach</h3><p class="kssub">You read the message before your market does.</p><p class="ksdesc"><span class="rvw"><i class="rcur" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 3l14 7.5-6.2 1.6L10 18z" fill="#141414" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></i><span class="rvh" aria-hidden="true"><i>+</i>Hover to read how it works</span><span class="rv">Every email and LinkedIn message is written for one buyer, in your voice, and checked by an SDR. When a call works better, we call.</span></span></p><div class="ksdia k2"><div class="kschips"><span style="--d:0.0s">Buying signal</span><span style="--d:0.08s">Contact profile</span><span style="--d:0.16s">Case studies</span><span style="--d:0.24s">Your brand voice</span></div><svg class="kslines" viewBox="0 0 500 60" preserveAspectRatio="none" aria-hidden="true"><path d="M62.5 0V30H250V60" pathLength="1"/><path d="M187.5 0V30H250V60" pathLength="1"/><path d="M312.5 0V30H250V60" pathLength="1"/><path d="M437.5 0V30H250V60" pathLength="1"/></svg><div class="kshub"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FB4F14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></div><i class="ksstem"></i><div class="kscard ksmail"><div class="kschan"><span class="on">Email</span><span>LinkedIn</span><span>Call</span><span>SMS</span></div><div class="ksmh"><span>To</span><b>Maya Chen, VP Sales, Halcyon Pay</b></div><div class="ksmh"><span>Subject</span><b>Ramping 6 new AEs after the Series B</b></div>
+<div class="ksmb"><p class="ksf" style="--d:0.0s">Hi Maya, congrats on the Series B.</p><p class="ksf" style="--d:0.32s">Hiring six AEs usually means a quarter of cold prospecting before they close anything. We put qualified meetings on new reps' calendars from week one.</p><p class="ksf" style="--d:0.64s">Worth 20 minutes next week?</p></div>
+<div class="kscta"><span class="ksrev">✓ Reviewed by Arjun, your SDR</span><b class="ksbtn">Send</b></div></div><div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Sent from a warmed inbox</b><span>38 of 40 daily sends used</span></div></div></div></div><div class="ksblk ${$('ksb3')}"><h3>Follow-ups</h3><p class="kssub">A person reads every reply.</p><p class="ksdesc"><span class="rvw"><i class="rcur" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 3l14 7.5-6.2 1.6L10 18z" fill="#141414" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></i><span class="rvh" aria-hidden="true"><i>+</i>Hover to read how it works</span><span class="rv">Replies from email, LinkedIn and calls land in one thread. Objections and "try me next quarter" get a considered answer within hours.</span></span></p><div class="ksdia k3"><div class="kscard ksthr"><div class="kssh"><i class="ksav a1">M</i><div><b>Maya Chen</b><span>Replied on LinkedIn, 9:42 AM</span></div></div><p>Interesting. What does pricing look like, and how fast can this start?</p></div>
+<div class="ksdrop"><i></i></div>
+<div class="kscard kssug"><p class="kssugl">Suggested reply <span>SDR drafted</span></p><p class="ksf" style="--d:0.0s">Pricing depends on target volume, so we'd scope it on a 20-minute call. Most teams see their first qualified meetings within three weeks.</p><p class="ksf" style="--d:0.32s">Does Thursday at 3 PM work for you?</p><div class="kscta"><span>Objection: pricing, Intent: high</span><b class="ksbtn">Confirm</b></div></div><div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>Reply sent</b><span>2 hours after her email</span></div></div></div></div><div class="ksblk ${$('ksb4')}"><h3>Booked meetings</h3><p class="kssub">You get the invite, with a note on why they said yes.</p><p class="ksdesc"><span class="rvw"><i class="rcur" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 3l14 7.5-6.2 1.6L10 18z" fill="#141414" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></i><span class="rvh" aria-hidden="true"><i>+</i>Hover to read how it works</span><span class="rv">Tell us if the call was any good. It changes who we contact next.</span></span></p><div class="ksdia k4"><div class="kschips"><span style="--d:0.0s">Conversation</span><span style="--d:0.08s">Account research</span><span style="--d:0.16s">5-point check</span><span style="--d:0.24s">AE calendar</span></div><svg class="kslines" viewBox="0 0 500 60" preserveAspectRatio="none" aria-hidden="true"><path d="M62.5 0V30H250V60" pathLength="1"/><path d="M187.5 0V30H250V60" pathLength="1"/><path d="M312.5 0V30H250V60" pathLength="1"/><path d="M437.5 0V30H250V60" pathLength="1"/></svg><div class="kshub"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FB4F14" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 6 6 6-6 6M12 6l6 6-6 6"/></svg></div><i class="ksstem"></i><div class="kscard ksrec"><div class="kscardh"><div class="kssh"><i class="ksav a1">H</i><div><span>Meeting</span><b>Halcyon Pay, Discovery call</b></div></div></div>
+<div class="ksstage"><span class="d">✓</span><span class="c">Qualified</span><span>Proposal</span><span>Closed</span></div>
+<div class="ksfld ksf" style="--d:0.0s"><span>Contact</span><b>Maya Chen, VP Sales</b></div>
+<div class="ksfld ksf" style="--d:0.32s"><span>When</span><b>Thu, 3:00 PM IST, Google Meet</b></div>
+<div class="ksfld ksf" style="--d:0.64s"><span>Quality check</span><b class="g">5 of 5 passed</b></div>
+<div class="ksfld ksf" style="--d:0.96s"><span>Brief</span><b>Hiring 6 AEs after the raise. No SDR team. Wants outbound live before reps start.</b></div></div><div class="kstoast"><span class="ksok"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg></span><div><b>On Priya's calendar</b><span>Brief attached, every touch logged in your CRM</span></div></div></div></div></div>
   </div>
+
 </section>`;
 }

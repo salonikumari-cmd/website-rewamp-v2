@@ -6,7 +6,7 @@ export function renderSolutionSection($) {
   <div class="msgrid">
     <div class="msleft">
       <h2>You're not buying our platform.<br /><em>You're buying Tuesday, 3pm, with the right person.</em></h2>
-      <p class="mssub">Operated end-to-end by our GTM strategists and proprietary multi-agent engine across email, LinkedIn and phone. Zero dashboards for your team to babysit—set your team size to see the selling hours you get back.</p>
+      <p class="mssub">It all runs on our own platform: email, LinkedIn, calls and SMS in one place. Watch every touch, or never log in. Set your team size to see the selling hours you get back.</p>
     </div>
     <div class="msright">
       <div class="aectl">
