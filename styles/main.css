@@ -2161,19 +2161,23 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
 }
 
 /* ===== Comprehensive Mobile View Polish (<= 760px) ===== */
+@media (max-width:900px){
+  #top>svg{opacity:.55;-webkit-mask-image:radial-gradient(ellipse 76% 58% at 50% 54%,transparent 42%,rgba(0,0,0,.55) 78%,#000 100%);mask-image:radial-gradient(ellipse 76% 58% at 50% 54%,transparent 42%,rgba(0,0,0,.55) 78%,#000 100%)}
+}
 @media (max-width:760px){
   html,body{overflow-x:hidden}
-  section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,section.tm,section.fitx,section.tk,section.fd,section.fq,section.bk,section.fc,section.smp{padding:48px 16px!important}
+  section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,section.tm,section.fitx,section.tk,section.fd,section.fq,section.bk,section.fc,section.smp{padding:68px 18px!important}
+  .chap{margin-bottom:28px!important}
 
-  /* 1. Hero & Sticky Header on Phones */
-  #top{min-height:0!important;padding-bottom:40px!important}
-  #top>nav.up{padding:14px 16px!important;gap:10px!important}
-  #top>nav.up img{height:28px!important}
-  #top>nav.up>div{gap:8px!important}
-  #top>nav.up .btn{min-height:38px!important;padding:0 13px!important;font-size:13.5px!important;border-radius:10px!important}
-  #top>nav.up+div{margin-top:42px!important;padding:0 16px!important}
-  .h1,section h1{font-size:35px!important;line-height:1.08!important}
-  #top p.up{font-size:15.5px!important;margin-top:16px!important}
+  /* 1. Hero & Sticky Header on Phones — Open, Uncluttered Above-the-Fold Rhythm */
+  #top{min-height:490px!important;padding-bottom:84px!important}
+  #top>nav.up{padding:18px 18px!important;gap:10px!important}
+  #top>nav.up img{height:30px!important}
+  #top>nav.up>div{gap:10px!important}
+  #top>nav.up .btn{min-height:40px!important;padding:0 14px!important;font-size:13.5px!important;border-radius:11px!important}
+  #top>nav.up+div{margin-top:96px!important;padding:0 22px!important}
+  .h1,section h1{font-size:clamp(34px,8.4vw,42px)!important;line-height:1.08!important}
+  #top p.up{max-width:380px!important;font-size:15.5px!important;line-height:1.65!important;margin-top:20px!important}
   .uxhd{width:calc(100% - 20px)!important;top:8px;padding:8px 10px 8px 14px;gap:8px;border-radius:14px}
   .uxhd img{height:23px}
   .nav-burger{width:36px;height:36px}
@@ -2181,16 +2185,17 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
 
   /* 2. Headings & Subtitles */
   .pch,.wwhead h2,.msleft h2,.kshead h2,.wyxh h2,.rstop h2,.tmhead h2,.fith,.tkin h2,.skl h2,.fdleft h2,.fqtitle,.bkhead h2,.smpl h2,.fcbox h2{font-size:30px!important;line-height:1.12!important}
-  .pcsub,.mssub,.lead,.rssub,.tksub,.tmhead p,.skl>p,.fdleft>p,.bkhead p,.smpl p{font-size:15.5px!important;line-height:1.55!important}
+  .pcsub,.mssub,.lead,.rssub,.tksub,.tmhead p,.skl>p,.fdleft>p,.bkhead p,.smpl p{font-size:15.5px!important;line-height:1.58!important}
 
-  /* 3. Proof Strip — Compact 3-Up Side-by-Side [X] [Y] [N] Row on Mobile */
-  .psec{padding:4px 0 22px}
-  .pstats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;padding:0 14px!important;gap:8px!important;margin-bottom:20px!important}
-  .pstats div{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;text-align:center!important;gap:4px!important;padding:11px 6px!important;border-radius:12px!important}
+  /* 3. Proof Strip — Compact 3-Up Side-by-Side [X] [Y] [N] Row With Clean Breathing Room */
+  .psec{padding:20px 0 62px!important}
+  .pstats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;max-width:520px!important;margin:0 auto 44px!important;padding:0 18px!important;gap:10px!important}
+  .pstats div{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;text-align:center!important;gap:5px!important;padding:13px 8px!important;border-radius:14px!important}
   .pstats b{font-size:24px!important;line-height:1!important}
-  .pstats span{font-size:11.5px!important;line-height:1.25!important;margin-top:2px!important}
-  .pband{height:58px}
-  .plogo{width:136px;height:44px;font-size:13.5px}
+  .pstats span{font-size:11.5px!important;line-height:1.3!important;margin-top:2px!important}
+  .plabel{margin:0 0 22px!important}
+  .pband{height:68px!important}
+  .plogo{width:142px;height:46px;font-size:13.5px}
 
   /* 4. Problem Section Header & Mobile Tap Accordion (1 card open at a time) */
   .pchead{flex-direction:column!important;align-items:flex-start!important;gap:16px!important;margin-bottom:24px!important}
