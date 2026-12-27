@@ -2528,15 +2528,19 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .omth-main span{font-size:14px}
 }
 
-/* ===== Architectural Monospace Outline Buttons & Covered Place-Signifiers (BOOK A MEETING -> Style) ===== */
+/* ===== Architectural Monospace Rectangular Buttons & Place-Signifiers With SuprGTM 3-Tier Color Hierarchy ===== */
 :root{
   --arch-mono:ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,'Liberation Mono',monospace;
   --arch-ink:#16191D;
   --arch-bg:#F3F1EB;
+  --arch-mint:#E8F2EC;
   --arch-brand:#0B3D2E;
+  --arch-brand-mid:#165E46;
+  --arch-ember:#FB4F14;
+  --arch-ember-soft:#FFF1EB;
 }
 
-/* 1. All Primary & Secondary CTA Buttons Across the Entire Site */
+/* Base geometry & typography shared by all architectural buttons */
 #top>nav.up .btn,
 .btn,
 .uxbtn,
@@ -2566,12 +2570,9 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   padding:12px 26px!important;
   box-sizing:border-box!important;
   border-radius:0!important;
-  border:1px solid var(--arch-ink)!important;
-  background:var(--arch-bg)!important;
   box-shadow:none!important;
   -webkit-backdrop-filter:none!important;
   backdrop-filter:none!important;
-  color:var(--arch-ink)!important;
   font-family:var(--arch-mono)!important;
   font-size:12.5px!important;
   font-weight:500!important;
@@ -2582,12 +2583,74 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   transition:background .22s ease,color .22s ease,border-color .22s ease,transform .22s ease!important;
 }
 
-/* Compact inline buttons (Results case-study trigger, Sticky header CTA, Back button) */
+/* TIER 1 — Primary Brand Conversion CTAs (Rich SuprGTM Forest Emerald #0B3D2E) */
+#top>nav.up .btn,
+.btn,
+.uxbtn,
+.mob-cta,
+.smpgo,
+.rsbook,
+.cspcta,
+.fdmain,
+.gbtn,
+.bkcta{
+  background:var(--arch-brand)!important;
+  border:1px solid var(--arch-brand)!important;
+  color:#FFFFFF!important;
+}
+#top>nav.up .btn svg,
+.fdmain svg,
+.gbtn svg{
+  color:#FF8559!important;
+  transition:transform .22s ease,color .22s ease;
+}
+.uxbtn::after,
+.mob-cta::after,
+.smpgo::after,
+.rsbook::after,
+.cspcta::after,
+.bkcta::after{
+  color:#FF8559;
+}
+
+/* TIER 2 — Secondary & Contextual Emerald-Tinted Outline CTAs (Mint-Alabaster + #0B3D2E Border) */
+.pcmore,
+.wybtn,
+.rscs,
+.cspback,
+.tkt:not(.on) .tkgo,
+.bkback,
+.ftcol a.ftsoc{
+  background:var(--arch-mint)!important;
+  border:1px solid var(--arch-brand)!important;
+  color:var(--arch-brand)!important;
+}
+/* Secondary button sitting on mint Founders card gets crisp warm ivory so it contrasts cleanly */
+.fdghost{
+  background:#FFFFFF!important;
+  border:1px solid var(--arch-brand)!important;
+  color:var(--arch-brand)!important;
+}
+
+/* TIER 3 — Featured Dark-Surface Highlight CTAs (Warm SuprGTM Ember #FB4F14 + Ghost White Outline) */
+.tkt.on .tkgo,
+.fcb1{
+  background:var(--arch-ember)!important;
+  border:1px solid var(--arch-ember)!important;
+  color:#FFFFFF!important;
+}
+.fcb2{
+  background:rgba(255,255,255,.08)!important;
+  border:1px solid rgba(255,255,255,.78)!important;
+  color:#FFFFFF!important;
+}
+
+/* Compact inline button sizing */
 .uxbtn{min-height:40px!important;padding:9px 18px!important;font-size:11.5px!important}
 #top>nav.up .btn{min-height:42px!important;padding:10px 20px!important;font-size:12px!important}
 .rscs,.cspback,.bkback,.ftcol a.ftsoc{min-height:38px!important;padding:8px 16px!important;font-size:11.5px!important;gap:9px!important}
 
-/* Remove circular orange/green icon bubbles inside buttons so only the inline -> arrow shows */
+/* Remove circular icon bubbles inside buttons so only the inline -> arrow shows */
 .pcmore span,
 .wybtn span,
 .fdmain span,
@@ -2607,7 +2670,7 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   align-items:center!important;
 }
 
-/* Append crisp -> arrow to CTA buttons that don't already contain an inline SVG */
+/* Append crisp -> arrow to CTA buttons without an inline SVG */
 .uxbtn::after,
 .mob-cta::after,
 .smpgo::after,
@@ -2621,40 +2684,42 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   font-size:14px;
   line-height:1;
   letter-spacing:0;
-  transition:transform .22s ease;
+  transition:transform .22s ease,color .22s ease;
 }
 
-/* Dark-surface button variants (Managed Monthly dark card & Final CTA dark banner) */
-.tkt.on .tkgo,
-.fcb1{
-  background:var(--arch-bg)!important;
-  border-color:var(--arch-bg)!important;
-  color:var(--arch-ink)!important;
-}
-.fcb2{
-  background:transparent!important;
-  border-color:rgba(255,255,255,.78)!important;
-  color:#FFFFFF!important;
-}
-
-/* Hover & Focus Inversion */
+/* Hover & Focus States With Rich Color Contrast */
 #top>nav.up .btn:hover,
 .btn:hover,
 .uxbtn:hover,
 .mob-cta:hover,
-.pcmore:hover,
 .smpgo:hover,
-.wybtn:hover,
 .rsbook:hover,
-.rscs:hover,
 .cspcta:hover,
+.fdmain:hover,
+.gbtn:hover,
+.bkcta:hover{
+  background:var(--arch-ember)!important;
+  border-color:var(--arch-ember)!important;
+  color:#FFFFFF!important;
+}
+#top>nav.up .btn:hover svg,
+.fdmain:hover svg,
+.gbtn:hover svg,
+.uxbtn:hover::after,
+.mob-cta:hover::after,
+.smpgo:hover::after,
+.rsbook:hover::after,
+.cspcta:hover::after,
+.bkcta:hover::after{
+  color:#FFFFFF!important;
+}
+.pcmore:hover,
+.wybtn:hover,
+.rscs:hover,
 .cspback:hover,
 .tkt:not(.on):hover .tkgo,
 .tkgo:hover,
-.fdmain:hover,
 .fdghost:hover,
-.gbtn:hover,
-.bkcta:hover,
 .bkback:hover,
 .ftcol a.ftsoc:hover{
   background:var(--arch-brand)!important;
@@ -2668,9 +2733,9 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   color:var(--arch-brand)!important;
 }
 .fcb2:hover{
-  background:rgba(255,255,255,.16)!important;
+  background:#FFFFFF!important;
   border-color:#FFFFFF!important;
-  color:#FFFFFF!important;
+  color:var(--arch-brand)!important;
 }
 #top>nav.up .btn:hover svg,
 .pcmore:hover svg,
@@ -2694,20 +2759,21 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
 /* Booking time-slot & confirm buttons */
 .bktb{
   border-radius:0!important;
-  border:1px solid #C9D0CC!important;
+  border:1px solid #C2CFC8!important;
   box-shadow:none!important;
   background:#FFFFFF!important;
+  color:var(--arch-brand)!important;
   font-family:var(--arch-mono)!important;
   font-size:13.5px!important;
   font-weight:500!important;
   letter-spacing:.1em!important;
 }
-.bktb:hover{border-color:var(--arch-ink)!important;background:var(--arch-bg)!important}
-.bkt.on .bktb{background:#3E4542!important;border-color:#3E4542!important;color:#fff!important}
+.bktb:hover{border-color:var(--arch-brand)!important;background:var(--arch-mint)!important}
+.bkt.on .bktb{background:#1F382F!important;border-color:#1F382F!important;color:#fff!important}
 .bkt.on .bkok{
   border-radius:0!important;
-  border:1px solid var(--arch-brand)!important;
-  background:var(--arch-brand)!important;
+  border:1px solid var(--arch-ember)!important;
+  background:var(--arch-ember)!important;
   color:#fff!important;
   font-family:var(--arch-mono)!important;
   font-size:12.5px!important;
@@ -2716,53 +2782,64 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   text-transform:uppercase!important;
 }
 
-/* 2. Covered Sections & Active Place-Signifiers (Nav Highlights, Chapter Badges, Tab Switchers, Stage Pills) */
-.uxhd{border-radius:0!important;border:1px solid rgba(22,25,29,.16)!important;box-shadow:0 16px 34px -26px rgba(11,61,46,.3)!important}
+/* 2. Covered Sections & Active Place-Signifiers With Brand Color Rhythm */
+.uxhd{border-radius:0!important;border:1px solid rgba(11,61,46,.18)!important;box-shadow:0 16px 34px -26px rgba(11,61,46,.3)!important}
 .hdr-link,.uxhd nav.hdr-links a.hdr-link,.mob-panel>a:not(.mob-cta),.nav-burger{border-radius:0!important;border:1px solid transparent}
 .hdr-link:hover,.uxhd nav.hdr-links a.hdr-link:hover,.mob-panel>a:not(.mob-cta):hover,.nav-burger:hover{
-  background:var(--arch-bg)!important;
-  border-color:var(--arch-ink)!important;
-  color:var(--arch-ink)!important;
+  background:var(--arch-mint)!important;
+  border-color:#1F7A5A!important;
+  color:var(--arch-brand)!important;
 }
-.mob-panel{border-radius:0!important;border:1px solid var(--arch-ink)!important;box-shadow:0 24px 50px -24px rgba(0,0,0,.32)!important}
+.mob-panel{border-radius:0!important;border:1px solid var(--arch-brand)!important;box-shadow:0 24px 50px -24px rgba(11,61,46,.35)!important}
 
-/* Chapter & Section Eyebrow Place-Signifiers */
+/* Chapter [01..10] Warm Ember Square + Emerald Tracked Label */
 .chap b{
   border-radius:0!important;
-  border:1px solid var(--arch-ink)!important;
-  background:var(--arch-bg)!important;
-  color:var(--arch-ink)!important;
+  border:1px solid #D93F08!important;
+  background:var(--arch-ember)!important;
+  color:#FFFFFF!important;
   font-family:var(--arch-mono)!important;
   font-size:12px!important;
-  font-weight:500!important;
+  font-weight:600!important;
   letter-spacing:.08em!important;
 }
-.chap span,.wkk,.tkl{
+.chap span{
   font-family:var(--arch-mono)!important;
   font-size:12px!important;
-  font-weight:500!important;
+  font-weight:600!important;
   letter-spacing:.14em!important;
   text-transform:uppercase!important;
+  color:var(--arch-brand)!important;
 }
+.wkk,.tkl{
+  font-family:var(--arch-mono)!important;
+  font-size:12px!important;
+  font-weight:600!important;
+  letter-spacing:.14em!important;
+  text-transform:uppercase!important;
+  color:#1F7A5A!important;
+}
+.tkt.on .tkl{color:#FFB89E!important}
+
 .ombadge,.kspill{
   border-radius:0!important;
-  border:1px solid var(--arch-ink)!important;
-  background:var(--arch-bg)!important;
-  color:var(--arch-ink)!important;
+  border:1px solid #1F7A5A!important;
+  background:var(--arch-mint)!important;
+  color:var(--arch-brand)!important;
   font-family:var(--arch-mono)!important;
   font-size:11px!important;
-  font-weight:500!important;
+  font-weight:600!important;
   letter-spacing:.14em!important;
   text-transform:uppercase!important;
 }
 .omcard.alt .ombadge{background:var(--arch-brand)!important;border-color:var(--arch-brand)!important;color:#fff!important}
 
-/* Interactive Section Switcher Tabs (Two Ways, Compare, Quality, Results, Plans) */
+/* Interactive Section Switcher Tabs (Two-Tone: Emerald for SuprGTM, Ember-Tint for Old Way / Competitors) */
 .twswitch,.wyxtabs,.bkfmt{
   border-radius:0!important;
   padding:4px!important;
-  background:#ECEAE3!important;
-  border:1px solid rgba(22,25,29,.22)!important;
+  background:#EBF1EE!important;
+  border:1px solid rgba(11,61,46,.22)!important;
   box-shadow:none!important;
 }
 .twsw,.wwtab,.wyxt,.rstab,.bkfmt button{
@@ -2774,29 +2851,29 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   text-transform:uppercase!important;
 }
 .wwtab{
-  border:1px solid rgba(22,25,29,.24)!important;
-  background:var(--arch-bg)!important;
+  border:1px solid rgba(11,61,46,.22)!important;
+  background:#FFFFFF!important;
   box-shadow:none!important;
-  color:var(--arch-ink)!important;
+  color:#384A42!important;
   padding:11px 16px!important;
 }
-.wwtab.on{background:#FFFFFF!important;border-color:var(--arch-ink)!important;box-shadow:none!important}
+.wwtab.on:not(.me),.twsw.on:not(.me){
+  background:var(--arch-ember-soft)!important;
+  border:1px solid var(--arch-ember)!important;
+  color:#8F2D08!important;
+  box-shadow:none!important;
+}
 .wwtab.me.on,.twsw.me.on,.wyxt.on,.rstab.on{
   background:var(--arch-brand)!important;
-  border-color:var(--arch-brand)!important;
+  border:1px solid var(--arch-brand)!important;
   color:#FFFFFF!important;
   box-shadow:none!important;
 }
-.twsw.on:not(.me){
-  background:var(--arch-bg)!important;
-  border:1px solid var(--arch-ink)!important;
-  color:var(--arch-ink)!important;
-  box-shadow:none!important;
-}
-.rstab{border:1px solid rgba(22,25,29,.22)!important;background:var(--arch-bg)!important;color:var(--arch-ink)!important}
-.wws,.tkt{border-radius:0!important;box-shadow:none!important;border:1px solid rgba(22,25,29,.2)!important}
+.rstab{border:1px solid rgba(11,61,46,.22)!important;background:var(--arch-mint)!important;color:var(--arch-brand)!important}
+.wws,.tkt{border-radius:0!important;box-shadow:none!important;border:1px solid rgba(11,61,46,.2)!important}
 .tkt:before,.tkt:after{display:none!important}
-.wws.on,.tkt:hover{border-color:var(--arch-ink)!important}
+.wws.on:not(.me){border-color:var(--arch-ember)!important;background:var(--arch-ember-soft)!important}
+.tkt:hover{border-color:var(--arch-brand)!important}
 .wws.me{border-color:var(--arch-brand)!important}
 
 @media (max-width:760px){
