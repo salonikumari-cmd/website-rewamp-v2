@@ -9,22 +9,11 @@ export function renderHeroSection($) {
     <a href="#top" aria-label="SuprGTM home" style="display: flex"><img src="assets/logo.png" alt="SuprGTM" style="height: 40px; width: auto; display: block" /></a>
     <div style="display: flex; align-items: center; gap: 18px">
       <div class="links hdr-links">
-        <a class="hdr-link" href="#solution">What we do</a>
-        <a class="hdr-link" href="#how">How it works</a>
-        <a class="hdr-link" href="#how">Services</a>
+        <a class="hdr-link" href="#how">How It Works</a>
         <a class="hdr-link" href="#fit">Industries</a>
-        <a class="hdr-link" href="#results">Customers</a>
         <a class="hdr-link" href="#results">Results</a>
         <a class="hdr-link" href="#compare">Why SuprGTM</a>
-        <a class="hdr-link" href="#faq">FAQ</a>
-        <div class="nav-dd">
-          <a class="hdr-link nav-dd-trig" href="#founders">Company</a>
-          <div class="nav-dd-menu">
-            <a href="#solution">About Us</a>
-            <a href="#founders">Founders</a>
-            <a href="#founders">Founding Team</a>
-          </div>
-        </div>
+        <a class="hdr-link" href="#founders">About</a>
       </div>
       <button type="button" class="nav-burger" onClick=${$('mobOpen')} aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <a class="btn" href="#book" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 12px; color: #fff; font-size:15px; font-weight: 600">Book a call <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
