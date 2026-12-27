@@ -2527,3 +2527,291 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .omth-main b{font-size:15.5px}
   .omth-main span{font-size:14px}
 }
+
+/* ===== Architectural Monospace Outline Buttons & Covered Place-Signifiers (BOOK A MEETING -> Style) ===== */
+:root{
+  --arch-mono:ui-monospace,'SFMono-Regular',Menlo,Monaco,Consolas,'Liberation Mono',monospace;
+  --arch-ink:#16191D;
+  --arch-bg:#F3F1EB;
+  --arch-brand:#0B3D2E;
+}
+
+/* 1. All Primary & Secondary CTA Buttons Across the Entire Site */
+#top>nav.up .btn,
+.btn,
+.uxbtn,
+.mob-cta,
+.pcmore,
+.smpgo,
+.wybtn,
+.rsbook,
+.rscs,
+.cspcta,
+.cspback,
+.tkgo,
+.fdmain,
+.fdghost,
+.gbtn,
+.bkcta,
+.bkback,
+.fcb1,
+.fcb2,
+.ftcol a.ftsoc{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:12px!important;
+  min-height:46px!important;
+  height:auto!important;
+  padding:12px 26px!important;
+  box-sizing:border-box!important;
+  border-radius:0!important;
+  border:1px solid var(--arch-ink)!important;
+  background:var(--arch-bg)!important;
+  box-shadow:none!important;
+  -webkit-backdrop-filter:none!important;
+  backdrop-filter:none!important;
+  color:var(--arch-ink)!important;
+  font-family:var(--arch-mono)!important;
+  font-size:12.5px!important;
+  font-weight:500!important;
+  line-height:1.2!important;
+  letter-spacing:.16em!important;
+  text-transform:uppercase!important;
+  text-decoration:none!important;
+  transition:background .22s ease,color .22s ease,border-color .22s ease,transform .22s ease!important;
+}
+
+/* Compact inline buttons (Results case-study trigger, Sticky header CTA, Back button) */
+.uxbtn{min-height:40px!important;padding:9px 18px!important;font-size:11.5px!important}
+#top>nav.up .btn{min-height:42px!important;padding:10px 20px!important;font-size:12px!important}
+.rscs,.cspback,.bkback,.ftcol a.ftsoc{min-height:38px!important;padding:8px 16px!important;font-size:11.5px!important;gap:9px!important}
+
+/* Remove circular orange/green icon bubbles inside buttons so only the inline -> arrow shows */
+.pcmore span,
+.wybtn span,
+.fdmain span,
+.gbtn span,
+.fcb1 span{
+  width:auto!important;
+  height:auto!important;
+  min-width:0!important;
+  padding:0!important;
+  margin:0!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  color:currentColor!important;
+  display:inline-flex!important;
+  align-items:center!important;
+}
+
+/* Append crisp -> arrow to CTA buttons that don't already contain an inline SVG */
+.uxbtn::after,
+.mob-cta::after,
+.smpgo::after,
+.rsbook::after,
+.cspcta::after,
+.fdghost::after,
+.bkcta::after,
+.fcb2::after{
+  content:'\2192';
+  font-family:system-ui,-apple-system,sans-serif;
+  font-size:14px;
+  line-height:1;
+  letter-spacing:0;
+  transition:transform .22s ease;
+}
+
+/* Dark-surface button variants (Managed Monthly dark card & Final CTA dark banner) */
+.tkt.on .tkgo,
+.fcb1{
+  background:var(--arch-bg)!important;
+  border-color:var(--arch-bg)!important;
+  color:var(--arch-ink)!important;
+}
+.fcb2{
+  background:transparent!important;
+  border-color:rgba(255,255,255,.78)!important;
+  color:#FFFFFF!important;
+}
+
+/* Hover & Focus Inversion */
+#top>nav.up .btn:hover,
+.btn:hover,
+.uxbtn:hover,
+.mob-cta:hover,
+.pcmore:hover,
+.smpgo:hover,
+.wybtn:hover,
+.rsbook:hover,
+.rscs:hover,
+.cspcta:hover,
+.cspback:hover,
+.tkt:not(.on):hover .tkgo,
+.tkgo:hover,
+.fdmain:hover,
+.fdghost:hover,
+.gbtn:hover,
+.bkcta:hover,
+.bkback:hover,
+.ftcol a.ftsoc:hover{
+  background:var(--arch-brand)!important;
+  border-color:var(--arch-brand)!important;
+  color:#FFFFFF!important;
+}
+.tkt.on:hover .tkgo,
+.fcb1:hover{
+  background:#FFFFFF!important;
+  border-color:#FFFFFF!important;
+  color:var(--arch-brand)!important;
+}
+.fcb2:hover{
+  background:rgba(255,255,255,.16)!important;
+  border-color:#FFFFFF!important;
+  color:#FFFFFF!important;
+}
+#top>nav.up .btn:hover svg,
+.pcmore:hover svg,
+.wybtn:hover svg,
+.rscs:hover svg,
+.tkgo:hover svg,
+.fdmain:hover svg,
+.gbtn:hover svg,
+.fcb1:hover svg,
+.uxbtn:hover::after,
+.mob-cta:hover::after,
+.smpgo:hover::after,
+.rsbook:hover::after,
+.cspcta:hover::after,
+.fdghost:hover::after,
+.bkcta:hover::after,
+.fcb2:hover::after{
+  transform:translateX(3px);
+}
+
+/* Booking time-slot & confirm buttons */
+.bktb{
+  border-radius:0!important;
+  border:1px solid #C9D0CC!important;
+  box-shadow:none!important;
+  background:#FFFFFF!important;
+  font-family:var(--arch-mono)!important;
+  font-size:13.5px!important;
+  font-weight:500!important;
+  letter-spacing:.1em!important;
+}
+.bktb:hover{border-color:var(--arch-ink)!important;background:var(--arch-bg)!important}
+.bkt.on .bktb{background:#3E4542!important;border-color:#3E4542!important;color:#fff!important}
+.bkt.on .bkok{
+  border-radius:0!important;
+  border:1px solid var(--arch-brand)!important;
+  background:var(--arch-brand)!important;
+  color:#fff!important;
+  font-family:var(--arch-mono)!important;
+  font-size:12.5px!important;
+  font-weight:500!important;
+  letter-spacing:.14em!important;
+  text-transform:uppercase!important;
+}
+
+/* 2. Covered Sections & Active Place-Signifiers (Nav Highlights, Chapter Badges, Tab Switchers, Stage Pills) */
+.uxhd{border-radius:0!important;border:1px solid rgba(22,25,29,.16)!important;box-shadow:0 16px 34px -26px rgba(11,61,46,.3)!important}
+.hdr-link,.uxhd nav.hdr-links a.hdr-link,.mob-panel>a:not(.mob-cta),.nav-burger{border-radius:0!important;border:1px solid transparent}
+.hdr-link:hover,.uxhd nav.hdr-links a.hdr-link:hover,.mob-panel>a:not(.mob-cta):hover,.nav-burger:hover{
+  background:var(--arch-bg)!important;
+  border-color:var(--arch-ink)!important;
+  color:var(--arch-ink)!important;
+}
+.mob-panel{border-radius:0!important;border:1px solid var(--arch-ink)!important;box-shadow:0 24px 50px -24px rgba(0,0,0,.32)!important}
+
+/* Chapter & Section Eyebrow Place-Signifiers */
+.chap b{
+  border-radius:0!important;
+  border:1px solid var(--arch-ink)!important;
+  background:var(--arch-bg)!important;
+  color:var(--arch-ink)!important;
+  font-family:var(--arch-mono)!important;
+  font-size:12px!important;
+  font-weight:500!important;
+  letter-spacing:.08em!important;
+}
+.chap span,.wkk,.tkl{
+  font-family:var(--arch-mono)!important;
+  font-size:12px!important;
+  font-weight:500!important;
+  letter-spacing:.14em!important;
+  text-transform:uppercase!important;
+}
+.ombadge,.kspill{
+  border-radius:0!important;
+  border:1px solid var(--arch-ink)!important;
+  background:var(--arch-bg)!important;
+  color:var(--arch-ink)!important;
+  font-family:var(--arch-mono)!important;
+  font-size:11px!important;
+  font-weight:500!important;
+  letter-spacing:.14em!important;
+  text-transform:uppercase!important;
+}
+.omcard.alt .ombadge{background:var(--arch-brand)!important;border-color:var(--arch-brand)!important;color:#fff!important}
+
+/* Interactive Section Switcher Tabs (Two Ways, Compare, Quality, Results, Plans) */
+.twswitch,.wyxtabs,.bkfmt{
+  border-radius:0!important;
+  padding:4px!important;
+  background:#ECEAE3!important;
+  border:1px solid rgba(22,25,29,.22)!important;
+  box-shadow:none!important;
+}
+.twsw,.wwtab,.wyxt,.rstab,.bkfmt button{
+  border-radius:0!important;
+  font-family:var(--arch-mono)!important;
+  font-size:11.5px!important;
+  font-weight:500!important;
+  letter-spacing:.13em!important;
+  text-transform:uppercase!important;
+}
+.wwtab{
+  border:1px solid rgba(22,25,29,.24)!important;
+  background:var(--arch-bg)!important;
+  box-shadow:none!important;
+  color:var(--arch-ink)!important;
+  padding:11px 16px!important;
+}
+.wwtab.on{background:#FFFFFF!important;border-color:var(--arch-ink)!important;box-shadow:none!important}
+.wwtab.me.on,.twsw.me.on,.wyxt.on,.rstab.on{
+  background:var(--arch-brand)!important;
+  border-color:var(--arch-brand)!important;
+  color:#FFFFFF!important;
+  box-shadow:none!important;
+}
+.twsw.on:not(.me){
+  background:var(--arch-bg)!important;
+  border:1px solid var(--arch-ink)!important;
+  color:var(--arch-ink)!important;
+  box-shadow:none!important;
+}
+.rstab{border:1px solid rgba(22,25,29,.22)!important;background:var(--arch-bg)!important;color:var(--arch-ink)!important}
+.wws,.tkt{border-radius:0!important;box-shadow:none!important;border:1px solid rgba(22,25,29,.2)!important}
+.tkt:before,.tkt:after{display:none!important}
+.wws.on,.tkt:hover{border-color:var(--arch-ink)!important}
+.wws.me{border-color:var(--arch-brand)!important}
+
+@media (max-width:760px){
+  #top>nav.up .btn,.uxbtn{
+    min-height:38px!important;
+    padding:8px 13px!important;
+    font-size:11px!important;
+    letter-spacing:.12em!important;
+    gap:7px!important;
+  }
+  .pcmore,.smpgo,.wybtn,.rsbook,.tkgo,.fdmain,.fdghost,.gbtn,.bkcta,.fcb1,.fcb2{
+    min-height:44px!important;
+    padding:11px 20px!important;
+    font-size:12px!important;
+    letter-spacing:.14em!important;
+  }
+  .twsw,.wyxt{font-size:11px!important;letter-spacing:.1em!important;padding:0 10px!important}
+}
