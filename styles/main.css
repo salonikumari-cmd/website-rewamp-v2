@@ -2031,3 +2031,7 @@ section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,se
 }
 
 .rvh{display:none!important}.rv{opacity:1!important}
+.rcur{display:none!important}
+.fcur:not(.on){opacity:0!important}
+.fcur.snap{transition:opacity .2s ease!important}
+.fcur.move{transition:left .32s cubic-bezier(.22,1,.36,1),top .32s cubic-bezier(.22,1,.36,1),opacity .28s ease!important}

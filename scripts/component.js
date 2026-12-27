@@ -30,47 +30,91 @@ export class Component extends DCLogic {
   KTY = ["Your best closed-won deals came from Series A-C SaaS companies with a sales team of 5-40. We weighted funding and hiring signals higher, and excluded agencies and companies under 50 people.", "Ramp the 4 new AEs with booked meetings from week one, instead of a quarter of cold prospecting.", "We run outbound for teams like yours and put qualified meetings on new reps\' calendars from day one. Open to a 20-minute call next week?", "Maya is asking about cost after opening the case study twice. We share the pilot structure without a number and propose a short call, since pricing depends on target volume.", "Budget owner confirmed. Hiring 4 AEs this quarter and wants outbound running before they start. Current process is manual, with no SDR team in place."];
   componentDidMount() {
     this.lastScroll = 0; this.idle = () => Date.now() - this.lastScroll > 700;
-    this.stopD = { Hb: true, Fq: true, Bk: true }; this.seenD = {};
-    this.CH = [['problem','The problem'],['compare','Why fixes fail'],['solution','Our answer'],['how','How it works'],['why','Quality'],['results','Results'],['fit','Who it\'s for'],['engage','Plans'],['founders','Team'],['faq','FAQ']];
-    this.onRail = () => { const y = window.innerHeight * 0.4; let a = -1; this.CH.forEach(([id], i) => { const el = document.getElementById(id); if (el && el.getBoundingClientRect().top < y) a = i; }); const bk = document.getElementById('book'); if (bk && bk.getBoundingClientRect().top < y) a = -2; if (a !== this.state.rail) this.setState({ rail: a }); };
-    window.addEventListener('scroll', this.onRail, { passive: true });
-    this.stopDemo = (k) => { if (this.progClick || this.stopD[k]) return; this.stopD[k] = true; clearTimeout(this['ct' + k]); this.setState({ ['cu' + k + 'C']: 'off' }); };
-    this.curN = {};
-    this.cur = (key, cont, el, click) => {
-      if (!cont || !el || (this.stopD && this.stopD[key])) return;
+    this.stopD = {}; this.seenD = {}; this.hintTimers = {};
+    const HINT_KEYS = ['Pc', 'Ww', 'Hb', 'Ks', 'Wy', 'Rs', 'Fq', 'Bk'];
+    const getHintTarget = (key, vh) => {
+      const M = {
+        Pc: () => [this.pb && this.pb.querySelector('.pcrow'), '.pccard', 1],
+        Ww: () => [this.ww && this.ww.querySelector('.wwstage'), '.wwtab', 1],
+        Hb: () => [this.so && this.so.querySelector('.hbgrid'), '.hbcard', 0],
+        Ks: () => [this.hw && this.hw.querySelector('.ksgrid'), '.ksn', 1],
+        Wy: () => [document.querySelector('.wyxtabs'), '.wyxt', 1],
+        Rs: () => [this.rs, '.rspin', 1],
+        Fq: () => [document.querySelector('.fqlist'), '.fqq', 1],
+        Bk: () => [document.querySelector('.bkpick'), '.bkd.av', 1]
+      };
+      const [cont, sel, idx] = M[key]();
+      if (!cont) return [null, null];
+      const list = Array.from(cont.querySelectorAll(sel));
+      if (!list.length) return [null, null];
+      const inView = (el) => {
+        if (!el) return false;
+        const tr = el.getBoundingClientRect();
+        if (!tr.width || !tr.height) return false;
+        const cy = tr.top + Math.min(tr.height * 0.58, tr.height - 10);
+        return cy >= 60 && cy <= vh * 0.9;
+      };
+      const pref = list[idx] || list[0];
+      if (inView(pref)) return [cont, pref];
+      const vis = list.find(inView);
+      return [cont, vis || null];
+    };
+    this.clearHintTimers = (k) => {
+      (this.hintTimers[k] || []).forEach((id) => clearTimeout(id));
+      this.hintTimers[k] = [];
+    };
+    this.stopDemo = (k) => {
+      this.clearHintTimers(k);
+      if (this.stopD[k] && this.state['cu' + k + 'C'] === 'off') return;
+      this.stopD[k] = true;
+      this.setState({ ['cu' + k + 'C']: 'off' });
+    };
+    this.showOnceHint = (key, cont, el) => {
+      if (!cont || !el || this.stopD[key]) return;
       if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       const c = cont.getBoundingClientRect(), r = el.getBoundingClientRect();
       if (!r.width) return;
-      const s = { ['cu' + key + 'X']: Math.round(r.left - c.left + Math.min(r.width * 0.62, r.width - 18)), ['cu' + key + 'Y']: Math.round(r.top - c.top + Math.min(r.height * 0.58, r.height - 10)) };
-      const n = (this.curN[key] || 0) + (click ? 1 : 0); this.curN[key] = n;
-      s['cu' + key + 'C'] = click ? 'on c' + (n % 2) : 'on';
-      this.setState(s);
+      const tx = Math.round(r.left - c.left + Math.min(r.width * 0.62, r.width - 18));
+      const ty = Math.round(r.top - c.top + Math.min(r.height * 0.58, r.height - 10));
+      this.setState({
+        ['cu' + key + 'X']: tx + 22,
+        ['cu' + key + 'Y']: ty + 18,
+        ['cu' + key + 'C']: 'on snap'
+      });
+      const t1 = setTimeout(() => {
+        if (this.stopD[key]) return;
+        this.setState({
+          ['cu' + key + 'X']: tx,
+          ['cu' + key + 'Y']: ty,
+          ['cu' + key + 'C']: 'on move'
+        });
+      }, 35);
+      const t2 = setTimeout(() => {
+        if (this.stopD[key]) return;
+        this.setState({ ['cu' + key + 'C']: 'on move c1' });
+      }, 360);
+      const t3 = setTimeout(() => {
+        this.stopDemo(key);
+      }, 1500);
+      this.hintTimers[key] = [t1, t2, t3];
     };
-    this.q = (root, sel, i) => { const l = root ? root.querySelectorAll(sel) : []; return l[i] || null; };
-    this.curGo = (key, idx, click, nextIdx, delay) => {
-      const M = {
-        Pc: () => [this.pb && this.pb.querySelector('.pcrow'), '.pccard'],
-        Hb: () => [this.so && this.so.querySelector('.hbgrid'), '.hbcard, .hball2'],
-        Ks: () => [this.hw && this.hw.querySelector('.ksgrid'), '.ksn'],
-        Ww: () => [this.ww && this.ww.querySelector('.wwstage'), '.wwtab'],
-        Rs: () => [this.rs, '.rspin'],
-        Fq: () => { const e = document.querySelector('.fqlist'); return [e, '.fqq']; },
-        Wy: () => { const e = document.querySelector('.wyxtabs'); return [e, '.wyxt']; },
-        Bk: () => { const e = document.querySelector('.bkpick'); return [e, '.bkd.av']; }
-      };
-      setTimeout(() => { const [c, sel] = M[key](); this.cur(key, c, this.q(c, sel, idx), click); }, 60);
-      if (nextIdx != null) { clearTimeout(this['ct' + key]); this['ct' + key] = setTimeout(() => { const [c, sel] = M[key](); this.cur(key, c, this.q(c, sel, nextIdx), false); }, delay); }
+    this.checkHints = () => {
+      const vh = window.innerHeight;
+      HINT_KEYS.forEach((k) => {
+        if (this.seenD[k] || this.stopD[k]) return;
+        const [cont, el] = getHintTarget(k, vh);
+        if (!cont || !el) return;
+        this.seenD[k] = true;
+        this.showOnceHint(k, cont, el);
+      });
     };
     this.tm9 = setInterval(() => this.setState({ clk: Date.now() }), 20000);
     this.onS = () => {
-      this.lastScroll = Date.now(); if (!this.state.scr) this.setState({ scr: true }); clearTimeout(this.scrT); this.scrT = setTimeout(() => this.setState({ scr: false }), 700);
+      this.lastScroll = Date.now();
       { const de = document.documentElement; const sy = window.scrollY || de.scrollTop || 0; const mx = Math.max(1, de.scrollHeight - window.innerHeight);
         const uxP = Math.round(sy / mx * 1000) / 10, uxOn = sy > 700;
         if (Math.abs(uxP - (this.state.uxP || 0)) > 0.4 || uxOn !== !!this.state.uxOn) this.setState({ uxP, uxOn }); }
-      { const vh = window.innerHeight;
-        const SD = { Wy: () => document.querySelector('.wyxtabs'), Pc: () => this.pb && this.pb.querySelector('.pcrow'), Hb: () => this.so && this.so.querySelector('.hbgrid'), Ks: () => this.hw, Ww: () => this.ww, Rs: () => this.rs, Fq: () => document.querySelector('.fqlist'), Bk: () => document.querySelector('.bkpick') };
-        const IX = { Wy: () => this.state.wyT || 0, Pc: () => this.state.pc || 0, Hb: () => { const m = this.state.hbM ?? 0; let k = 0; while (k < 5 && (m & (1 << k))) k++; return k; }, Ks: () => this.state.hs || 0, Ww: () => this.state.wc ?? 0, Rs: () => this.state.rc || 0, Fq: () => Math.max(0, this.state.fq ?? 0), Bk: () => this.bkI || 0 };
-        Object.keys(SD).forEach((k) => { if (this.seenD[k] || this.stopD[k]) return; const e = SD[k](); if (!e) return; const r = e.getBoundingClientRect(); if (r.top < vh * 0.7 && r.bottom > vh * 0.2) { this.seenD[k] = true; this.curGo(k, IX[k](), true); } }); }
+      this.checkHints();
       { const vh = window.innerHeight; const ns = {};
         [['ftSeen', this.ft], ['ksSeen', this.hw], ['wySeen', this.wy], ['sySeen', this.sy], ['qySeen', this.qy]].forEach(([k, e]) => { if (e && !this.state[k]) { const r = e.getBoundingClientRect(); if (r.top < vh * 0.62 && r.bottom > vh * 0.2) ns[k] = true; } });
         if (Object.keys(ns).length) this.setState(ns); }
@@ -92,11 +136,10 @@ export class Component extends DCLogic {
       const rm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       const hs = this.state.hs || 0, END = 125;
       if (rm) { if (this.ktT !== 100) { this.ktT = 100; this.setState({ ktT: 100 }); } return; }
-      const hold = (this.stopD && this.stopD.Ks) || !this.idle();
+      const hold = this.ksTouched || !this.idle();
       if (hold && this.ktT >= 100) return;
       this.ktT++;
-      if (this.ktT === 92) this.curGo('Ks', (hs + 1) % 5, false);
-      if (this.ktT >= END) { this.ktT = 0; this.setState({ hs: (hs + 1) % 5, ktT: 0 }); this.curGo('Ks', (hs + 1) % 5, true); return; }
+      if (this.ktT >= END) { this.ktT = 0; this.setState({ hs: (hs + 1) % 5, ktT: 0 }); return; }
       if (this.ktT % 2 === 0) this.setState({ ktT: this.ktT });
     }, 80);
     this.wyQ = 0; this.wyN = 0; this.wyHold = 0;
@@ -135,72 +178,6 @@ export class Component extends DCLogic {
       if (this.qyHold % 2 === 0) this.setState({ qyh: this.qyHold });
       if (this.qyHold > 196) { this.qyHold = 0; this.qyN = -14; this.qyQ = (this.qyQ + 1) % Q.length; this.setState({ qyq: this.qyQ, qyn: 0, qya: false, qyh: 0, qyz: true }); setTimeout(() => this.setState({ qyz: false }), 60); }
     }, 45);
-    this.tm7 = setInterval(() => {
-      if (!this.idle()) return;
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      if (this.stopD.Rs) return;
-      const r = this.rs && this.rs.getBoundingClientRect();
-      if (!r || r.bottom < 0 || r.top > window.innerHeight) return;
-      const nr = ((this.state.rc || 0) + 1) % 5; this.setState({ rc: nr }); this.curGo('Rs', nr, true, (nr + 1) % 5, 3600);
-    }, 4200);
-    this.wwTick = 0;
-    this.tm8 = setInterval(() => {
-      if (!this.idle()) return;
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      if (this.stopD.Ww) return;
-      const r = this.ww && this.ww.getBoundingClientRect();
-      if (!r || r.bottom < 0 || r.top > window.innerHeight) return;
-      const cur = this.state.wc ?? 0;
-      this.wwTick++;
-      if (cur === 3 ? this.wwTick < 3 : this.wwTick < 2) return;
-      this.wwTick = 0;
-      this.setState({ wc: (cur + 1) % 4 }); this.curGo('Ww', (cur + 1) % 4, true, (cur + 2) % 4, 2200);
-    }, 1800);
-    this.tm3 = setInterval(() => {
-      if (!this.idle()) return;
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      if (this.stopD.Pc) return;
-      const r = this.pb && this.pb.getBoundingClientRect();
-      if (!r || r.bottom < 0 || r.top > window.innerHeight) return;
-      const np = ((this.state.pc || 0) + 1) % 6; this.setState({ pc: np }); this.curGo('Pc', np, true, (np + 1) % 6, 2600);
-    }, 4000);
-    this.tm = setInterval(() => {
-      if (!this.idle()) return;
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      if (this.stopD.Hb) return;
-      const r = this.so && this.so.getBoundingClientRect();
-      if (!r || r.bottom < 0 || r.top > window.innerHeight) return;
-      const m = this.state.hbM ?? 0; this.hbBulk = false;
-      if (m === 31) { this.hbHold = (this.hbHold || 0) + 1; if (this.hbHold === 1) this.curGo('Hb', 5, false); if (this.hbHold > 2) { this.hbHold = 0; this.hbBulk = true; this.setState({ hbM: 0 }); this.curGo('Hb', 5, true, 0, 1200); } return; }
-      let k = 0; while (m & (1 << k)) k++;
-      this.setState({ hbM: m | (1 << k) }); this.curGo('Hb', k, true, k < 4 ? k + 1 : 5, 1300);
-    }, 2200);
-    this.kick = setTimeout(() => { const m = this.state.hbM ?? 0; let k = 0; while (k < 5 && (m & (1 << k))) k++;
-      this.curGo('Pc', this.state.pc || 0, false); this.curGo('Hb', k, false); this.curGo('Ks', this.state.hs || 0, false); this.curGo('Ww', this.state.wc ?? 0, false); this.curGo('Rs', this.state.rc || 0, false); }, 900);
-    this.tmW = setInterval(() => {
-      if (!this.idle()) return;
-      if (this.stopD.Wy) return;
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      const e = document.querySelector('.wyxtabs'); if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > window.innerHeight) return;
-      const n = ((this.state.wyT || 0) + 1) % 3; this.setState({ wyT: n }); this.curGo('Wy', n, true, (n + 1) % 3, 11000);
-    }, 13000);
-    this.tmF = setInterval(() => {
-      if (!this.idle()) return;
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      if (this.stopD.Fq) return;
-      const e = document.querySelector('.fqlist'); if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > window.innerHeight) return;
-      const n = ((this.state.fq ?? -1) + 1) % 7; this.setState({ fq: n }); this.curGo('Fq', n, true, (n + 1) % 7, 2600);
-    }, 3800);
-    this.bkI = 0;
-    this.tmB = setInterval(() => {
-      if (!this.idle()) return;
-      if (this.stopD.Bk || this.bkTouched || (this.state.bkStep && this.state.bkStep !== 'pick')) return;
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      const e = document.querySelector('.bkpick'); if (!e) return; const r = e.getBoundingClientRect(); if (r.bottom < 0 || r.top > window.innerHeight) return;
-      const days = e.querySelectorAll('.bkd.av'); if (!days.length) return;
-      this.bkI = (this.bkI + 1) % Math.min(days.length, 6); this.progClick = true; days[this.bkI].click(); this.progClick = false; this.bkTouched = false;
-      this.curGo('Bk', this.bkI, true, (this.bkI + 1) % Math.min(days.length, 6), 2200);
-    }, 3200);
     this.icPos = () => { const b = document.querySelector('nav.up .btn'); if (b) { const r = b.getBoundingClientRect(); this.setState({ icX: Math.round(r.left + r.width * 0.32 - 12), icY: Math.round(r.bottom - 14 - 8) }); } };
     this.onIc = () => { const y = window.scrollY || document.documentElement.scrollTop || 0; const c = y > 160; if (c !== !!this.state.icChat) this.setState({ icChat: c }); };
     window.addEventListener('scroll', this.onIc, { passive: true });
@@ -209,17 +186,11 @@ export class Component extends DCLogic {
     this.onS();
   }
   componentWillUnmount() {
-    clearTimeout(this.scrT); window.removeEventListener('scroll', this.onRail);
-    clearInterval(this.tmW); clearInterval(this.tmF); clearInterval(this.tmB); clearTimeout(this.icT); window.removeEventListener('scroll', this.onIc);
-    clearTimeout(this.kick);
-    ['Pc','Hb','Ks','Ww','Rs'].forEach((k) => clearTimeout(this['ct' + k]));
+    clearTimeout(this.icT); window.removeEventListener('scroll', this.onIc);
+    ['Pc', 'Ww', 'Hb', 'Ks', 'Wy', 'Rs', 'Fq', 'Bk'].forEach((k) => this.clearHintTimers && this.clearHintTimers(k));
     clearInterval(this.tm9);
-    clearInterval(this.tm);
     clearInterval(this.tm2);
-    clearInterval(this.tm3);
     clearInterval(this.tm4);
-    clearInterval(this.tm8);
-    clearInterval(this.tm7);
     clearInterval(this.tm5);
     clearInterval(this.tm6);
     window.removeEventListener('scroll', this.onS);
@@ -437,7 +408,7 @@ export class Component extends DCLogic {
       for (let k = 0; k < 5; k++) {
         v['ksn' + k] = k === hs ? 'on' : ''; v['ksb' + k] = k === hs ? 'on' : '';
         v['ksw' + k] = k === hs ? Math.min(100, t / 125 * 100).toFixed(1) : (k < hs ? 0 : 0);
-        v['ksg' + k] = () => { if ((this.state.hs || 0) !== k) { this.ktT = 0; this.setState({ hs: k, ktT: 0 }); } };
+        v['ksg' + k] = () => { this.ksTouched = true; if ((this.state.hs || 0) !== k) { this.ktT = 0; this.setState({ hs: k, ktT: 0 }); } };
       }
       v.ksSt = [[2, 'st1'], [12, 'st2'], [22, 'st3'], [64, 'st4'], [80, 'st5']].filter(([s]) => t >= s).map(([, c]) => c).join(' ');
     }
@@ -523,7 +494,7 @@ export class Component extends DCLogic {
     // Footer clock
     try { v.ftTime = new Date().toLocaleTimeString('en-IN', { hour: 'numeric', minute: '2-digit', hour12: true, timeZone: 'Asia/Kolkata' }).toLowerCase(); } catch (e) { v.ftTime = ''; }
     v0.ksSeen = this.state.ksSeen ? 'seen' : ''; v0.ftSeen = this.state.ftSeen ? 'seen' : ''; v0.setFt = this.setFt; v0.wySeen = this.state.wySeen ? 'seen' : ''; v0.sySeen = this.state.sySeen ? 'seen' : ''; v0.qySeen = this.state.qySeen ? 'seen' : '';
-    v0.rsPc = 'p' + ((this.state.rc || 0) % 2) + (this.rsPause && Date.now() < this.rsPause ? ' hold' : '');
+    v0.rsPc = 'hold';
     { const CS = [
         ['Client Name 1', 'Cybersecurity SaaS, US, Series B', 'AEs spent half their week manually researching security accounts and CISOs.', 'Signal-led CISO targeting, verified enrichment, Social Intelligence outreach and pre-call briefs.', 'How a security SaaS team gave its AEs their research hours back'],
         ['Client Name 2', 'HR Software, Spain, Seed', 'The founder was the only one selling and had no time left to build pipeline.', "Founder-led outbound built from closed-won deals, with demos booked straight onto the founder's calendar.", 'How a seed-stage founder got out of prospecting and back to closing'],
@@ -555,15 +526,14 @@ export class Component extends DCLogic {
     }
     ['Pc','Hb','Ks','Ww','Rs','Fq','Bk','Wy'].forEach((k) => { v0['stop' + k] = () => this.stopDemo(k); });
     { const t = this.state.wyT || 0; for (let k = 0; k < 3; k++) { v0['wyp' + k] = k === t ? 'on' : ''; v0['wyt' + k] = k === t ? 'on' : ''; v0['wya' + k] = k === t ? 'true' : 'false'; v0['wyg' + k] = () => this.setState({ wyT: k }); } }
-    v0.cuWyX = this.state.cuWyX ?? 40; v0.cuWyY = this.state.cuWyY ?? 20; v0.cuWyC = this.state.cuWyC || '';
-    if (this.state.scr) Object.keys(v0).forEach((k) => { if (/^cu[A-Z][a-z]C$/.test(k) && v0[k]) v0[k] += ' scr'; });
+    v0.cuWyX = this.state.cuWyX ?? 40; v0.cuWyY = this.state.cuWyY ?? 20; v0.cuWyC = this.state.cuWyC || 'off';
+    ['Pc', 'Hb', 'Ks', 'Ww', 'Rs', 'Fq', 'Bk'].forEach((k) => { if (!v0['cu' + k + 'C']) v0['cu' + k + 'C'] = 'off'; });
     { const CAP = ['You\'ll need a salary, a list, a script and a manager. The manager is you.', 'Ask how many of those meetings you\'d take again.', 'The subscription is cheap. Your evenings aren\'t.', 'We do it every week, and you meet the ones worth meeting.']; v0.wwCap = CAP[(this.state.wc ?? 0) % 4]; }
     { const sd = !!this.state.smpDone; v0.smpForm = !sd; v0.smpDone = sd; v0.smpCo = this.state.smpCo || ''; v0.smpEm = this.state.smpEm || ''; v0.smpErr = this.state.smpErr || '';
       v0.smpGo = (e) => { const f = e.currentTarget.closest('.smpf'); if (!f) return; const co = (f.querySelector('[name=co]').value || '').trim(); const em = (f.querySelector('[name=em]').value || '').trim();
         if (co.length < 3) return this.setState({ smpErr: 'Add the company name or website.' });
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return this.setState({ smpErr: 'Add a work email we can send the sample to.' });
         this.setState({ smpDone: true, smpCo: co, smpEm: em, smpErr: '' }); }; }
-    { const ra = this.state.rail ?? -1; v0.railOn = ra >= 0 ? 'on' : ''; v0.railItems = (this.CH || []).map(([id, t], i) => ({ href: '#' + id, t, on: i === ra ? 'on' : (i < ra ? 'past' : '') })); }
     Object.assign(v, v0); v.setBkF = this.setBkF;
     return v;
   }
