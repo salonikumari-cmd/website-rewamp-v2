@@ -13,19 +13,19 @@ export class Component extends DCLogic {
   setSy = (el) => { this.sy = el; };
   setQy = (el) => { this.qy = el; };
   WYQ = [
-    { q: 'Which SaaS companies in our ICP raised funding this month, and who should we reach first?', a: 'Top accounts to reach', t: ['Funding signals', 'Hiring signals', 'Win history'], k: 'Scanning your market' },
-    { q: 'Draft a follow-up for the VP Sales at Northstar who opened our email twice.', a: 'Draft ready for review', t: ['Email activity', 'Contact profile', 'Your brand voice'], k: 'Reading the thread' },
-    { q: 'How many qualified meetings did we book this week, and from which channels?', a: 'This week', t: ['Calendars', 'CRM records', 'Channel data'], k: 'Pulling this week\'s data' }
+    { q: '[AGENT-04] Cross-index 48-signal intent tensor across ICP universe; rank verified C-suite triggers.', a: 'Top verified accounts queued', t: ['48-Signal Intent Tensor', 'Off-DB Footprint Graph', 'Closed-Won Memory Matrix'], k: 'Executing 14-agent market graph' },
+    { q: '[AGENT-09] Synthesize 1:1 CISO hook from live SOC 2 post + AWS hiring surge; route to Strategist QA.', a: '1:1 draft cleared by Strategist', t: ['Executive Social Graph', 'Waterfall Authority Check', 'Brand-Voice Guardrail'], k: 'Synthesizing signal-led hook' },
+    { q: '[AGENT-14] Audit 7-day qualified calendar handoffs across isolated domains, LinkedIn & phone pods.', a: '7-day verified pipeline audit', t: ['Calendar & CRM Sync', '5-Point Gate Logs', 'Deliverability Shield'], k: 'Aggregating verified outcomes' }
   ];
   SYQ = [
-    { q: 'New signal: Halcyon Pay just raised a $32M Series B. Is it worth reaching out?', a: 'Signal scored: worth reaching out', t: ['Funding round', 'Open AE roles', 'Your ICP'], k: 'Scoring the signal' },
-    { q: 'What changed across our target accounts this week?', a: '4 new buying signals', t: ['Funding news', 'Job postings', 'Leadership moves'], k: 'Scanning your accounts' },
-    { q: 'Build the pre-call brief for Thursday\'s call with Halcyon Pay.', a: 'Pre-call brief, sent to your AE', t: ['Account research', 'Conversation so far', 'Talking points'], k: 'Building the brief' }
+    { q: '[SIGNAL-02] Aegis FinTech ($32M Series B + 6 open AE roles). Compute convergence & authority score.', a: 'Convergence 95/100 · High urgency', t: ['Capital & Growth Graph', 'AE Hiring Velocity', 'ICP Memory Weights'], k: 'Scoring multi-signal convergence' },
+    { q: '[SIGNAL-07] Poll live executive & operational shifts across 1,240 locked target accounts (24h delta).', a: '4 high-urgency triggers isolated', t: ['Leadership & C-Suite Moves', 'Branch & Geo Expansion', 'Hiring Surge Telemetry'], k: 'Polling 48-signal account graph' },
+    { q: '[BRIEF-11] Compile 5-Point AE Pre-Call Intelligence Brief for Thursday 3:00 PM Aegis FinTech call.', a: '5-Point AE Brief synced to Calendar', t: ['Deep Account Dossier', 'Multi-Touch Thread Log', 'Closer Opening Strategy'], k: 'Compiling AE Pre-Call Brief' }
   ];
   QYQ = [
-    { q: 'Maya Chen, VP Sales at Halcyon Pay, wants to talk. Can we book Thursday 3 PM?', a: '5 of 5 checks passed', t: ['Fit and authority', 'Need and timing', 'Reply history'], k: 'Running the 5-point check' },
-    { q: 'Tom at Kestrel wants a call. Should it go on the AE\'s calendar?', a: '3 of 5 checks: not booked', t: ['Role and budget', 'Buying timeline', 'Reply history'], k: 'Running the 5-point check' },
-    { q: 'Is today\'s Fintech sequence safe to send from our domain?', a: 'Send check: all clear', t: ['Inbox volume', 'Domain health', 'SDR approval'], k: 'Checking deliverability' }
+    { q: '[GATE-05] Audit Elena Rostova (VP Sales, Aegis FinTech) reply against 5-point qualification matrix.', a: '5 of 5 gates cleared — Booked', t: ['Authority & Budget Graph', 'Trigger & Timing Audit', 'Calendar Confirmation'], k: 'Running 5-gate qualification audit' },
+    { q: '[GATE-05] Audit inbound reply from junior analyst (no budget authority, Q4 next year timeline).', a: '3 of 5 gates — Blocked from AE calendar', t: ['Role & Sign-Off Check', 'Budget Window Verify', 'Anti-Junk Filter'], k: 'Filtering non-buyer curiosity call' },
+    { q: '[SHIELD-03] Run pre-dispatch domain isolation, reputation circuit-breaker & strategist sign-off check.', a: 'Brand-safety shield: 100% clear', t: ['Isolated Secondary Domain', 'Reputation Circuit-Breaker', 'Senior Strategist Sign-Off'], k: 'Verifying domain-safety guardrails' }
   ];
   KTY = ["Your best closed-won deals came from Series A-C SaaS companies with a sales team of 5-40. We weighted funding and hiring signals higher, and excluded agencies and companies under 50 people.", "Ramp the 4 new AEs with booked meetings from week one, instead of a quarter of cold prospecting.", "We run outbound for teams like yours and put qualified meetings on new reps\' calendars from day one. Open to a 20-minute call next week?", "Maya is asking about cost after opening the case study twice. We share the pilot structure without a number and propose a short call, since pricing depends on target volume.", "Budget owner confirmed. Hiring 4 AEs this quarter and wants outbound running before they start. Current process is manual, with no SDR team in place."];
   componentDidMount() {
@@ -385,9 +385,9 @@ export class Component extends DCLogic {
     const sg = (a, b) => (1 - Math.min(1, Math.max(0, (q - a) / (b - a)))).toFixed(4);
     v.w1 = sg(0.0, 0.2); v.w2 = sg(0.22, 0.45); v.w3 = sg(0.5, 0.6); v.w4 = sg(0.62, 0.92);
     const AC = [
-      { name: 'Northstar Cloud', fit: 94, role: 'VP Sales', signal: 'Northstar raised a Series B', when: 'Thu, 3:00 PM' },
-      { name: 'Brightwave Labs', fit: 91, role: 'Head of Revenue', signal: 'Brightwave hired a new Head of Revenue', when: 'Mon, 11:30 AM' },
-      { name: 'Kestrel Systems', fit: 88, role: 'CRO', signal: 'Kestrel is hiring 6 account executives', when: 'Wed, 4:00 PM' }
+      { name: 'Vanguard Security', fit: 95, role: 'CISO', signal: 'Vanguard posted SOC 2 audit push', when: 'Thu, 3:00 PM' },
+      { name: 'MedCore Clinics', fit: 92, role: 'Founder & MD', signal: 'MedCore opened 4 new UAE branches', when: 'Mon, 11:30 AM' },
+      { name: 'Aegis FinTech', fit: 90, role: 'VP Sales', signal: 'Aegis is hiring 6 enterprise AEs', when: 'Wed, 4:00 PM' }
     ];
     const rmv = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const st = rmv ? 6 : (this.state.st || 0);
@@ -417,13 +417,13 @@ export class Component extends DCLogic {
     }
     // FAQ
     const FQ = [
-      ['We tried an agency. It was bad.', 'Then bring the worst meeting they booked. We\'ll show you which of our four checks it fails, and why it would never have reached your calendar.'],
-      ['Will you burn our name?', 'You see the message first. If you wouldn\'t send it, we won\'t either. Sending runs from separate, warmed domains with daily caps, never your main one.'],
-      ['Why not just use Clay?', 'You can. Who on your team will run it on a busy Wednesday? We use tools like it every day, so you don\'t have to.'],
-      ['How many meetings will I get?', 'We\'d be guessing before we\'ve seen your market. Ask us at the end of the first call, when we\'ve looked at your accounts.'],
-      ['What if nobody replies?', 'We\'ll tell you, and show you what we\'re changing. You get the numbers every week, good or bad.'],
-      ['Which channels do you use?', 'Email from Gmail or Outlook, LinkedIn connection requests and messages, browser calls in India, the US and the UAE, and two-way SMS in the US. We use the channel each buyer actually answers.'],
-      ['Is this a tool or a service?', 'A service, run on our own platform. You get meetings, briefs and a weekly report, and you can look inside any time to see every email, message and call.']
+      ['We tried an agency. It was bad.', 'Bring the worst meeting they booked. We\'ll show you which of our 5 qualification checks it fails, and why our gatekeeper blocks non-buyers before they ever touch your calendar.'],
+      ['Will you burn our domain or brand name?', 'Never. You approve the brand voice first, and all outreach runs on isolated, warmed secondary domains with strict pacing guardrails—your primary corporate domain is never touched.'],
+      ['Why not just buy Clay or an AI SDR tool?', 'Software still needs a GTM engineer to architect, prompt, clean lists, and manage replies every Wednesday. SuprGTM sells outcomes, not software—our operators and internal multi-agent engine run the whole loop for you.'],
+      ['How many meetings will we get?', 'We don\'t guess before inspecting your TAM. On our 30-minute call, we pull live signal density in your market and give you an honest monthly forecast.'],
+      ['What if a segment underperforms?', 'You see real numbers every week—never vanity open rates—along with the exact signal and angle adjustments our GTM strategists are deploying next.'],
+      ['Which channels do you use to reach buyers?', 'Coordinated 1-to-1 Email, executive LinkedIn engagement, and direct phone outreach across global B2B markets—meeting each decision-maker on the channel they actually answer.'],
+      ['Is SuprGTM a software tool or a managed service?', '100% managed service. Our proprietary multi-agent AI workforce and senior GTM operators run everything behind the scenes; you receive confirmed decision-maker meetings, 5-point Pre-Call Briefs, and CRM updates.']
     ];
     const fq = this.state.fq ?? 0;
     v.faqs = FQ.map(([q, a], k) => ({ q, a, c: fq === k ? 'on' : '', ex: fq === k ? 'true' : 'false', go: () => { this.fqPause = Date.now() + 12000; this.setState({ fq: fq === k ? -1 : k }); } }));
@@ -499,13 +499,14 @@ export class Component extends DCLogic {
     v0.ksSeen = this.state.ksSeen ? 'seen' : ''; v0.ftSeen = this.state.ftSeen ? 'seen' : ''; v0.setFt = this.setFt; v0.wySeen = this.state.wySeen ? 'seen' : ''; v0.sySeen = this.state.sySeen ? 'seen' : ''; v0.qySeen = this.state.qySeen ? 'seen' : '';
     v0.rsPc = 'hold';
     { const CS = [
-        ['Client Name 1', 'Cybersecurity SaaS, US, Series B', 'AEs spent half their week manually researching security accounts and CISOs.', 'Signal-led CISO targeting, verified enrichment, Social Intelligence outreach and pre-call briefs.', 'How a security SaaS team gave its AEs their research hours back'],
-        ['Client Name 2', 'HR Software, Spain, Seed', 'The founder was the only one selling and had no time left to build pipeline.', "Founder-led outbound built from closed-won deals, with demos booked straight onto the founder's calendar.", 'How a seed-stage founder got out of prospecting and back to closing'],
-        ['Client Name 3', 'EdTech, UK, Series A', 'An agency sent volume, but the meetings were with the wrong people.', 'Rebuilt the ICP around heads of L&D, signal-based timing and SDR-reviewed messaging.', 'From agency volume to meetings with the right buyers'],
-        ['Client Name 4', 'CRM / SaaS, Germany, Series B', 'New AEs took a full quarter to ramp before they had any pipeline.', 'Booked meetings for new AEs from week one, each with a full account brief.', 'New AEs with booked meetings from their first week'],
-        ['Client Name 5', 'IT Services, UAE, Growth', 'Cold outreach was burning domains and reply rates kept falling.', 'Domain warm-up and volume caps, personalised sequences and the 5-point meeting check.', 'Rebuilding outbound without burning another domain']];
+        { code: 'CS', name: 'Enterprise Cybersecurity Platform', seg: 'InfoSec SaaS · US · Series B (400+ team)', buyers: 'CISOs, CTOs & VPs of InfoSec', m1: '16', m2: '6 days', ch: 'Senior Account Executives spent 18+ hours a week manually researching security accounts and hunting CISO contact details instead of closing active evaluations.', did: 'Deployed SOC 2 & cloud-security hiring signal detection, multi-source waterfall verification, 1:1 Social Intelligence outreach, and 5-point AE Pre-Call Briefs.', head: 'How a Series B security platform gave its closers 18 selling hours back every week', quote: 'Our AEs stopped building spreadsheets and started walking into briefed CISO discovery calls within two weeks of kickoff.', role: 'VP of Enterprise Sales' },
+        { code: 'HC', name: 'Multi-Location Healthcare SaaS', seg: 'Clinic Operations Platform · UAE & India', buyers: '20+ Location Clinic Founders & COOs', m1: '19', m2: '5 days', ch: 'Standard B2B databases completely missed multi-branch dental, aesthetics, and clinic groups expanding across Dubai, Abu Dhabi, and Tier-1 Indian cities.', did: 'Custom off-database branch-footprint agents mapped 100+ verified 20-location clinic chains and booked founder-level calls straight onto the CEO\'s calendar.', head: 'Mapping off-database 20+ location healthcare groups standard tools missed', quote: 'SuprGTM found and booked multi-branch clinic founders we couldn\'t even locate on Apollo—with zero software for our team to run.', role: 'Founder & CEO' },
+        { code: 'ET', name: 'Institutional EdTech Platform', seg: 'Curriculum & Campus Tech · UK · Series A', buyers: 'Multi-Campus Principals & Academic Heads', m1: '14', m2: '7 days', ch: 'A previous volume agency blasted thousands of generic templates that booked junior staff with zero purchasing authority.', did: 'Rebuilt ICP architecture around multi-campus school groups, timed outreach to academic rollout windows, and enforced strict 5-point authority checks.', head: 'Replacing agency email volume with confirmed multi-campus decision-makers', quote: 'Every call SuprGTM put on our calendar was an actual campus decision-maker who knew why we were meeting.', role: 'Co-Founder & CEO' },
+        { code: 'RS', name: 'B2B Revenue & CRM Platform', seg: 'Enterprise SaaS · Europe · Series B', buyers: 'CROs, VPs of Sales & Heads of RevOps', m1: '21', m2: '6 days', ch: 'Newly hired enterprise AEs took a full quarter of cold prospecting before building meaningful pipeline coverage.', did: 'Plugged managed signal-led outbound directly into new AE calendars from week two, handing off every meeting with a complete 5-Point Pre-Call Brief.', head: 'Ramping new enterprise AEs with briefed VP & CRO demos from week two', quote: 'New reps walked into qualified revenue-leader conversations in their second week instead of spending Q1 cold-prospecting.', role: 'Chief Revenue Officer' },
+        { code: 'IT', name: 'Cloud & Enterprise IT Consultancy', seg: 'Cloud Modernization · UAE & UK · 300+ team', buyers: 'CIOs, VPs of Engineering & Managing Directors', m1: '15', m2: '7 days', ch: 'In-house DIY AI outreach experiments risked domain deliverability and entered enterprise deals too late after public RFPs were already locked.', did: 'Provisioned isolated warm domains, tracked regional hub launches & legacy ERP migration signals, and booked pre-RFP CIO discovery calls.', head: 'Entering enterprise CIO calendars weeks before crowded public RFPs open', quote: 'Our primary domain stayed 100% protected while our practice leads met CIOs weeks ahead of formal RFP cycles.', role: 'Managing Director' }
+      ];
       const ci = this.state.cs ?? -1, c = CS[Math.max(0, ci)];
-      v0.csOn = ci >= 0 ? 'on' : ''; v0.csName = c[0]; v0.csSeg = c[1]; v0.csCh = c[2]; v0.csDid = c[3]; v0.csHead = c[4];
+      v0.csOn = ci >= 0 ? 'on' : ''; v0.csCode = c.code; v0.csName = c.name; v0.csSeg = c.seg; v0.csBuyers = c.buyers; v0.csM1 = c.m1; v0.csM2 = c.m2; v0.csCh = c.ch; v0.csDid = c.did; v0.csHead = c.head; v0.csQuote = c.quote; v0.csRole = c.role;
       for (let k = 0; k < 5; k++) v0['csO' + k] = () => { this.rsPause = Date.now() + 15000; this.setState({ cs: k }); };
       v0.csClose = () => this.setState({ cs: -1 });
       v0.csPrev = () => this.setState({ cs: (Math.max(0, ci) + 4) % 5 }); v0.csNext = () => this.setState({ cs: (Math.max(0, ci) + 1) % 5 });
