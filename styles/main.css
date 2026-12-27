@@ -2030,7 +2030,12 @@ section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,se
 .pcrow{height:auto!important}
 }
 
-.rvh{display:none!important}.rv{opacity:1!important}
+/* Progressive disclosure: hides secondary text blocks until hovered/tapped — zero content deleted */
+.rvw{display:block;cursor:pointer}
+.rvh{display:inline-flex!important;align-items:center;gap:8px;font-size:14px;font-weight:500;color:#6E7D76;transition:opacity .25s ease,max-height .3s ease;max-height:40px;overflow:hidden}
+.rv{display:block;opacity:0;max-height:0;overflow:hidden;transition:opacity .35s ease,max-height .42s cubic-bezier(.22,1,.36,1)}
+.hbcard:hover .rv,.hbcard.mv .rv,.hbcard:focus-visible .rv,.ksbody:hover .rv,.wy:hover .rv,.wy:focus-within .rv,.rvw.rvw-open .rv{opacity:1!important;max-height:320px}
+.hbcard:hover .rvh,.hbcard.mv .rvh,.hbcard:focus-visible .rvh,.ksbody:hover .rvh,.wy:hover .rvh,.wy:focus-within .rvh,.rvw.rvw-open .rvh{opacity:0!important;max-height:0;margin:0}
 .rcur{display:none!important}
 .fcur:not(.on){opacity:0!important}
 .fcur.snap{transition:opacity .2s ease!important}
@@ -2135,6 +2140,8 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .ftcol b{font-size:18.5px}
   .ftcol a{font-size:17.5px}
   .ftcol a.ftsoc{font-size:16.5px;padding:8px 16px}
+  .tkt{grid-template-columns:180px minmax(0,1fr) auto!important}
+  .tkt:before,.tkt:after{left:168px!important}
   .ftbar{padding:28px 12px 36px;font-size:16px}
 }
 @media (min-width:1181px){
@@ -2178,9 +2185,24 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .pband{height:60px}
   .plogo{width:136px;height:44px;font-size:13.5px}
 
-  /* 4. Problem Section Header (Fixes 124px crushed heading) */
+  /* 4. Problem Section Header & Mobile Tap Accordion (1 card open at a time) */
   .pchead{flex-direction:column!important;align-items:flex-start!important;gap:16px!important;margin-bottom:24px!important}
   .pcmore{align-self:flex-start}
+  .pccard{cursor:pointer!important}
+  .pccard:not(.on) .pcfull{padding:16px 20px!important}
+  .pccard:not(.on) .pctext h3{margin:2px 0 0!important;font-size:18px!important}
+  .pccard:not(.on) .pctext p{display:none!important}
+
+  /* 4b. Plans Tickets (Fixes Managed Monthly text overlap in mobile view) */
+  .tkt{grid-template-columns:1fr!important;border-radius:22px!important}
+  .tkt:before,.tkt:after{display:none!important}
+  .tks{flex-direction:row!important;flex-wrap:wrap;align-items:baseline!important;gap:8px 12px!important;border-right:0!important;border-bottom:1.5px dashed #DCE3DF!important;padding:18px 20px!important}
+  .tkt.on .tks{border-bottom-color:rgba(255,255,255,.28)!important}
+  .tks b,.tks b.sm{font-size:36px!important;line-height:1.05!important}
+  .tkm{padding:18px 20px!important}
+  .tkm h3{font-size:24px!important}
+  .tkm p{font-size:15px!important}
+  .tkgo{margin:0 20px 20px!important;justify-content:center!important}
 
   /* 5. Compare Summary Cards */
   .wwhead{margin-bottom:20px}

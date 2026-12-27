@@ -180,6 +180,13 @@ export class Component extends DCLogic {
     }, 45);
     this.icPos = () => { const b = document.querySelector('nav.up .btn'); if (b) { const r = b.getBoundingClientRect(); this.setState({ icX: Math.round(r.left + r.width * 0.32 - 12), icY: Math.round(r.bottom - 14 - 8) }); } };
     this.onIc = () => { const y = window.scrollY || document.documentElement.scrollTop || 0; const c = y > 160; if (c !== !!this.state.icChat) this.setState({ icChat: c }); };
+    this.onRvw = (e) => {
+      const rvw = e.target && e.target.closest ? e.target.closest('.rvw') : null;
+      if (rvw && !rvw.closest('.hbcard')) {
+        rvw.classList.toggle('rvw-open');
+      }
+    };
+    document.addEventListener('click', this.onRvw);
     this.onKey = (e) => { if (e.key === 'Escape' && this.state.mobOpen) this.setState({ mobOpen: false }); };
     window.addEventListener('keydown', this.onKey);
     window.addEventListener('scroll', this.onIc, { passive: true });
@@ -188,6 +195,7 @@ export class Component extends DCLogic {
     this.onS();
   }
   componentWillUnmount() {
+    document.removeEventListener('click', this.onRvw);
     window.removeEventListener('keydown', this.onKey);
     clearTimeout(this.icT); window.removeEventListener('scroll', this.onIc);
     ['Pc', 'Ww', 'Hb', 'Ks', 'Wy', 'Rs', 'Fq', 'Bk'].forEach((k) => this.clearHintTimers && this.clearHintTimers(k));
@@ -425,7 +433,7 @@ export class Component extends DCLogic {
       ['Which channels do you use?', 'Email from Gmail or Outlook, LinkedIn connection requests and messages, browser calls in India, the US and the UAE, and two-way SMS in the US. We use the channel each buyer actually answers.'],
       ['Is this a tool or a service?', 'A service, run on our own platform. You get meetings, briefs and a weekly report, and you can look inside any time to see every email, message and call.']
     ];
-    const fq = this.state.fq ?? 0;
+    const fq = this.state.fq ?? -1;
     v.faqs = FQ.map(([q, a], k) => ({ q, a, c: fq === k ? 'on' : '', ex: fq === k ? 'true' : 'false', go: () => { this.fqPause = Date.now() + 12000; this.setState({ fq: fq === k ? -1 : k }); } }));
     // Booking
     const MN = ['January','February','March','April','May','June','July','August','September','October','November','December'];
