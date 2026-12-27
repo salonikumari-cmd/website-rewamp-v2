@@ -2069,3 +2069,88 @@ section.sl{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
 section.sk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
 section.tm{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
 section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
+
+/* ===== Balanced 50/50 Midpoint Scale (Low Side Padding, Crisp Readability) ===== */
+section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,section.tm,section.fitx,section.tk,section.fd,section.fq,section.bk,section.fc,section.smp{padding:68px 20px!important}
+.chap,.pcwrap,.wwhead,.wwstage,.wwsum,.msgrid,.hb,.kshead,.ksgrid,.skin,.smpbox,.wyxh,.wywrap,.rstop,.rscard,.tmhead,.tmgrid,.msq2,.fitin,.tkin,.fdbox,.fqtitle,.fqgrid,.fcbox,.ftbox,.ftbar{max-width:1160px!important}
+.bkhead,.bkwin{max-width:1090px!important}
+
+/* Midpoint Typography */
+.h1{font-size:54px!important}
+.pch,.wwhead h2,.msleft h2,.kshead h2,.wyxh h2,.rstop h2,.tmhead h2,.fith,.tkin h2,.skl h2,.fdleft h2,.fqtitle,.bkhead h2,.smpl h2,.fcbox h2{font-size:40px!important;line-height:1.08!important}
+.pcsub,.mssub,.lead,.rssub,.tksub,.tmhead p,.skl>p,.fdleft>p,.bkhead p,.smpl p{font-size:16px!important}
+.pstats{max-width:940px;margin-bottom:32px}
+.pstats b{font-size:39px}
+
+/* Midpoint Section Interiors */
+@media (min-width:761px){
+  .pcrow{height:385px;gap:14px}
+  .pcfull{width:100%;max-width:585px;padding:30px;gap:22px}
+  .pctext h3{font-size:30px}
+  .pcvis{width:246px;padding:15px}
+  .wwstage{height:665px}
+  .wwtabs{max-width:880px;padding-top:34px}
+  .wwlines{width:880px;margin-left:-440px;top:80px;height:74px}
+  .wwdeck{top:154px;transform:scale(.92);transform-origin:top center}
+}
+.hbcard{padding:28px 28px 22px}
+.hbic{width:70px;height:70px}
+.hbtt{margin-top:28px;font-size:34px}
+.hbds{font-size:15.5px}
+.ksblk h3{font-size:35px!important}
+.ksdia{min-height:425px;padding:26px 26px 30px}
+@media (min-width:1181px){
+  .wywrap{grid-template-columns:535px minmax(0,1fr);gap:68px}
+  .wyrev .wywrap{grid-template-columns:minmax(0,1fr) 535px}
+}
+.wypanel{height:550px;padding:0 42px}
+.wyask,.wyans{left:40px;right:40px}
+.tmgrid{height:560px;gap:22px}
+.tmtrack,.tmdup{gap:22px}
+.tmcard{padding:26px 28px}
+.tmcard blockquote{font-size:17px}
+.tmav{width:48px;height:48px}
+.tmcard figcaption b{font-size:16.5px}
+.tmcard figcaption i{font-size:14.5px}
+.fdbox{padding:56px 56px;gap:42px}
+.fdmain,.gbtn{font-size:17.5px;padding:10px 12px 10px 26px}
+.fdmain span,.gbtn span{width:44px;height:44px}
+.fdghost{height:64px;padding:0 34px;font-size:17.5px}
+.fdcard{width:208px;padding:15px 15px 18px}
+.fdphoto{height:256px}
+.fdmeta b{font-size:20px}
+.fdmeta span{font-size:16px}
+.fqcard{padding:52px 48px}
+.fqcard h3{font-size:44px}
+.fqcard p{font-size:17.5px;margin:20px 0 30px}
+.fqimg{height:280px;margin-top:36px}
+.fqlist{padding:24px 46px}
+.fqq{font-size:28px;padding:28px 0}
+.fqa p{font-size:16.5px;padding:0 40px 28px 0}
+@media (min-width:1001px){
+  .bkwin{grid-template-columns:270px minmax(0,1fr)!important;min-height:545px}
+  .bkpick{grid-template-columns:minmax(0,1fr) 260px}
+}
+.bkinfo h3{font-size:25px}
+.bkinfo li{font-size:16px}
+.bkd{font-size:16.5px}
+.bktb,.bkok{height:50px;font-size:16.5px}
+.ftbox{padding:62px 64px 0}
+.ftabout{font-size:23px;max-width:440px}
+.ftctas{margin-top:46px;gap:26px}
+.ftct{font-size:36px}
+.ftct i{width:40px;height:40px}
+.ftcs{font-size:17px;margin-top:10px}
+.ftcol{gap:14px}
+.ftcol b{font-size:18.5px}
+.ftcol a{font-size:17.5px}
+.ftcol a.ftsoc{font-size:16.5px;padding:8px 16px}
+.ftbar{padding:28px 12px 36px;font-size:16px}
+
+@media (max-width:760px){
+  section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,section.tm,section.fitx,section.tk,section.fd,section.fq,section.bk,section.fc,section.smp{padding:48px 16px!important}
+  .h1,section h1{font-size:36px!important}
+  .pch,.wwhead h2,.msleft h2,.kshead h2,.wyxh h2,.rstop h2,.tmhead h2,.fith,.tkin h2,.skl h2,.fdleft h2,.fqtitle,.bkhead h2,.smpl h2,.fcbox h2{font-size:30px!important}
+  .fdcard{width:auto}
+  .ftbox{padding:38px 22px 0}
+}
