@@ -26,13 +26,28 @@ export function renderHeroSection($) {
       <a class="btn" href="#book" style="display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 15px; border-radius: 10px; color: #fff; font-size:14px; font-weight: 600">Book a call <svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
     </div>
   </nav>
-  <div class="hero-copy" style="position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; margin-top: 76px; padding: 0 24px">
-    
-    <h1 class="h1 up" style="margin: 0; font-size:48px; line-height: 1.06; font-weight: 600; letter-spacing: -0.04em; color: #141414; animation-delay: .16s">Closing is the job.<br /><span style="color: #0B3D2E">Chasing shouldn't be.</span></h1>
-    <p class="up" style="max-width: 430px; margin: 18px 0 0; font-size:15.5px; line-height: 1.6; color: #4A4A4A; animation-delay: .24s">We find the buyer, reach them by email, LinkedIn and phone, handle the replies and check the fit. You get a calendar invite.</p>
-    
-    
-    
+  <div class="hero-copy" style="position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; text-align: center; margin-top: 72px; padding: 0 24px">
+    <p class="eyb up" style="margin: 0 0 18px"><b>Managed AI</b><span>B2B Sales Development Service</span><i></i></p>
+    <h1 class="h1 up" style="margin: 0; font-size:56px; line-height: 1.05; font-weight: 600; letter-spacing: -0.042em; color: #141414; animation-delay: .12s">Closing is the job.<br /><span style="color: #0B3D2E">Chasing shouldn't be.</span></h1>
+    <p class="up" style="max-width: 500px; margin: 20px 0 0; font-size:17px; line-height: 1.6; color: #4A4A4A; animation-delay: .2s">Our internal multi-agent workforce and GTM operators research your market, reach verified decision-makers across email, LinkedIn and phone, and book 5-point vetted meetings onto your calendar.</p>
+    <div class="up hero-actions" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px; margin-top: 28px; animation-delay: .28s">
+      <a class="btn" href="#book" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 13px; color: #fff; font-size: 15.5px; font-weight: 600">Book a 30-min strategy call <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="hero-sec-btn" href="#sample">Or try free on 1 target account</a>
+    </div>
+    <p class="hmicro up" style="animation-delay: .34s">We sell outcomes, not software · Live in 5–7 days · 0 dashboards to run</p>
+
+    <div class="hinv up" style="animation-delay: .42s">
+      <div class="hinvh">
+        <span class="hinvic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+        <div><b>Discovery Call · CISO, Series B FinTech (420 employees)</b><small>Tue · 11:00 – 11:30 AM · Google Meet · Synced to HubSpot</small></div>
+        <span class="hinvok">5 / 5 Verified</span>
+      </div>
+      <div class="hinvb">
+        <div class="hinvp"><i class="ksav a1">VR</i><div><b>Vikram Rao</b><small>CISO · Budget Owner</small></div></div>
+        <div class="hinvw"><span>Why they said yes</span><b>Posted on Q1 SOC 2 vendor bottlenecks + hiring 3 Cloud Security Engineers.</b></div>
+        <div class="hinvc"><i>ICP &amp; authority verified</i><i>Isolated warm domain</i><i>AE Pre-Call Brief attached</i></div>
+      </div>
+    </div>
   </div>
 </section>`;
 }

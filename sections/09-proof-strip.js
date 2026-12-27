@@ -1,12 +1,33 @@
-/* Proof Stats & Client Logo Strip (.psec) */
+/* Proof Stats & Verticals Strip (.psec) */
 import { html } from '../scripts/runtime.js';
 
 export function renderProofStripSection($) {
   return html`<section class="psec">
-  <div class="pstats"><div><b>[X]</b><span>Meetings held last month</span></div><div><b>[Y]</b><span>Led to a second call</span></div><div><b>[N]</b><span>Clients. Ask any of them.</span></div></div>
-  <p class="plabel">Trusted by B2B sales teams</p>
+  <div class="pstats">
+    <div><b>5–7d</b><span>From kickoff to live outbound</span></div>
+    <div><b>5 / 5</b><span>Qualification checks before booking</span></div>
+    <div><b>0</b><span>Software seats or SDRs for you to manage</span></div>
+  </div>
+  <p class="plabel">Booking verified decision-makers across B2B verticals</p>
   <div class="pband"><div class="pline" style="top: 0"></div><div class="pline" style="bottom: 0"></div>
-    <div class="pwrap"><div class="pmq"><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div><div data-picture-slot="contain" class="plogo">Client logo</div></div></div>
+    <div class="pwrap"><div class="pmq">
+      <div class="plogo vpill">Cybersecurity · CISOs</div>
+      <div class="plogo vpill">B2B SaaS · CROs &amp; VPs</div>
+      <div class="plogo vpill">Healthcare · 20+ Clinic Chains</div>
+      <div class="plogo vpill">HR Tech · CHROs</div>
+      <div class="plogo vpill">Cloud &amp; IT · CIOs</div>
+      <div class="plogo vpill">EdTech · Principals</div>
+      <div class="plogo vpill">FinTech · Heads of Risk</div>
+      <div class="plogo vpill">Consulting · Managing Partners</div>
+      <div class="plogo vpill">Cybersecurity · CISOs</div>
+      <div class="plogo vpill">B2B SaaS · CROs &amp; VPs</div>
+      <div class="plogo vpill">Healthcare · 20+ Clinic Chains</div>
+      <div class="plogo vpill">HR Tech · CHROs</div>
+      <div class="plogo vpill">Cloud &amp; IT · CIOs</div>
+      <div class="plogo vpill">EdTech · Principals</div>
+      <div class="plogo vpill">FinTech · Heads of Risk</div>
+      <div class="plogo vpill">Consulting · Managing Partners</div>
+    </div></div>
   </div>
 </section>`;
 }
