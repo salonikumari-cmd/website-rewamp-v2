@@ -1,5 +1,5 @@
 """
-SuprGTM Website Revamp v2 — Local Web Server (Port 8002 by default)
+SuprGTM Website v2 — Local Web Server (Port 8002 by default)
 """
 import http.server
 import socketserver

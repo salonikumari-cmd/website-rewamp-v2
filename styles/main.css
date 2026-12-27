@@ -1384,11 +1384,11 @@ section p{max-width:100%}
 @media (prefers-reduced-motion:reduce){.seen .rcur{animation:none}.seen .rv,.seen .rvh{transition-delay:0s}}
 
 /* painterly backdrops */
-.ksdia{background:#E6ECE8 url(../assets/images/backdrop-1.jpg) center/cover no-repeat}
-.wwstage{background:#F6EEDC url(../assets/images/backdrop-4.jpg) center/cover no-repeat!important}
-.fqimg{background:#0B3D2E url(../assets/images/backdrop-6.jpg) center/cover no-repeat!important}
-section.bk{background:#F3F6F4 url(../assets/images/backdrop-5.jpg) center/cover no-repeat;padding-top:128px!important;padding-bottom:128px!important}
-section.tm{background:#F7F4EC url(../assets/images/backdrop-4.jpg) center/cover no-repeat;padding-top:128px!important;padding-bottom:128px!important}
+.ksdia{background:#E6ECE8 url(../assets/wash-mint.jpg) center/cover no-repeat}
+.wwstage{background:#F6EEDC url(../assets/wash-cream.jpg) center/cover no-repeat!important}
+.fqimg{background:#0B3D2E url(../assets/wash-ember.jpg) center/cover no-repeat!important}
+section.bk{background:#F3F6F4 url(../assets/wash-sage.jpg) center/cover no-repeat;padding-top:128px!important;padding-bottom:128px!important}
+section.tm{background:#F7F4EC url(../assets/wash-cream.jpg) center/cover no-repeat;padding-top:128px!important;padding-bottom:128px!important}
 .tmgrid{-webkit-mask-image:linear-gradient(180deg,transparent,#000 12%,#000 85%,transparent);mask-image:linear-gradient(180deg,transparent,#000 12%,#000 85%,transparent)}
 .bksteps li.on{background:#fff}
 .bkhead p{color:#3E4642}
@@ -1405,7 +1405,7 @@ section.tm{background:#F7F4EC url(../assets/images/backdrop-4.jpg) center/cover 
 .ft.seen .ftword span{animation:ftsplash1 2.6s cubic-bezier(.65,0,.35,1) .15s both,ftsplash 6s cubic-bezier(.65,0,.35,1) 4s infinite!important}
 @keyframes ftsplash1{from{background-position:100% 0}to{background-position:0 0}}
 /* results realism */
-.rsmap{background:#F4F8F6 url(../assets/images/backdrop-1.jpg) center/cover no-repeat!important}
+.rsmap{background:#F4F8F6 url(../assets/wash-mint.jpg) center/cover no-repeat!important}
 .rsdots circle{fill:#1F6B4F}
 .rsglobe{filter:drop-shadow(0 -10px 30px rgba(31,122,90,.12))}
 /* compare: realistic browser */
@@ -1521,7 +1521,7 @@ section.tm{background:#F7F4EC url(../assets/images/backdrop-4.jpg) center/cover 
 .cspcrumb{font-size:14px;color:#7A837E}
 .cspnav{margin-left:auto;display:flex;gap:6px}.cspnav button{width:36px;height:36px;border:0;border-radius:10px;background:#fff;box-shadow:inset 0 0 0 1px #DCE3DF;font-size:20px;color:#141414}
 .cspin{max-width:1080px;margin:0 auto;padding:56px 32px 96px}
-.csphero{padding:48px;border-radius:28px;background:#0B3D2E url(../assets/images/backdrop-6.jpg) center/cover;color:#fff}
+.csphero{padding:48px;border-radius:28px;background:#0B3D2E url(../assets/wash-ember.jpg) center/cover;color:#fff}
 .csplogo{width:72px;height:72px;border-radius:16px;background:rgba(255,255,255,.92);color:#5C6560;font-size:13px;display:flex;align-items:center;justify-content:center;overflow:hidden}
 .cspseg{margin:22px 0 8px;font-size:15px;color:#CFE5DA}
 .csphero h2{margin:0;max-width:720px;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:52px;line-height:1.05;letter-spacing:-.02em}
@@ -1716,7 +1716,7 @@ section.sk,section.eg{padding:64px 16px!important}
 }
 
 /* stack v2: integration hub */
-section.sk2{padding:96px 24px!important;background:#F7F4EC url(../assets/images/backdrop-4.jpg) center/cover no-repeat}
+section.sk2{padding:96px 24px!important;background:#F7F4EC url(../assets/wash-cream.jpg) center/cover no-repeat}
 .sk2in{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:48px;align-items:center}
 .sk2txt h2,.eg2head h2{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:54px;line-height:1.03;letter-spacing:-.015em;color:#141414}
 .sk2txt>p,.eg2head p{margin:16px 0 0;max-width:480px;font-size:18px;line-height:1.6;color:#4F5853}
@@ -1737,7 +1737,7 @@ section.eg2{padding:96px 24px!important;background:#fff}
 .eg2head{max-width:1180px;margin:0 auto;text-align:center}.eg2head p{margin-left:auto;margin-right:auto}
 .eg2grid{max-width:1000px;margin:44px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .eg2c{position:relative;display:flex;flex-direction:column;padding:30px;border-radius:26px;background:#F2F7F4;box-shadow:inset 0 0 0 1px #E1EAE5}
-.eg2c.on{background:#0B3D2E url(../assets/images/backdrop-6.jpg) center/cover no-repeat;color:#fff;box-shadow:0 30px 50px -30px rgba(11,61,46,.7)}
+.eg2c.on{background:#0B3D2E url(../assets/wash-ember.jpg) center/cover no-repeat;color:#fff;box-shadow:0 30px 50px -30px rgba(11,61,46,.7)}
 .eg2tag{position:absolute;top:22px;right:22px;padding:5px 12px;border-radius:999px;background:#fff;color:#0B3D2E;font-size:13px;font-weight:700}
 .eg2top{display:flex;flex-direction:column;gap:6px;padding-bottom:18px;border-bottom:1px solid rgba(11,61,46,.1)}
 .eg2c.on .eg2top{border-bottom-color:rgba(255,255,255,.18)}
@@ -1768,12 +1768,12 @@ section.sk2,section.eg2{padding:64px 16px!important}
 
 /* problem cards: painterly backdrops instead of dark green */
 .pcvis{background:#EEF3EF center/cover no-repeat!important;box-shadow:inset 0 0 0 1px rgba(11,61,46,.06)}
-.pcrow>.pccard:nth-of-type(1) .pcvis{background-image:url(../assets/images/backdrop-1.jpg)!important}
-.pcrow>.pccard:nth-of-type(2) .pcvis{background-image:url(../assets/images/backdrop-2.jpg)!important}
-.pcrow>.pccard:nth-of-type(3) .pcvis{background-image:url(../assets/images/backdrop-3.jpg)!important}
-.pcrow>.pccard:nth-of-type(4) .pcvis{background-image:url(../assets/images/backdrop-4.jpg)!important}
-.pcrow>.pccard:nth-of-type(5) .pcvis{background-image:url(../assets/images/backdrop-5.jpg)!important}
-.pcrow>.pccard:nth-of-type(6) .pcvis{background-image:url(../assets/images/backdrop-6.jpg)!important}
+.pcrow>.pccard:nth-of-type(1) .pcvis{background-image:url(../assets/wash-mint.jpg)!important}
+.pcrow>.pccard:nth-of-type(2) .pcvis{background-image:url(../assets/wash-butter.jpg)!important}
+.pcrow>.pccard:nth-of-type(3) .pcvis{background-image:url(../assets/wash-blush.jpg)!important}
+.pcrow>.pccard:nth-of-type(4) .pcvis{background-image:url(../assets/wash-cream.jpg)!important}
+.pcrow>.pccard:nth-of-type(5) .pcvis{background-image:url(../assets/wash-sage.jpg)!important}
+.pcrow>.pccard:nth-of-type(6) .pcvis{background-image:url(../assets/wash-ember.jpg)!important}
 .pcvis .v1 .vf{color:#3E5A4E!important;border-top-color:rgba(11,61,46,.15)!important}
 .pcvis .v{filter:drop-shadow(0 14px 22px rgba(11,61,46,.18))}
 
@@ -1781,7 +1781,7 @@ section.sk2,section.eg2{padding:64px 16px!important}
 
 /* final CTA */
 section.fc{padding:96px 24px!important}
-.fcbox{max-width:1180px;margin:0 auto;padding:80px 64px;border-radius:36px;text-align:center;color:#fff;background:#0B3D2E url(../assets/images/backdrop-6.jpg) center/cover no-repeat;box-shadow:0 40px 80px -50px rgba(11,61,46,.8)}
+.fcbox{max-width:1180px;margin:0 auto;padding:80px 64px;border-radius:36px;text-align:center;color:#fff;background:#0B3D2E url(../assets/wash-ember.jpg) center/cover no-repeat;box-shadow:0 40px 80px -50px rgba(11,61,46,.8)}
 .fck{margin:0;font-size:15px;font-weight:600;color:#BFE6D2}
 .fcbox h2{margin:14px auto 0;max-width:820px;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:64px;line-height:1.02;letter-spacing:-.015em}
 .fcs{margin:20px auto 0;max-width:600px;font-size:18px;line-height:1.6;color:#E3F1EA}
@@ -1893,7 +1893,7 @@ section.tk{padding:96px 24px!important;background:#F6F8F7}
 .tkm h3{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:32px;line-height:1.1;color:#141414}
 .tkm p{margin:8px 0 0;font-size:16px;line-height:1.5;color:#4F5853}
 .tkgo{display:inline-flex;align-items:center;gap:10px;margin-right:28px;padding:13px 20px;border-radius:999px;background:#0B3D2E;color:#fff;font-size:15px;font-weight:600;white-space:nowrap}
-.tkt.on{background:#0B3D2E url(../assets/images/backdrop-6.jpg) center/cover no-repeat;box-shadow:none}
+.tkt.on{background:#0B3D2E url(../assets/wash-ember.jpg) center/cover no-repeat;box-shadow:none}
 .tkt.on .tks{border-right-color:rgba(255,255,255,.3)}
 .tkt.on .tkl{color:#BFE6D2}.tkt.on .tks b,.tkt.on .tkm h3{color:#fff}.tkt.on .tku,.tkt.on .tkm p{color:#DCEFE5}
 .tkt.on .tkgo{background:#fff;color:#0B3D2E}
@@ -1955,7 +1955,7 @@ section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,se
 .wws:focus-visible{outline:2px solid #FB4F14;outline-offset:2px}
 /* free sample */
 section.smp{padding:88px 24px!important;background:transparent}
-.smpbox{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;max-width:1280px;margin:0 auto;padding:56px;box-sizing:border-box;border-radius:28px;background:#E7F1EB url(../assets/images/backdrop-1.jpg) center/cover no-repeat}
+.smpbox{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center;max-width:1280px;margin:0 auto;padding:56px;box-sizing:border-box;border-radius:28px;background:#E7F1EB url(../assets/wash-mint.jpg) center/cover no-repeat}
 .smpl h2{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:52px;line-height:1.06;letter-spacing:-.015em;color:#141414}
 .smpl p{margin:16px 0 0;max-width:520px;font-size:18px;line-height:1.55;color:#3F4A45}
 .smpt{margin:24px 0 0;padding:0;list-style:none;display:grid;gap:10px}
@@ -2029,3 +2029,5 @@ section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,se
 .fitrow p{font-size:21px}
 .pcrow{height:auto!important}
 }
+
+.rvh{display:none!important}.rv{opacity:1!important}
