@@ -9,10 +9,14 @@ export function renderHeroSection($) {
     <a href="#top" aria-label="SuprGTM home" style="display: flex"><img src="assets/logo.png" alt="SuprGTM" style="height: 40px; width: auto; display: block" /></a>
     <div style="display: flex; align-items: center; gap: 18px">
       <div class="links hdr-links">
+        <a class="hdr-link" href="#solution">What we do</a>
+        <a class="hdr-link" href="#how">How it works</a>
         <a class="hdr-link" href="#how">Services</a>
         <a class="hdr-link" href="#fit">Industries</a>
         <a class="hdr-link" href="#results">Customers</a>
+        <a class="hdr-link" href="#results">Results</a>
         <a class="hdr-link" href="#compare">Why SuprGTM</a>
+        <a class="hdr-link" href="#faq">FAQ</a>
         <div class="nav-dd">
           <a class="hdr-link nav-dd-trig" href="#founders">Company</a>
           <div class="nav-dd-menu">

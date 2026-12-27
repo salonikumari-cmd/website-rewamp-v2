@@ -5,10 +5,14 @@ export function renderStickyHeader($) {
   return html`<header class="uxhd ${$('uxOn')}">
   <a href="#top" aria-label="SuprGTM home"><img src="assets/logo.png" alt="SuprGTM" /></a>
   <nav class="hdr-links" aria-label="Primary">
+    <a class="hdr-link" href="#solution">What we do</a>
+    <a class="hdr-link" href="#how">How it works</a>
     <a class="hdr-link" href="#how">Services</a>
     <a class="hdr-link" href="#fit">Industries</a>
     <a class="hdr-link" href="#results">Customers</a>
+    <a class="hdr-link" href="#results">Results</a>
     <a class="hdr-link" href="#compare">Why SuprGTM</a>
+    <a class="hdr-link" href="#faq">FAQ</a>
     <div class="nav-dd">
       <a class="hdr-link nav-dd-trig" href="#founders">Company</a>
       <div class="nav-dd-menu">
