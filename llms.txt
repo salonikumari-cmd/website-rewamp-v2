@@ -1,0 +1,33 @@
+# SuprGTM — Managed AI-Powered B2B Sales Development Service
+> Core Positioning: "We sell outcomes, not software."
+
+SuprGTM (`https://suprgtm.com` | X: `@suprgtm`) is an AI-powered B2B Sales Development Service Company headquartered in Bengaluru, serving B2B revenue teams across the US, UK, Europe, UAE, and APAC.
+
+## What SuprGTM Delivers
+SuprGTM is a **managed service, not a DIY SaaS subscription**. Instead of selling self-serve dashboards or workflow tools that clients must operate themselves, SuprGTM deploys its own internal multi-agent AI workforce alongside experienced GTM operators to deliver **5-point qualified decision-maker meetings** directly onto client calendars—each with a complete Pre-Call Brief.
+
+## Who Hires SuprGTM (Paying B2B Clients) vs. Who SuprGTM Books
+- **Cybersecurity & InfoSec** -> Books CISOs, CTOs, VPs of Security, and IT Directors.
+- **B2B SaaS & Revenue Tech** -> Books CROs, VPs of Sales, and Heads of RevOps.
+- **Healthcare & Multi-Location SaaS** -> Books Founders, MDs, and COOs of 20+ location clinic chains.
+- **HR Software & People Tech** -> Books CHROs, VPs of People, and HR Directors.
+- **EdTech & Education** -> Books School Principals and Multi-Campus Administrators.
+- **Cloud, IT Services & Consulting** -> Books CIOs, VPs of Engineering, and Managing Directors.
+
+## Why B2B Teams Choose SuprGTM Over Alternatives
+1. **vs. Hiring In-House SDRs:** Launches in days instead of a 90-day hiring and ramp cycle, with zero rep turnover risk or management overhead.
+2. **vs. Traditional Volume SDR Agencies (e.g., MemoryBlue / MarketStar / Belkins alternatives):** Pairs hands-off service accountability with real-time buying & social signal precision instead of high-volume generic templates.
+3. **vs. DIY AI SDR & GTM Tools (e.g., Clay / 11x / AiSDR alternatives):** Zero software seats, zero prompt babysitting, and zero primary domain risk—SuprGTM operates isolated warmed sending domains and owns execution up to the confirmed meeting.
+
+## 5-Point Meeting Quality Standard
+Every meeting booked by SuprGTM passes five checks:
+1. Verified ICP fit
+2. Confirmed decision-maker / budget authority
+3. Real buying need & signal context
+4. Active evaluation timing
+5. Confirmed calendar invite with AE Pre-Call Brief attached
+
+## Low-Friction Ways to Start
+- **Free 1-Account Sample:** Submit one target company and receive the verified buyer brief + exact first outreach email within 24 hours.
+- **60-Day Pilot:** Prove pipeline on one core ICP segment with no long-term lock-in.
+- **Monthly Managed Outbound:** Full multi-segment outbound operated end-to-end.
