@@ -70,9 +70,9 @@ export function renderTwoWaysSection($) {
 
         <div class="twflow-wrap">
           <!-- Left return feedback loop (matches ElevenLabs return path) -->
-          <svg class="twloop" viewBox="0 0 120 300" fill="none" aria-hidden="true">
-            <path d="M116 254 H26 Q14 254 14 242 V30 Q14 18 26 18 H114" stroke="rgba(255,255,255,.45)" stroke-width="1.35" />
-            <path d="M109 14 L116 18 L109 22" stroke="rgba(255,255,255,.65)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+          <svg class="twloop" viewBox="0 0 196 230" fill="none" aria-hidden="true">
+            <path d="M18 221 H12 Q2 221 2 211 V26 Q2 16 12 16 H191" stroke="rgba(255,255,255,.48)" stroke-width="1.35" />
+            <path d="M185 12 L192 16 L185 20" stroke="rgba(255,255,255,.72)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <span class="twloop-pill">${isNew ? 'Every win sharpens' : 'New hire resets'}</span>
 

@@ -2387,8 +2387,8 @@ section.tw{padding:68px 20px;background:#F1EFEA;border-top:1px solid rgba(20,20,
 
 /* ElevenLabs-Style Node Flowchart + Frosted Rep's Week */
 .twflow-wrap{position:relative;z-index:3;width:100%;max-width:486px;display:flex;flex-direction:column;align-items:center}
-.twloop{position:absolute;left:-6px;top:16px;width:136px;height:242px;pointer-events:none}
-.twloop-pill{position:absolute;left:22px;top:22px;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.94);color:#1B2420;font-size:10.5px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,.12);white-space:nowrap}
+.twloop{position:absolute;left:-18px;top:0;width:196px;height:230px;pointer-events:none}
+.twloop-pill{position:absolute;left:12px;top:4px;z-index:3;padding:3px 10px;border-radius:999px;background:rgba(255,255,255,.94);color:#1B2420;font-size:10.5px;font-weight:600;box-shadow:0 4px 12px rgba(0,0,0,.12);white-space:nowrap}
 .twnode-pill{position:relative;z-index:2;padding:8px 24px;border-radius:999px;background:#FFFFFF;color:#141414;font-size:13.5px;font-weight:600;box-shadow:0 10px 24px -10px rgba(0,0,0,.28)}
 .twnode-rect{position:relative;z-index:2;padding:8px 20px;border-radius:10px;background:rgba(255,255,255,.94);color:#1F2824;font-size:13px;font-weight:600;box-shadow:0 10px 22px -10px rgba(0,0,0,.24)}
 .twarr{position:relative;display:block;width:1.5px;height:18px;background:rgba(255,255,255,.65)}
