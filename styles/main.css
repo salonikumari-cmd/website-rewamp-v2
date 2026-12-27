@@ -2095,7 +2095,14 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .wwtabs{max-width:880px;padding-top:34px}
   .wwlines{width:880px;margin-left:-440px;top:80px;height:74px}
   .wwdeck{top:154px;transform:scale(.92);transform-origin:top center}
+  .wwsum{display:none!important}
 
+  section.sl{padding:88px 20px 92px!important}
+  .msleft .mssub{margin-top:22px;line-height:1.65}
+  .ms .aectl{padding-bottom:36px}
+  .hb{margin-top:112px!important}
+  .hbtop{margin-bottom:28px}
+  .hbgrid{margin-top:38px;gap:28px}
   .hbcard{padding:28px 28px 22px}
   .hbic{width:70px;height:70px}
   .hbtt{margin-top:28px;font-size:34px}
@@ -2209,6 +2216,11 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .wws{padding:16px 18px;border-radius:16px}
 
   /* 6. Solution Drum & Handover Cards */
+  section.sl{padding:60px 16px 64px!important}
+  .msgrid{gap:28px!important}
+  .ms .aectl{padding-bottom:28px!important}
+  .hb{margin-top:76px!important}
+  .hbgrid{margin-top:26px!important;gap:20px!important}
   .aepill{height:96px;padding:0 16px 0 18px;gap:10px}
   .aedrum{transform:scale(.9);transform-origin:left center}
   .aearr button{width:40px;height:36px}
