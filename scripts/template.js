@@ -9,6 +9,7 @@ import { renderBackToTop } from '../sections/07-back-to-top.js';
 import { renderHeroSection } from '../sections/08-hero.js';
 import { renderProofStripSection } from '../sections/09-proof-strip.js';
 import { renderProblemSection } from '../sections/10-problem.js';
+import { renderTwoWaysSection } from '../sections/10b-two-ways.js';
 import { renderCompareSection } from '../sections/11-compare.js';
 import { renderSolutionSection } from '../sections/12-solution.js';
 import { renderHowItWorksSection } from '../sections/13-how-it-works.js';
@@ -18,6 +19,7 @@ import { renderQualitySection } from '../sections/16-quality.js';
 import { renderResultsSection } from '../sections/17-results.js';
 import { renderTestimonialsSection } from '../sections/18-testimonials.js';
 import { renderWhoItsForSection } from '../sections/19-who-its-for.js';
+import { renderOurModelSection } from '../sections/19b-our-model.js';
 import { renderPlansSection } from '../sections/20-plans.js';
 import { renderFoundersSection } from '../sections/21-founders.js';
 import { renderFaqSection } from '../sections/22-faq.js';
@@ -44,6 +46,7 @@ export function template(v) {
   ${renderHeroSection($)}
   ${renderProofStripSection($)}
   ${renderProblemSection($)}
+  ${renderTwoWaysSection($)}
   ${renderCompareSection($)}
   ${renderSolutionSection($)}
   ${renderHowItWorksSection($)}
@@ -53,6 +56,7 @@ export function template(v) {
   ${renderResultsSection($)}
   ${renderTestimonialsSection($)}
   ${renderWhoItsForSection($)}
+  ${renderOurModelSection($)}
   ${renderPlansSection($)}
   ${renderFoundersSection($)}
   ${renderFaqSection($)}
