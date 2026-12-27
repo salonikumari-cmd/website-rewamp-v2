@@ -2062,10 +2062,7 @@ section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,se
 .mob-cta{margin-top:12px;display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;color:#fff!important;font-size:15.5px;font-weight:600}
 @media (max-width:1000px){.uxhd .nav-burger{margin-left:auto}.uxhd .uxbtn{margin-left:0}}
 
-/* ===== Sculptural Ribbon & Watercolor Parchment Section Backdrops ===== */
-.wwstage{background:#F3C5AF url(../assets/bg-ribbons.jpg) center/cover no-repeat!important}
-.wypanel{background:#F3C5AF url(../assets/bg-ribbons.jpg) center/cover no-repeat!important}
-.wypanel .wyglow{opacity:.25}
+/* ===== Watercolor Parchment Section Backdrops ===== */
 section.sl{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
 section.sk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
 section.tm{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}

@@ -52,7 +52,7 @@ jobs:
           SERVER_PID=$!
           trap "kill $SERVER_PID 2>/dev/null || true" EXIT
           sleep 1
-          for path in "/" "/styles/main.css" "/scripts/app.js" "/scripts/template.js" "/assets/logo.png" "/assets/bg-ribbons.jpg" "/assets/bg-parchment.jpg"; do
+          for path in "/" "/styles/main.css" "/scripts/app.js" "/scripts/template.js" "/assets/logo.png" "/assets/bg-parchment.jpg"; do
             STATUS=$(curl -s -o /dev/null -w "%{http_code}" "http://localhost:8002${path}")
             echo "GET ${path} -> ${STATUS}"
             if [ "$STATUS" != "200" ]; then
