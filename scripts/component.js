@@ -180,12 +180,15 @@ export class Component extends DCLogic {
     }, 45);
     this.icPos = () => { const b = document.querySelector('nav.up .btn'); if (b) { const r = b.getBoundingClientRect(); this.setState({ icX: Math.round(r.left + r.width * 0.32 - 12), icY: Math.round(r.bottom - 14 - 8) }); } };
     this.onIc = () => { const y = window.scrollY || document.documentElement.scrollTop || 0; const c = y > 160; if (c !== !!this.state.icChat) this.setState({ icChat: c }); };
+    this.onKey = (e) => { if (e.key === 'Escape' && this.state.mobOpen) this.setState({ mobOpen: false }); };
+    window.addEventListener('keydown', this.onKey);
     window.addEventListener('scroll', this.onIc, { passive: true });
     window.addEventListener('scroll', this.onS, { passive: true });
     window.addEventListener('resize', this.onS);
     this.onS();
   }
   componentWillUnmount() {
+    window.removeEventListener('keydown', this.onKey);
     clearTimeout(this.icT); window.removeEventListener('scroll', this.onIc);
     ['Pc', 'Ww', 'Hb', 'Ks', 'Wy', 'Rs', 'Fq', 'Bk'].forEach((k) => this.clearHintTimers && this.clearHintTimers(k));
     clearInterval(this.tm9);
@@ -534,6 +537,10 @@ export class Component extends DCLogic {
         if (co.length < 3) return this.setState({ smpErr: 'Add the company name or website.' });
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return this.setState({ smpErr: 'Add a work email we can send the sample to.' });
         this.setState({ smpDone: true, smpCo: co, smpEm: em, smpErr: '' }); }; }
+    v0.mobOn = this.state.mobOpen ? 'open' : '';
+    v0.mobOpen = () => this.setState({ mobOpen: true });
+    v0.mobClose = () => this.setState({ mobOpen: false });
+    v0.mobBgClick = (e) => { if (e.target === e.currentTarget) this.setState({ mobOpen: false }); };
     Object.assign(v, v0); v.setBkF = this.setBkF;
     return v;
   }

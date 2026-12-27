@@ -2,6 +2,7 @@ import { html } from './runtime.js';
 import { renderCaseStudyModal } from '../sections/01-case-study-modal.js';
 import { renderChatLauncher } from '../sections/02-chat-launcher.js';
 import { renderChatAssistant } from '../sections/03-chat-assistant.js';
+import { renderMobileDrawer } from '../sections/04-mobile-drawer.js';
 import { renderScrollProgress } from '../sections/05-scroll-progress.js';
 import { renderStickyHeader } from '../sections/06-sticky-header.js';
 import { renderBackToTop } from '../sections/07-back-to-top.js';
@@ -36,6 +37,7 @@ export function template(v) {
   ${renderCaseStudyModal($)}
   ${renderChatLauncher($)}
   ${renderChatAssistant($)}
+  ${renderMobileDrawer($)}
   ${renderScrollProgress($)}
   ${renderStickyHeader($)}
   ${renderBackToTop($)}

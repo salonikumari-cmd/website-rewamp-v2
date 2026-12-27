@@ -2035,3 +2035,38 @@ section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,se
 .fcur:not(.on){opacity:0!important}
 .fcur.snap{transition:opacity .2s ease!important}
 .fcur.move{transition:left .32s cubic-bezier(.22,1,.36,1),top .32s cubic-bezier(.22,1,.36,1),opacity .28s ease!important}
+
+/* ===== Header Navigation, Company Dropdown & Mobile Drawer ===== */
+.hdr-links{display:flex;align-items:center;gap:6px}
+.uxhd nav.hdr-links{gap:6px;margin:0 auto}
+.hdr-link,.uxhd nav.hdr-links a.hdr-link{display:inline-flex;align-items:center;padding:9px 15px;border-radius:12px;font-size:15.5px;font-weight:500;color:#16191D;text-decoration:none!important;transition:background .2s ease,color .2s ease;white-space:nowrap}
+.hdr-link:hover,.uxhd nav.hdr-links a.hdr-link:hover,.nav-dd:hover .nav-dd-trig,.nav-dd:focus-within .nav-dd-trig{background:#F0F4F2;color:#1F7A5A!important;text-decoration:none!important}
+.nav-dd{position:relative;display:inline-flex;align-items:center}
+.nav-dd::after{content:'';position:absolute;left:0;right:0;top:100%;height:16px}
+.nav-dd-menu{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%) translateY(6px);min-width:214px;padding:12px;border-radius:22px;background:#FFFFFF;box-shadow:0 0 0 6px #EBF0EE,0 24px 48px -18px rgba(19,23,30,.24);display:flex;flex-direction:column;gap:2px;opacity:0;visibility:hidden;transition:opacity .22s ease,transform .22s ease,visibility .22s ease;z-index:95}
+.nav-dd:hover .nav-dd-menu,.nav-dd:focus-within .nav-dd-menu{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+.nav-dd-menu a,.uxhd nav.hdr-links .nav-dd-menu a{display:flex;align-items:center;padding:11px 16px;border-radius:12px;font-size:16px;font-weight:500;color:#16191D!important;text-decoration:none!important;white-space:nowrap;transition:background .18s ease,color .18s ease}
+.nav-dd-menu a:hover,.uxhd nav.hdr-links .nav-dd-menu a:hover{background:#F2F6F4;color:#0B3D2E!important;text-decoration:none!important}
+.nav-burger{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;border:0;border-radius:11px;background:transparent;color:#16191D;transition:background .2s ease}
+.nav-burger:hover{background:#F0F4F2;color:#0B3D2E}
+.nav-burger.is-close{background:#F2F6F4}
+.mob-drawer{position:fixed;inset:0;z-index:200;background:rgba(16,24,20,.42);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:flex-start;justify-content:flex-end;padding:16px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .25s ease,visibility .25s ease}
+.mob-drawer.open{opacity:1;visibility:visible;pointer-events:auto}
+.mob-panel{width:min(340px,100%);padding:22px;border-radius:26px;background:#FFFFFF;box-shadow:0 0 0 6px #EBF0EE,0 30px 60px -20px rgba(19,23,30,.35);display:flex;flex-direction:column;gap:4px;transform:translateY(-8px);transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.mob-drawer.open .mob-panel{transform:none}
+.mob-head{display:flex;align-items:center;justify-content:space-between;padding-bottom:14px;margin-bottom:6px;border-bottom:1px solid #EDF1EE}
+.mob-panel>a:not(.mob-cta),.mob-group a{display:flex;align-items:center;padding:11px 14px;border-radius:12px;font-size:16px;font-weight:500;color:#16191D;text-decoration:none}
+.mob-panel>a:not(.mob-cta):hover,.mob-group a:hover{background:#F2F6F4;color:#0B3D2E}
+.mob-group{margin-top:6px;padding-top:10px;border-top:1px solid #EDF1EE;display:flex;flex-direction:column;gap:2px}
+.mob-group-label{padding:4px 14px 6px;font-size:13px;font-weight:600;color:#1F7A5A;letter-spacing:.02em}
+.mob-cta{margin-top:12px;display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:14px;color:#fff!important;font-size:15.5px;font-weight:600}
+@media (max-width:1000px){.uxhd .nav-burger{margin-left:auto}.uxhd .uxbtn{margin-left:0}}
+
+/* ===== Sculptural Ribbon & Watercolor Parchment Section Backdrops ===== */
+.wwstage{background:#F3C5AF url(../assets/bg-ribbons.jpg) center/cover no-repeat!important}
+.wypanel{background:#F3C5AF url(../assets/bg-ribbons.jpg) center/cover no-repeat!important}
+.wypanel .wyglow{opacity:.25}
+section.sl{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
+section.sk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
+section.tm{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
+section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-repeat!important;border-top:1px solid rgba(180,158,110,.16);border-bottom:1px solid rgba(180,158,110,.16)}
