@@ -192,9 +192,20 @@ export class Component extends DCLogic {
     window.addEventListener('scroll', this.onIc, { passive: true });
     window.addEventListener('scroll', this.onS, { passive: true });
     window.addEventListener('resize', this.onS);
+    this.twElapsed = 0;
+    this.tmTw = setInterval(() => {
+      if (this.twHover || (this.twPause && Date.now() < this.twPause)) return;
+      this.twElapsed = (this.twElapsed || 0) + 120;
+      if (this.twElapsed >= 5000) {
+        this.twElapsed = 0;
+        const cur = this.state.twTab ?? 1;
+        this.setState({ twTab: cur === 1 ? 0 : 1 });
+      }
+    }, 120);
     this.onS();
   }
   componentWillUnmount() {
+    clearInterval(this.tmTw);
     document.removeEventListener('click', this.onRvw);
     window.removeEventListener('keydown', this.onKey);
     clearTimeout(this.icT); window.removeEventListener('scroll', this.onIc);
@@ -550,7 +561,10 @@ export class Component extends DCLogic {
       v0.twMode = tw === 1 ? 'is-new' : 'is-old';
       v0.tw0 = tw === 0 ? 'on' : ''; v0.tw1 = tw === 1 ? 'on' : '';
       v0.twa0 = tw === 0 ? 'true' : 'false'; v0.twa1 = tw === 1 ? 'true' : 'false';
-      v0.twg0 = () => this.setState({ twTab: 0 }); v0.twg1 = () => this.setState({ twTab: 1 }); }
+      v0.twIn = () => { this.twHover = true; };
+      v0.twOut = () => { this.twHover = false; };
+      v0.twg0 = () => { this.twElapsed = 0; this.twPause = Date.now() + 6500; if ((this.state.twTab ?? 1) !== 0) this.setState({ twTab: 0 }); };
+      v0.twg1 = () => { this.twElapsed = 0; this.twPause = Date.now() + 6500; if ((this.state.twTab ?? 1) !== 1) this.setState({ twTab: 1 }); }; }
     v0.mobOn = this.state.mobOpen ? 'open' : '';
     v0.mobOpen = () => this.setState({ mobOpen: true });
     v0.mobClose = () => this.setState({ mobOpen: false });
