@@ -2176,13 +2176,13 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .pch,.wwhead h2,.msleft h2,.kshead h2,.wyxh h2,.rstop h2,.tmhead h2,.fith,.tkin h2,.skl h2,.fdleft h2,.fqtitle,.bkhead h2,.smpl h2,.fcbox h2{font-size:30px!important;line-height:1.12!important}
   .pcsub,.mssub,.lead,.rssub,.tksub,.tmhead p,.skl>p,.fdleft>p,.bkhead p,.smpl p{font-size:15.5px!important;line-height:1.55!important}
 
-  /* 3. Proof Strip */
-  .psec{padding:4px 0 24px}
-  .pstats{padding:0 16px;gap:8px;margin-bottom:22px}
-  .pstats div{padding:14px 16px;border-radius:14px}
-  .pstats b{font-size:28px}
-  .pstats span{font-size:14px}
-  .pband{height:60px}
+  /* 3. Proof Strip — Compact 3-Up Side-by-Side [X] [Y] [N] Row on Mobile */
+  .psec{padding:4px 0 22px}
+  .pstats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;padding:0 14px!important;gap:8px!important;margin-bottom:20px!important}
+  .pstats div{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;text-align:center!important;gap:4px!important;padding:11px 6px!important;border-radius:12px!important}
+  .pstats b{font-size:24px!important;line-height:1!important}
+  .pstats span{font-size:11.5px!important;line-height:1.25!important;margin-top:2px!important}
+  .pband{height:58px}
   .plogo{width:136px;height:44px;font-size:13.5px}
 
   /* 4. Problem Section Header & Mobile Tap Accordion (1 card open at a time) */
