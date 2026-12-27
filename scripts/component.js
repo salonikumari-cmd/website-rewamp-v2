@@ -546,6 +546,8 @@ export class Component extends DCLogic {
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) return this.setState({ smpErr: 'Add a work email we can send the sample to.' });
         this.setState({ smpDone: true, smpCo: co, smpEm: em, smpErr: '' }); }; }
     { const tw = this.state.twTab ?? 1;
+      v0.twIsNew = tw === 1;
+      v0.twMode = tw === 1 ? 'is-new' : 'is-old';
       v0.tw0 = tw === 0 ? 'on' : ''; v0.tw1 = tw === 1 ? 'on' : '';
       v0.twa0 = tw === 0 ? 'true' : 'false'; v0.twa1 = tw === 1 ? 'true' : 'false';
       v0.twg0 = () => this.setState({ twTab: 0 }); v0.twg1 = () => this.setState({ twTab: 1 }); }
