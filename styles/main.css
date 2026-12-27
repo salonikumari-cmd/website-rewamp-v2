@@ -2505,13 +2505,12 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .omhead{margin-bottom:22px}
   .twleft h2,.omhead h2{font-size:30px!important;line-height:1.12!important}
   .twsplit{border-radius:22px}
-  .twleft{padding:26px 20px 22px;gap:18px}
-  .twlead{font-size:15px;line-height:1.55}
+  .twleft{padding:26px 20px 22px;gap:22px}
   .twswitch{display:grid;grid-template-columns:1fr 1fr;width:100%;box-sizing:border-box;margin-top:18px}
   .twsw{justify-content:center;padding:0 10px;font-size:13.5px}
-  .twmode-copy{margin-top:14px;padding:14px 16px;border-radius:14px}
-  .twmode-copy h3{font-size:23px}
-  .twmode-copy p{font-size:14px}
+  .twcopy-stack h3{font-size:24px}
+  .twcopy-stack p{font-size:14px;max-width:none}
+  .twfoot-line{font-size:13px;padding-top:12px}
   .twright{padding:26px 12px 22px}
   .twloop,.twloop-pill{display:none}
   .twbranches{height:24px}
