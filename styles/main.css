@@ -2081,9 +2081,10 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
 
   .pcrow{height:385px;gap:14px}
   .pcfull{width:100%;max-width:585px;padding:30px;gap:22px}
-  .pctext h3{font-size:30px}
+  .pctext h3{font-size:32px}
   .pcvis{width:246px;padding:15px}
-  .pccard:not(.on) .v{animation:none!important;opacity:0}
+  .pccard .v{animation:none!important;opacity:0;transform:translateY(16px) scale(.96);transition:opacity .22s ease,transform .22s ease}
+  .pccard.on .v{opacity:1;transform:none;transition:opacity .6s .28s cubic-bezier(.22,1,.36,1),transform .72s .28s cubic-bezier(.22,1,.36,1)}
   .wwstage{height:665px}
   .wwtabs{max-width:880px;padding-top:34px}
   .wwlines{width:880px;margin-left:-440px;top:80px;height:74px}
@@ -2197,12 +2198,16 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .pccard{flex:none!important;height:auto!important;background:#F2F5F3!important;border-radius:20px!important;box-shadow:inset 0 0 0 1px rgba(11,61,46,.08)!important;cursor:default!important;overflow:hidden!important}
   .pcfull,.pccard:not(.on) .pcfull{position:static!important;width:100%!important;max-width:none!important;opacity:1!important;transform:none!important;pointer-events:auto!important;display:grid!important;grid-template-columns:minmax(0,1fr) 210px!important;align-items:center!important;gap:16px!important;padding:18px!important;box-sizing:border-box!important}
   .pctext{min-width:0!important}
-  .pctext h3,.pccard:not(.on) .pctext h3{margin:5px 0 8px!important;font-size:20px!important;line-height:1.15!important}
-  .pctext p,.pccard:not(.on) .pctext p{display:block!important;margin:0!important;font-size:14.5px!important;line-height:1.5!important}
-  .pcvis{display:flex!important;align-items:center!important;justify-content:center!important;width:210px!important;height:228px!important;padding:10px!important;border-radius:16px!important;position:relative!important;overflow:hidden!important;box-sizing:border-box!important}
-  .pcvis .v1{height:256px!important}
-  .pcvis .v1 .vtab.t5{height:110px!important}
-  .pcvis .v{width:216px!important;flex:none!important;animation:none!important;opacity:1!important;transform:scale(.85)!important;transform-origin:center center!important}
+  .pctext h3,.pccard:not(.on) .pctext h3{margin:6px 0 9px!important;font-size:25px!important;line-height:1.1!important}
+  .pctext p,.pccard:not(.on) .pctext p{display:block!important;margin:0!important;font-size:14.5px!important;line-height:1.52!important}
+  .pcvis{display:flex!important;align-items:center!important;justify-content:center!important;width:210px!important;height:224px!important;padding:10px!important;border-radius:16px!important;position:relative!important;overflow:hidden!important;box-sizing:border-box!important}
+  .pcvis .v1{height:232px!important}
+  .pcvis .v1 .vtab.t1{top:0!important}
+  .pcvis .v1 .vtab.t2{top:19px!important}
+  .pcvis .v1 .vtab.t3{top:38px!important}
+  .pcvis .v1 .vtab.t4{top:58px!important}
+  .pcvis .v1 .vtab.t5{top:80px!important;height:102px!important;padding:12px 13px!important}
+  .pcvis .v{width:216px!important;flex:none!important;animation:none!important;opacity:1!important;transform:scale(.84)!important;transform-origin:center center!important}
 
   /* 4b. Plans Tickets (Fixes Managed Monthly text overlap in mobile view) */
   .tkt{grid-template-columns:1fr!important;border-radius:22px!important}
@@ -2900,16 +2905,101 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .twsw,.wyxt{font-size:11px!important;letter-spacing:.1em!important;padding:0 10px!important}
 }
 
-/* Continuous gentle live motion across all 6 Problem visual cards (v0..v5) */
-.v1 .vtab.t5{animation:pcFloatTab 3.2s ease-in-out infinite}
-.v2 .vm.on{animation:pcPulseSend 2.2s ease-in-out infinite}
-.v3 .vcal i.b{animation:pcPulseSend 2.5s ease-in-out infinite}
-.v4 .vbar i{animation:pcRampBar 3.6s ease-in-out infinite}
-.v5 .vu i b{animation:pcStackBar 2.8s ease-in-out infinite alternate}
-@keyframes pcFloatTab{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-@keyframes pcPulseSend{0%,100%{box-shadow:inset 0 0 0 1px #FB4F14}50%{box-shadow:inset 0 0 0 2px #FB4F14,0 4px 12px -4px rgba(251,79,20,.38)}}
-@keyframes pcRampBar{0%,100%{width:14%}50%{width:28%}}
-@keyframes pcStackBar{0%{opacity:.72}100%{opacity:1}}
+/* ===== Site-Wide Typography Consistency & Rich Live Problem Card Animations (v0..v5) ===== */
+/* 1. Unified Editorial Instrument Serif Card Headings + Monospace Eyebrows + Slate Body Copy */
+.pctext h3,
+.rshead h3,
+.bkinfo h3,
+.bkform h3,
+.bkdone2 h3{
+  font-family:'Instrument Serif',Georgia,serif!important;
+  font-weight:400!important;
+  letter-spacing:-.015em!important;
+  color:#141414!important;
+}
+.rshead h3{font-size:28px!important;line-height:1.08!important}
+.bkinfo h3,.bkform h3,.bkdone2 h3{font-size:30px!important;line-height:1.1!important}
+.pcn,.rslab,.cspseg,.fck{
+  font-family:var(--arch-mono)!important;
+  font-size:11.5px!important;
+  font-weight:600!important;
+  letter-spacing:.14em!important;
+  text-transform:uppercase!important;
+  color:#1F7A5A!important;
+}
+.fck{color:#BFE6D2!important}
+.pctext p,.pcsub,.mssub,.hbds,.lead,.rssub,.rstxt,.tksub,.tkm p,.fdleft p,.fqa p,.bkhead p{
+  font-family:'Inter Tight',system-ui,sans-serif;
+  color:#4F5853;
+}
+
+/* 2. Rich Continuous Looping Animations Inside All 6 Problem Visual Mockups (Desktop & Mobile) */
+/* v0: Building lists — rows sequentially highlight + blinking typing caret inside active orange cell */
+.v0 .vg i{transition:background .3s ease}
+.v0 .vg i:nth-child(4),.v0 .vg i:nth-child(5),.v0 .vg i:nth-child(6){animation:pcRowHi 4.2s ease-in-out 0s infinite}
+.v0 .vg i:nth-child(7),.v0 .vg i:nth-child(8),.v0 .vg i:nth-child(9){animation:pcRowHi 4.2s ease-in-out .8s infinite}
+.v0 .vg i:nth-child(10),.v0 .vg i:nth-child(11),.v0 .vg i:nth-child(12){animation:pcRowHi 4.2s ease-in-out 1.6s infinite}
+.v0 .vg i.cur{position:relative;background:#FFF6F2;animation:pcCellPulse 1.4s ease-in-out infinite!important}
+.v0 .vg i.cur::after{content:'';position:absolute;left:8px;top:6px;width:2px;height:14px;background:#FB4F14;animation:pcCaret .9s steps(2,start) infinite}
+@keyframes pcRowHi{0%,40%,100%{background:transparent}18%{background:#F2F8F5}}
+@keyframes pcCellPulse{0%,100%{box-shadow:inset 0 0 0 2px #FB4F14;background:#FFF6F2}50%{box-shadow:inset 0 0 0 2px rgba(251,79,20,.35);background:#FFFFFF}}
+@keyframes pcCaret{0%,49%{opacity:1}50%,100%{opacity:0}}
+
+/* v1: Researching accounts — 5 browser tabs cascade open one-by-one + notes lines type out */
+.v1 .vtab.t1{animation:pcTab1 4.4s cubic-bezier(.22,1,.36,1) infinite}
+.v1 .vtab.t2{animation:pcTab2 4.4s cubic-bezier(.22,1,.36,1) infinite}
+.v1 .vtab.t3{animation:pcTab3 4.4s cubic-bezier(.22,1,.36,1) infinite}
+.v1 .vtab.t4{animation:pcTab4 4.4s cubic-bezier(.22,1,.36,1) infinite}
+.v1 .vtab.t5{animation:pcTab5 4.4s cubic-bezier(.22,1,.36,1) infinite}
+.v1 .vtab.t5 span{transform-origin:left center;animation:pcNoteLine 4.4s cubic-bezier(.22,1,.36,1) infinite}
+.v1 .vtab.t5 span:nth-of-type(2){animation-delay:.22s}
+.v1 .vtab.t5 span.s{animation-delay:.44s}
+@keyframes pcTab1{0%{opacity:0;transform:translateY(10px) scale(.82)}10%,88%{opacity:.58;transform:translateY(0) scale(.86)}100%{opacity:0;transform:translateY(-4px) scale(.84)}}
+@keyframes pcTab2{0%,8%{opacity:0;transform:translateY(10px) scale(.86)}18%,88%{opacity:.72;transform:translateY(0) scale(.9)}100%{opacity:0;transform:translateY(-4px) scale(.88)}}
+@keyframes pcTab3{0%,16%{opacity:0;transform:translateY(10px) scale(.9)}26%,88%{opacity:.86;transform:translateY(0) scale(.94)}100%{opacity:0;transform:translateY(-4px) scale(.92)}}
+@keyframes pcTab4{0%,24%{opacity:0;transform:translateY(10px) scale(.93)}34%,88%{opacity:1;transform:translateY(0) scale(.97)}100%{opacity:0;transform:translateY(-4px) scale(.95)}}
+@keyframes pcTab5{0%,32%{opacity:0;transform:translateY(14px) scale(.96)}44%,88%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0;transform:translateY(-4px) scale(.98)}}
+@keyframes pcNoteLine{0%,42%{transform:scaleX(.08);opacity:.4}58%,88%{transform:scaleX(1);opacity:1}100%{transform:scaleX(.08);opacity:0}}
+
+/* v2: Chasing contacts — 4 unanswered follow-ups cascade in sequentially */
+.v2 .vm{animation:pcMsgIn 4.6s cubic-bezier(.22,1,.36,1) infinite}
+.v2 .vm:nth-of-type(1){animation-delay:0s}
+.v2 .vm:nth-of-type(2){animation-delay:.35s}
+.v2 .vm:nth-of-type(3){animation-delay:.7s}
+.v2 .vm.on{animation:pcMsgSend 4.6s cubic-bezier(.22,1,.36,1) 1.05s infinite}
+@keyframes pcMsgIn{0%{opacity:0;transform:translateY(8px)}16%,86%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-4px)}}
+@keyframes pcMsgSend{0%{opacity:0;transform:translateY(8px)}18%,86%{opacity:1;transform:translateY(0);box-shadow:inset 0 0 0 1.5px #FB4F14,0 6px 14px -6px rgba(251,79,20,.42)}52%{box-shadow:inset 0 0 0 2px #FB4F14,0 8px 18px -6px rgba(251,79,20,.55)}100%{opacity:0;transform:translateY(-4px)}}
+
+/* v3: Founder in every deal — calendar fills with deal calls until Pipeline work? is squeezed out */
+.v3 .vcal i.a{animation:pcCalPop 4.6s cubic-bezier(.22,1,.36,1) infinite}
+.v3 .vcal i.a:nth-child(1){animation-delay:0s}
+.v3 .vcal i.a:nth-child(2){animation-delay:.18s}
+.v3 .vcal i.a:nth-child(3){animation-delay:.36s}
+.v3 .vcal i.a:nth-child(4){animation-delay:.54s}
+.v3 .vcal i.a:nth-child(5){animation-delay:.72s}
+.v3 .vcal i.b{animation:pcCalStrike 4.6s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes pcCalPop{0%{opacity:0;transform:scale(.88)}16%,86%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(.94)}}
+@keyframes pcCalStrike{0%,22%{opacity:0;transform:translateY(6px)}36%,86%{opacity:1;transform:translateY(0)}60%{background:#FFE3D6}100%{opacity:0}}
+
+/* v4: Hiring resets the clock — ramp bar climbs toward Day 40 then resets back to start */
+.v4 .vbar i{animation:pcClockReset 4.4s cubic-bezier(.4,0,.2,1) infinite}
+.v4 .vrow:nth-of-type(2){animation:pcHireRow 4.4s ease-in-out 0s infinite}
+.v4 .vrow:nth-of-type(3){animation:pcHireRow 4.4s ease-in-out 1.4s infinite}
+.v4 .vrow:nth-of-type(4){animation:pcHireRow 4.4s ease-in-out 2.8s infinite}
+@keyframes pcClockReset{0%{width:6%}58%{width:48%}68%,76%{width:8%;background:#D63E08}100%{width:18%;background:#FB4F14}}
+@keyframes pcHireRow{0%,45%,100%{background:transparent}22%{background:#F2F8F5}}
+
+/* v5: Stack sits underused — usage meters sweep up to low utilization caps */
+.v5 .vu i b{transform-origin:left center;animation:pcUsageSweep 3.8s cubic-bezier(.22,1,.36,1) infinite}
+.v5 .vu:nth-of-type(2) i b{animation-delay:0s}
+.v5 .vu:nth-of-type(3) i b{animation-delay:.22s}
+.v5 .vu:nth-of-type(4) i b{animation-delay:.44s}
+.v5 .vu:nth-of-type(5) i b{animation-delay:.66s}
+@keyframes pcUsageSweep{0%{transform:scaleX(.05);opacity:.45}32%,82%{transform:scaleX(1);opacity:1}100%{transform:scaleX(.12);opacity:.5}}
+
+@media (prefers-reduced-motion:reduce){
+  .v0 .vg i,.v0 .vg i.cur::after,.v1 .vtab,.v1 .vtab.t5 span,.v2 .vm,.v3 .vcal i,.v4 .vbar i,.v4 .vrow,.v5 .vu i b{animation:none!important}
+}
 
 @media (max-width:520px){
   .pcfull,.pccard:not(.on) .pcfull{
@@ -2917,9 +3007,9 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
     gap:12px!important;
     padding:14px!important;
   }
-  .pctext .pcn{font-size:11.5px!important}
-  .pctext h3,.pccard:not(.on) .pctext h3{font-size:17.5px!important;margin:3px 0 6px!important}
-  .pctext p,.pccard:not(.on) .pctext p{font-size:13.5px!important;line-height:1.44!important}
-  .pcvis{width:156px!important;height:184px!important;padding:6px!important;border-radius:14px!important}
+  .pctext .pcn{font-size:10.5px!important}
+  .pctext h3,.pccard:not(.on) .pctext h3{font-size:22px!important;margin:4px 0 6px!important}
+  .pctext p,.pccard:not(.on) .pctext p{font-size:13.5px!important;line-height:1.45!important}
+  .pcvis{width:156px!important;height:178px!important;padding:6px!important;border-radius:14px!important}
   .pcvis .v{width:216px!important;transform:scale(.66)!important;transform-origin:center center!important}
 }
