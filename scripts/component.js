@@ -235,7 +235,7 @@ export class Component extends DCLogic {
     const pcards = P.map(([t, d], k) => {
       const c = { n: '0' + (k + 1), t, d, on: k === pcI ? 'on' : '', ex: k === pcI ? 'true' : 'false',
         go: () => { this.pcPause = Date.now() + 6000; if ((this.state.pc || 0) !== k) this.setState({ pc: k }); } };
-      for (let j = 0; j < 6; j++) c['v' + j] = k === pcI && j === k;
+      for (let j = 0; j < 6; j++) c['v' + j] = j === k;
       return c;
     });
     const v0 = {};

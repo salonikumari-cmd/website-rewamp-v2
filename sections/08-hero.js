@@ -9,11 +9,11 @@ export function renderHeroSection($) {
     <a href="#top" aria-label="SuprGTM home" style="display: flex"><img src="assets/logo.png" alt="SuprGTM" style="height: 40px; width: auto; display: block" /></a>
     <div style="display: flex; align-items: center; gap: 18px">
       <div class="links hdr-links">
-        <a class="hdr-link" href="#how">How It Works</a>
-        <a class="hdr-link" href="#fit">Industries</a>
-        <a class="hdr-link" href="#results">Results</a>
+        <a class="hdr-link" href="#how">How We Work</a>
+        <a class="hdr-link" href="#fit">Solutions</a>
+        <a class="hdr-link" href="#results">Case Studies</a>
         <a class="hdr-link" href="#compare">Why SuprGTM</a>
-        <a class="hdr-link" href="#founders">About</a>
+        <a class="hdr-link" href="#founders">About Us</a>
       </div>
       <button type="button" class="nav-burger" onClick=${$('mobOpen')} aria-label="Open menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <a class="btn" href="#book" style="display: inline-flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 20px; border-radius: 0; color: #16191D; font-size: 12.5px; font-weight: 500">Book a call <svg width="15" height="15" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
