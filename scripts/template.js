@@ -15,7 +15,6 @@ import { renderCompareSection } from '../sections/11-compare.js';
 import { renderSolutionSection } from '../sections/12-solution.js';
 import { renderHowItWorksSection } from '../sections/13-how-it-works.js';
 import { renderStackSection } from '../sections/14-stack.js';
-import { renderFreeSampleSection } from '../sections/15-free-sample.js';
 import { renderQualitySection } from '../sections/16-quality.js';
 import { renderResultsSection } from '../sections/17-results.js';
 import { renderTestimonialsSection } from '../sections/18-testimonials.js';
@@ -62,7 +61,7 @@ export function template(v) {
       ${renderSolutionSection($)}
       ${renderHowItWorksSection($)}
       ${renderStackSection($)}
-      ${renderFreeSampleSection($)}
+      ${renderFinalCtaSection($)}
       ${renderBookACallSection($)}
       ${renderFooterSection($)}
     </div>`;
@@ -76,7 +75,7 @@ export function template(v) {
       ${renderWhoItsForSection($)}
       ${renderOurModelSection($)}
       ${renderPlansSection($)}
-      ${renderFreeSampleSection($)}
+      ${renderFinalCtaSection($)}
       ${renderBookACallSection($)}
       ${renderFooterSection($)}
     </div>`;
@@ -132,7 +131,7 @@ export function template(v) {
   ${renderSolutionSection($)}
   ${renderHowItWorksSection($)}
   ${renderStackSection($)}
-  ${renderFreeSampleSection($)}
+  ${renderFinalCtaSection($)}
   ${renderQualitySection($)}
   ${renderResultsSection($)}
   ${renderTestimonialsSection($)}
@@ -142,7 +141,6 @@ export function template(v) {
   ${renderFoundersSection($)}
   ${renderFaqSection($)}
   ${renderBookACallSection($)}
-  ${renderFinalCtaSection($)}
   ${renderFooterSection($)}
 </div>`;
 }

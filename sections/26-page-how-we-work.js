@@ -17,7 +17,7 @@ export function renderHowWeWorkPageIntro() {
     <p class="sp-sub">SuprGTM is a managed AI-powered B2B sales development service—not another tool for your team to log into. Our internal multi-agent AI workforce and human GTM operators run the legwork end to end.</p>
     <div class="sp-ctas">
       <a class="btn" href="#book">Book a call <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
-      <a class="pcmore" href="#sample">Try 1 free account <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
+      <a class="pcmore" href="#how">See the 5 steps <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span></a>
     </div>
 
     <!-- Clean Handoff Boundary Strip -->
