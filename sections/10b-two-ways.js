@@ -1,4 +1,4 @@
-/* Two Ways to Grow — Animated Split Editorial & Live Signal Flow (#two-ways) */
+/* Two Ways to Grow — Fin.ai-Inspired Luminous Watercolor Sheet & Live Drafting Flow (#two-ways) */
 import { html } from '../scripts/runtime.js';
 
 const WEEK = [
@@ -16,19 +16,18 @@ const TASKS = [
   ['Outreach', 'Admin', 3]
 ];
 
-const MATRIX_ROWS = [
-  '1 1 1 0 1 1 0 1 1 1 0 1',
-  '1 0 1 1 0 1 1 0 1 1 1 0',
-  '0 1 1 1 1 0 1 1 0 1 0 1',
-  '1 1 0 1 0 1 1 1 1 0 1 1',
-  '1 0 1 0 1 1 0 1 0 1 1 0',
-  '0 1 1 0 1 0 1 1 1 0 0 1'
-];
-
 export function renderTwoWaysSection($) {
   return html`<section id="two-ways" class="tw">
   <div class="twin">
     <div class="twsplit ${$('twMode')}" onMouseEnter=${$('twIn')} onMouseLeave=${$('twOut')}>
+      <!-- Fin.ai-style subtle 4-corner architectural registration marks -->
+      <div class="twdots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+      <!-- Full-sheet luminous high-key watercolor paper washes (crossfade smoothly) -->
+      <span class="twbg bg-new" aria-hidden="true"></span>
+      <span class="twbg bg-old" aria-hidden="true"></span>
+      <span class="twgrain" aria-hidden="true"></span>
+
       <div class="twleft">
         <div class="twl-top">
           <p class="wkk">Two ways to grow</p>
@@ -59,20 +58,12 @@ export function renderTwoWaysSection($) {
       </div>
 
       <div class="twright">
-        <span class="twbg bg-new" aria-hidden="true"></span>
-        <span class="twbg bg-old" aria-hidden="true"></span>
-        <span class="twmesh m1" aria-hidden="true"></span>
-        <span class="twmesh m2" aria-hidden="true"></span>
-        <span class="twmesh m3" aria-hidden="true"></span>
-        <div class="twbits top" aria-hidden="true">${MATRIX_ROWS.map((r) => html`<span>${r}</span>`)}</div>
-        <div class="twbits bot" aria-hidden="true">${MATRIX_ROWS.map((r) => html`<span>${r}</span>`)}</div>
-
         <div class="twflow-wrap">
           <!-- Left return feedback loop + animated signal pulse -->
           <svg class="twloop" viewBox="0 0 196 230" fill="none" aria-hidden="true">
-            <path d="M18 221 H12 Q2 221 2 211 V26 Q2 16 12 16 H191" stroke="rgba(255,255,255,.38)" stroke-width="1.35" />
-            <path class="twpulse p-loop" d="M18 221 H12 Q2 221 2 211 V26 Q2 16 12 16 H191" stroke="rgba(255,255,255,.95)" stroke-width="1.8" stroke-linecap="round" />
-            <path d="M185 12 L192 16 L185 20" stroke="rgba(255,255,255,.75)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M18 221 H12 Q2 221 2 211 V26 Q2 16 12 16 H191" stroke="rgba(11,61,46,.22)" stroke-width="1.25" />
+            <path class="twpulse p-loop" d="M18 221 H12 Q2 221 2 211 V26 Q2 16 12 16 H191" stroke="#1F7A5A" stroke-width="1.75" stroke-linecap="round" />
+            <path d="M185 12 L192 16 L185 20" stroke="rgba(11,61,46,.48)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <div class="twloop-pill twstack">
             <span class="twlayer l-new">Wins sharpen</span>
@@ -90,12 +81,12 @@ export function renderTwoWaysSection($) {
           </div>
           <span class="twstem" aria-hidden="true"><i style="animation-delay:.35s"></i></span>
 
-          <!-- Dark Hero Agent Pill -->
+          <!-- Center Agent Pill -->
           <div class="twnode-agent">
             <span class="twag-ic" aria-hidden="true">
               <span class="twstack">
-                <span class="twlayer l-new"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 6 6 6-6 6M13 6l6 6-6 6"/></svg></span>
-                <span class="twlayer l-old"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c1.5-3.5 4-5 7-5s5.5 1.5 7 5"/></svg></span>
+                <span class="twlayer l-new"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 6 6 6-6 6M13 6l6 6-6 6"/></svg></span>
+                <span class="twlayer l-old"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M5 20c1.5-3.5 4-5 7-5s5.5 1.5 7 5"/></svg></span>
               </span>
             </span>
             <div class="twstack twag-txt">
@@ -104,17 +95,17 @@ export function renderTwoWaysSection($) {
             </div>
           </div>
 
-          <!-- 4-Way Orthogonal Branching Lines + Flowing Signal Pulses -->
+          <!-- 4-Way Orthogonal Drafting Branches + Flowing Signal Pulses -->
           <svg class="twbranches" viewBox="0 0 440 42" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M220 0 V16 M220 16 H52 Q44 16 44 24 V40 M220 16 H164 V40 M220 16 H276 V40 M220 16 H388 Q396 16 396 24 V40" stroke="rgba(255,255,255,.42)" stroke-width="1.35" fill="none" />
-            <path class="twpulse p-b" d="M220 0 V16 H52 Q44 16 44 24 V40" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round" />
-            <path class="twpulse p-b d1" d="M220 0 V16 H164 V40" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round" />
-            <path class="twpulse p-b d2" d="M220 0 V16 H276 V40" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round" />
-            <path class="twpulse p-b d3" d="M220 0 V16 H388 Q396 16 396 24 V40" stroke="#fff" stroke-width="1.9" fill="none" stroke-linecap="round" />
-            <path d="M40 35 L44 41 L48 35 M160 35 L164 41 L168 35 M272 35 L276 41 L280 35 M392 35 L396 41 L400 35" stroke="rgba(255,255,255,.72)" stroke-width="1.35" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M220 0 V16 M220 16 H52 Q44 16 44 24 V40 M220 16 H164 V40 M220 16 H276 V40 M220 16 H388 Q396 16 396 24 V40" stroke="rgba(11,61,46,.24)" stroke-width="1.25" fill="none" />
+            <path class="twpulse p-b" d="M220 0 V16 H52 Q44 16 44 24 V40" stroke="#1F7A5A" stroke-width="1.8" fill="none" stroke-linecap="round" />
+            <path class="twpulse p-b d1" d="M220 0 V16 H164 V40" stroke="#1F7A5A" stroke-width="1.8" fill="none" stroke-linecap="round" />
+            <path class="twpulse p-b d2" d="M220 0 V16 H276 V40" stroke="#1F7A5A" stroke-width="1.8" fill="none" stroke-linecap="round" />
+            <path class="twpulse p-b d3" d="M220 0 V16 H388 Q396 16 396 24 V40" stroke="#1F7A5A" stroke-width="1.8" fill="none" stroke-linecap="round" />
+            <path d="M40 35 L44 41 L48 35 M160 35 L164 41 L168 35 M272 35 L276 41 L280 35 M392 35 L396 41 L400 35" stroke="rgba(11,61,46,.48)" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
 
-          <!-- Frosted Tray With 4 Crossfading Task Nodes -->
+          <!-- Translucent Paper Tray With 4 Crossfading Task Nodes -->
           <div class="twtray">
             <div class="twtray-lbl twstack">
               <span class="twlayer l-new">ENGINE RUNS</span>
@@ -130,7 +121,7 @@ export function renderTwoWaysSection($) {
             </div>
           </div>
 
-          <!-- Connector Into Frosted Glass Rep's Week Widget -->
+          <!-- Connector Into Frosted Paper Rep's Week Widget -->
           <div class="twhandoff">
             <span class="twstem sm" aria-hidden="true"><i style="animation-delay:.7s"></i></span>
             <div class="twho-pill twstack">
@@ -140,7 +131,7 @@ export function renderTwoWaysSection($) {
             <span class="twstem sm" aria-hidden="true"><i style="animation-delay:.9s"></i></span>
           </div>
 
-          <!-- Frosted Glass Widget: A Rep's Week (Staggered Mon -> Fri Wave) -->
+          <!-- Frosted Paper Widget: A Rep's Week (Staggered Mon -> Fri Wave) -->
           <div class="twglass">
             <div class="twgh">
               <span class="twgt">
