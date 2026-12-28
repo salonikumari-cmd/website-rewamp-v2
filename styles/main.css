@@ -2191,15 +2191,22 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .pband{height:68px!important}
   .plogo{width:142px;height:46px;font-size:13.5px}
 
-  /* 4. Problem Section Header & Stacked Side-by-Side [Text | Live Animation] Rows on Mobile */
+  /* 4. Problem Section — Exact Desktop Expanding Accordion Animation With Side-by-Side [Text | Live Animation] on Mobile */
   .pchead{flex-direction:column!important;align-items:flex-start!important;gap:16px!important;margin-bottom:24px!important}
   .pcmore{align-self:flex-start}
-  .pcrow{flex-direction:column!important;height:auto!important;gap:14px!important}
-  .pccard{flex:none!important;height:auto!important;background:#F2F5F3!important;border-radius:20px!important;box-shadow:inset 0 0 0 1px rgba(11,61,46,.08)!important;cursor:default!important;overflow:hidden!important}
-  .pcfull,.pccard:not(.on) .pcfull{position:static!important;width:100%!important;max-width:none!important;opacity:1!important;transform:none!important;pointer-events:auto!important;display:grid!important;grid-template-columns:minmax(0,1fr) 210px!important;align-items:center!important;gap:16px!important;padding:18px!important;box-sizing:border-box!important}
+  .pcrow{flex-direction:column!important;height:auto!important;gap:12px!important}
+  .pccard{position:relative!important;flex:none!important;height:64px!important;border-radius:24px!important;overflow:hidden!important;cursor:pointer!important;background:linear-gradient(165deg,#E4F0E9 0%,#CFE5DA 100%)!important;box-shadow:none!important;transition:height .8s cubic-bezier(.65,0,.35,1),background .6s ease,box-shadow .6s ease!important}
+  .pccard::before,.pccard::after{display:block!important}
+  .pccard.on{height:260px!important;background:#F2F5F3!important;box-shadow:inset 0 0 0 1px rgba(11,61,46,.08)!important;cursor:default!important}
+  .pcmini{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:14px!important;padding:0 18px!important;opacity:1!important;pointer-events:auto!important;transition:opacity .32s .28s ease!important}
+  .pccard.on .pcmini{opacity:0!important;pointer-events:none!important;transition:opacity .18s ease!important}
+  .pcvt{writing-mode:horizontal-tb!important;transform:none!important;margin-right:auto!important;font-family:'Instrument Serif',Georgia,serif!important;font-weight:400!important;font-size:23px!important;line-height:1.1!important;letter-spacing:-.015em!important;color:#0B3D2E!important}
+  .pcmini .pcbtn{width:38px!important;height:38px!important}
+  .pcfull{position:absolute!important;inset:0!important;width:100%!important;max-width:none!important;display:grid!important;grid-template-columns:minmax(0,1fr) 210px!important;align-items:center!important;gap:16px!important;padding:18px!important;box-sizing:border-box!important;opacity:0!important;transform:translateX(24px)!important;pointer-events:none!important;transition:opacity .22s ease,transform .22s ease!important}
+  .pccard.on .pcfull{opacity:1!important;transform:none!important;pointer-events:auto!important;transition:opacity .58s .3s ease,transform .76s .26s cubic-bezier(.22,1,.36,1)!important}
   .pctext{min-width:0!important}
-  .pctext h3,.pccard:not(.on) .pctext h3{margin:6px 0 9px!important;font-size:25px!important;line-height:1.1!important}
-  .pctext p,.pccard:not(.on) .pctext p{display:block!important;margin:0!important;font-size:14.5px!important;line-height:1.52!important}
+  .pctext h3{margin:6px 0 9px!important;font-size:26px!important;line-height:1.08!important}
+  .pctext p{display:block!important;margin:0!important;font-size:14.5px!important;line-height:1.52!important}
   .pcvis{display:flex!important;align-items:center!important;justify-content:center!important;width:210px!important;height:224px!important;padding:10px!important;border-radius:16px!important;position:relative!important;overflow:hidden!important;box-sizing:border-box!important}
   .pcvis .v1{height:232px!important}
   .pcvis .v1 .vtab.t1{top:0!important}
@@ -2207,7 +2214,8 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .pcvis .v1 .vtab.t3{top:38px!important}
   .pcvis .v1 .vtab.t4{top:58px!important}
   .pcvis .v1 .vtab.t5{top:80px!important;height:102px!important;padding:12px 13px!important}
-  .pcvis .v{width:216px!important;flex:none!important;animation:none!important;opacity:1!important;transform:scale(.84)!important;transform-origin:center center!important}
+  .pcvis .v{width:216px!important;flex:none!important;animation:none!important;opacity:0!important;transform:translateY(14px) scale(.84)!important;transform-origin:center center!important;transition:opacity .2s ease,transform .2s ease!important}
+  .pccard.on .pcvis .v{opacity:1!important;transform:translateY(0) scale(.84)!important;transition:opacity .6s .34s cubic-bezier(.22,1,.36,1),transform .72s .34s cubic-bezier(.22,1,.36,1)!important}
 
   /* 4b. Plans Tickets (Fixes Managed Monthly text overlap in mobile view) */
   .tkt{grid-template-columns:1fr!important;border-radius:22px!important}
@@ -2908,6 +2916,7 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
 /* ===== Site-Wide Typography Consistency & Rich Live Problem Card Animations (v0..v5) ===== */
 /* 1. Unified Editorial Instrument Serif Card Headings + Monospace Eyebrows + Slate Body Copy */
 .pctext h3,
+.pcvt,
 .rshead h3,
 .bkinfo h3,
 .bkform h3,
@@ -2917,6 +2926,7 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   letter-spacing:-.015em!important;
   color:#141414!important;
 }
+.pcvt{color:#0B3D2E!important;font-size:26px}
 .rshead h3{font-size:28px!important;line-height:1.08!important}
 .bkinfo h3,.bkform h3,.bkdone2 h3{font-size:30px!important;line-height:1.1!important}
 .pcn,.rslab,.cspseg,.fck{
@@ -3002,16 +3012,23 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
 }
 
 @media (max-width:520px){
-  .pcfull,.pccard:not(.on) .pcfull{
+  .pcrow{gap:10px!important}
+  .pccard{height:58px!important;border-radius:20px!important}
+  .pccard.on{height:212px!important}
+  .pcmini{padding:0 15px!important;gap:11px!important}
+  .pcvt{font-size:20px!important}
+  .pcmini .pcbtn{width:34px!important;height:34px!important}
+  .pcfull,.pccard.on .pcfull{
     grid-template-columns:minmax(0,1fr) 156px!important;
     gap:12px!important;
     padding:14px!important;
   }
   .pctext .pcn{font-size:10.5px!important}
-  .pctext h3,.pccard:not(.on) .pctext h3{font-size:22px!important;margin:4px 0 6px!important}
-  .pctext p,.pccard:not(.on) .pctext p{font-size:13.5px!important;line-height:1.45!important}
-  .pcvis{width:156px!important;height:178px!important;padding:6px!important;border-radius:14px!important}
-  .pcvis .v{width:216px!important;transform:scale(.66)!important;transform-origin:center center!important}
+  .pctext h3{font-size:22px!important;margin:4px 0 6px!important}
+  .pctext p{font-size:13.5px!important;line-height:1.45!important}
+  .pcvis{width:156px!important;height:182px!important;padding:6px!important;border-radius:14px!important}
+  .pcvis .v{width:216px!important;transform:translateY(12px) scale(.66)!important;transform-origin:center center!important}
+  .pccard.on .pcvis .v{transform:translateY(0) scale(.66)!important}
 }
 
 /* ===== Dedicated Combined Subpages (How We Work, Solutions, Case Studies, Why SuprGTM, About Us) ===== */
