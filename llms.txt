@@ -31,3 +31,11 @@ Every meeting booked by SuprGTM passes five checks:
 - **Free 1-Account Sample:** Submit one target company and receive the verified buyer brief + exact first outreach email within 24 hours.
 - **60-Day Pilot:** Prove pipeline on one core ICP segment with no long-term lock-in.
 - **Monthly Managed Outbound:** Full multi-segment outbound operated end-to-end.
+
+## Site Structure & Key Pages
+- **Home:** `https://suprgtm.com/`
+- **How We Work (What We Do + 5-Step Process):** `https://suprgtm.com/how-we-work.html`
+- **Solutions (Services & B2B Industries):** `https://suprgtm.com/solutions.html`
+- **Case Studies (Customers & Results):** `https://suprgtm.com/case-studies.html`
+- **Why SuprGTM (Comparison & Buyer FAQs):** `https://suprgtm.com/why-suprgtm.html`
+- **About Us (Company Story, Founders & Founding Team):** `https://suprgtm.com/about-us.html`
