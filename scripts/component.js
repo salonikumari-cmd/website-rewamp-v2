@@ -592,6 +592,15 @@ export class Component extends DCLogic {
       v0.twg0 = () => { this.twElapsed = 0; this.twPause = Date.now() + 6500; if ((this.state.twTab ?? 1) !== 0) this.setState({ twTab: 0 }); };
       v0.twg1 = () => { this.twElapsed = 0; this.twPause = Date.now() + 6500; if ((this.state.twTab ?? 1) !== 1) this.setState({ twTab: 1 }); }; }
     v0.mobOn = this.state.mobOpen ? 'open' : '';
+    const pg = (this.props && this.props.page) || 'home';
+    v0.page = pg;
+    v0.navHww = pg === 'how-we-work' ? 'is-active' : '';
+    v0.navSol = pg === 'solutions' ? 'is-active' : '';
+    v0.navCs = pg === 'case-studies' ? 'is-active' : '';
+    v0.navWhy = pg === 'why-suprgtm' ? 'is-active' : '';
+    v0.navAbt = pg === 'about-us' ? 'is-active' : '';
+    v0.fdHref = pg === 'about-us' ? '#founders' : 'about-us.html#founders';
+    v0.tmHref = pg === 'about-us' ? '#team' : 'about-us.html#team';
     v0.mobOpen = () => this.setState({ mobOpen: true });
     v0.mobClose = () => this.setState({ mobOpen: false });
     v0.mobBgClick = (e) => { if (e.target === e.currentTarget) this.setState({ mobOpen: false }); };
