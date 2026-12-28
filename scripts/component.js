@@ -192,6 +192,29 @@ export class Component extends DCLogic {
     window.addEventListener('scroll', this.onIc, { passive: true });
     window.addEventListener('scroll', this.onS, { passive: true });
     window.addEventListener('resize', this.onS);
+    this.tmPc = setInterval(() => {
+      if (!this.idle() || this.pcHover || (this.pcPause && Date.now() < this.pcPause)) return;
+      if (window.innerWidth <= 760) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const r = this.pb && this.pb.getBoundingClientRect();
+      if (!r || r.bottom < 0 || r.top > window.innerHeight) return;
+      this.setState({ pc: ((this.state.pc || 0) + 1) % 6 });
+    }, 3800);
+    this.tmWw = setInterval(() => {
+      if (!this.idle() || this.wwHover || (this.wwPause && Date.now() < this.wwPause)) return;
+      if (window.innerWidth <= 760) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const r = this.ww && this.ww.getBoundingClientRect();
+      if (!r || r.bottom < 0 || r.top > window.innerHeight) return;
+      this.setState({ wc: ((this.state.wc ?? 0) + 1) % 4 });
+    }, 4000);
+    this.tmRs = setInterval(() => {
+      if (!this.idle() || this.rsHover || (this.rsPause && Date.now() < this.rsPause)) return;
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const r = this.rs && this.rs.getBoundingClientRect();
+      if (!r || r.bottom < 0 || r.top > window.innerHeight) return;
+      this.setState({ rc: ((this.state.rc || 0) + 1) % 5 });
+    }, 4400);
     this.twElapsed = 0;
     this.tmTw = setInterval(() => {
       if (this.twHover || (this.twPause && Date.now() < this.twPause)) return;
@@ -205,6 +228,9 @@ export class Component extends DCLogic {
     this.onS();
   }
   componentWillUnmount() {
+    clearInterval(this.tmPc);
+    clearInterval(this.tmWw);
+    clearInterval(this.tmRs);
     clearInterval(this.tmTw);
     document.removeEventListener('click', this.onRvw);
     window.removeEventListener('keydown', this.onKey);
