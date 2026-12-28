@@ -2156,42 +2156,29 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
 
 /* ===== Comprehensive Mobile View Polish (<= 760px) ===== */
 @media (max-width:900px){
+  #top .icons{display:none!important}
   #top>svg{
     opacity:1!important;
-    -webkit-mask-image:radial-gradient(ellipse 44% 34% at 50% 49%,transparent 12%,rgba(0,0,0,.86) 58%,#000 100%);
-    mask-image:radial-gradient(ellipse 44% 34% at 50% 49%,transparent 12%,rgba(0,0,0,.86) 58%,#000 100%);
+    -webkit-mask-image:radial-gradient(ellipse 68% 50% at 50% 52%,transparent 38%,rgba(0,0,0,.78) 76%,#000 100%);
+    mask-image:radial-gradient(ellipse 68% 50% at 50% 52%,transparent 38%,rgba(0,0,0,.78) 76%,#000 100%);
   }
-  #top>svg g{stroke-width:1.35}
-  #top .icons{
-    display:block!important;
-    position:absolute;
-    inset:0;
-    z-index:2;
-    pointer-events:none;
-  }
+  #top>svg g{stroke-width:1.25}
   #top>nav.up+div{position:relative;z-index:5}
-  #top .icons .gi{--s:40px!important}
-  #top .icons .fl:nth-child(1){left:6.5%!important;top:23%!important;margin:-20px 0 0 -20px!important}
-  #top .icons .fl:nth-child(2){left:6%!important;top:51%!important;margin:-20px 0 0 -20px!important}
-  #top .icons .fl:nth-child(3){left:12.5%!important;top:79%!important;margin:-20px 0 0 -20px!important}
-  #top .icons .fl:nth-child(4){right:6.5%!important;top:23%!important;margin:-20px -20px 0 0!important}
-  #top .icons .fl:nth-child(5){right:6%!important;top:51%!important;margin:-20px -20px 0 0!important}
-  #top .icons .fl:nth-child(6){right:12.5%!important;top:79%!important;margin:-20px -20px 0 0!important}
 }
 @media (max-width:760px){
   html,body{overflow-x:hidden}
   section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,section.tm,section.fitx,section.tk,section.fd,section.fq,section.bk,section.fc,section.smp{padding:68px 18px!important}
   .chap{margin-bottom:28px!important}
 
-  /* 1. Hero & Sticky Header on Phones — Full Animated Icons + Radial Waves Visible */
-  #top{box-sizing:border-box;min-height:500px!important;padding-bottom:76px!important}
+  /* 1. Hero & Sticky Header on Phones — Clean, Uncrowded Above-the-Fold (No Floating Stickers) */
+  #top{box-sizing:border-box;min-height:465px!important;padding-bottom:52px!important}
   #top>nav.up{padding:18px 18px!important;gap:10px!important}
   #top>nav.up img{height:30px!important}
   #top>nav.up>div{gap:10px!important}
   #top>nav.up .btn{min-height:40px!important;padding:0 14px!important;font-size:13.5px!important;border-radius:11px!important}
-  #top>nav.up+div{margin-top:92px!important;padding:0 44px!important}
-  .h1,section h1{font-size:clamp(33px,7.8vw,42px)!important;line-height:1.08!important}
-  #top p.up{max-width:360px!important;font-size:15.5px!important;line-height:1.62!important;margin-top:18px!important}
+  #top>nav.up+div{margin-top:88px!important;padding:0 22px!important}
+  .h1,section h1{font-size:clamp(34px,8.2vw,42px)!important;line-height:1.08!important}
+  #top p.up{max-width:370px!important;font-size:15.5px!important;line-height:1.64!important;margin-top:19px!important}
   .uxhd{width:calc(100% - 20px)!important;top:8px;padding:8px 10px 8px 14px;gap:8px;border-radius:14px}
   .uxhd img{height:23px}
   .nav-burger{width:36px;height:36px}
@@ -3081,18 +3068,6 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
 
 @media (prefers-reduced-motion:reduce){
   .v0 .vg i,.v0 .vg i.cur::after,.v1 .vtab,.v1 .vtab.t5 span,.v2 .vm,.v3 .vcal i,.v4 .vbar i,.v4 .vrow,.v5 .vu i b{animation:none!important}
-}
-
-@media (max-width:560px){
-  #top{min-height:520px!important;padding-bottom:108px!important}
-  #top>nav.up+div{margin-top:96px!important;padding:0 22px!important}
-  #top .icons .gi{--s:36px!important}
-  #top .icons .fl:nth-child(1){left:11%!important;top:21%!important;margin:-18px 0 0 -18px!important}
-  #top .icons .fl:nth-child(2){left:7.5%!important;top:76%!important;margin:-18px 0 0 -18px!important}
-  #top .icons .fl:nth-child(3){left:24%!important;top:88%!important;margin:-18px 0 0 -18px!important}
-  #top .icons .fl:nth-child(4){right:11%!important;top:21%!important;margin:-18px -18px 0 0!important}
-  #top .icons .fl:nth-child(5){right:7.5%!important;top:76%!important;margin:-18px -18px 0 0!important}
-  #top .icons .fl:nth-child(6){right:24%!important;top:88%!important;margin:-18px -18px 0 0!important}
 }
 
 @media (max-width:520px){
