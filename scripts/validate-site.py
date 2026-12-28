@@ -33,7 +33,15 @@ def check_text_file(rel_path: str) -> str:
 
 
 def main() -> None:
-    index_html = check_text_file("index.html")
+    html_pages = [
+        "index.html",
+        "how-we-work.html",
+        "solutions.html",
+        "case-studies.html",
+        "why-suprgtm.html",
+        "about-us.html",
+    ]
+    html_contents = {p: check_text_file(p) for p in html_pages}
     main_css = check_text_file(os.path.join("styles", "main.css"))
 
     # 1. Check all JS files across scripts/ and sections/
@@ -63,9 +71,10 @@ def main() -> None:
             fail(f"Empty asset file '{rel_asset}' referenced in {source_file}")
         checked_assets.add(clean)
 
-    # Check index.html local asset references
-    for m in asset_src_re.finditer(index_html):
-        verify_asset(m.group(1), "index.html")
+    # Check all HTML page local asset references
+    for html_name, html_body in html_contents.items():
+        for m in asset_src_re.finditer(html_body):
+            verify_asset(m.group(1), html_name)
 
     # Check styles/main.css url(...) references
     css_url_re = re.compile(r"""url\(\s*['"]?([^'")]+)['"]?\s*\)""")
@@ -91,7 +100,7 @@ def main() -> None:
             verify_asset(m.group(1), rel_js)
 
     print(
-        f"[CI OK] Validated index.html, styles/main.css, "
+        f"[CI OK] Validated {len(html_pages)} HTML pages, styles/main.css, "
         f"{len(js_files)} ES modules, and {len(checked_assets)} local assets."
     )
 
