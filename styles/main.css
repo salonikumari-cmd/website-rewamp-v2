@@ -2897,3 +2897,27 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   }
   .twsw,.wyxt{font-size:11px!important;letter-spacing:.1em!important;padding:0 10px!important}
 }
+
+/* Continuous gentle live motion across all 6 Problem visual cards (v0..v5) */
+.v1 .vtab.t5{animation:pcFloatTab 3.2s ease-in-out infinite}
+.v2 .vm.on{animation:pcPulseSend 2.2s ease-in-out infinite}
+.v3 .vcal i.b{animation:pcPulseSend 2.5s ease-in-out infinite}
+.v4 .vbar i{animation:pcRampBar 3.6s ease-in-out infinite}
+.v5 .vu i b{animation:pcStackBar 2.8s ease-in-out infinite alternate}
+@keyframes pcFloatTab{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes pcPulseSend{0%,100%{box-shadow:inset 0 0 0 1px #FB4F14}50%{box-shadow:inset 0 0 0 2px #FB4F14,0 4px 12px -4px rgba(251,79,20,.38)}}
+@keyframes pcRampBar{0%,100%{width:14%}50%{width:28%}}
+@keyframes pcStackBar{0%{opacity:.72}100%{opacity:1}}
+
+@media (max-width:520px){
+  .pcfull,.pccard:not(.on) .pcfull{
+    grid-template-columns:minmax(0,1fr) 156px!important;
+    gap:12px!important;
+    padding:14px!important;
+  }
+  .pctext .pcn{font-size:11.5px!important}
+  .pctext h3,.pccard:not(.on) .pctext h3{font-size:17.5px!important;margin:3px 0 6px!important}
+  .pctext p,.pccard:not(.on) .pctext p{font-size:13.5px!important;line-height:1.44!important}
+  .pcvis{width:156px!important;height:174px!important;padding:6px!important;border-radius:14px!important}
+  .pcvis .v{width:216px!important;transform:scale(.66)!important;transform-origin:center center!important}
+}
