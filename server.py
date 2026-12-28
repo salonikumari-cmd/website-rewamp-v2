@@ -11,6 +11,10 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 
 ROUTES = {
     "/": "index.html",
+    "/how-we-work": "what-and-how.html",
+    "/how-we-work.html": "what-and-how.html",
+    "/solutions": "services-and-industries.html",
+    "/solutions.html": "services-and-industries.html",
 }
 
 

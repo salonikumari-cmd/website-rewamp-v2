@@ -34,8 +34,8 @@ Every meeting booked by SuprGTM passes five checks:
 
 ## Site Structure & Key Pages
 - **Home:** `https://suprgtm.com/`
-- **How We Work (What We Do + 5-Step Process):** `https://suprgtm.com/how-we-work.html`
-- **Solutions (Services & B2B Industries):** `https://suprgtm.com/solutions.html`
+- **What & How (What We Do + How It Works):** `https://suprgtm.com/what-and-how.html`
+- **Services & Industries (Services & B2B Verticals):** `https://suprgtm.com/services-and-industries.html`
 - **Case Studies (Customers & Results):** `https://suprgtm.com/case-studies.html`
 - **Why SuprGTM (Comparison & Buyer FAQs):** `https://suprgtm.com/why-suprgtm.html`
 - **About Us (Company Story, Founders & Founding Team):** `https://suprgtm.com/about-us.html`

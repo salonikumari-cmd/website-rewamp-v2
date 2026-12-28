@@ -35,8 +35,8 @@ def check_text_file(rel_path: str) -> str:
 def main() -> None:
     html_pages = [
         "index.html",
-        "how-we-work.html",
-        "solutions.html",
+        "what-and-how.html",
+        "services-and-industries.html",
         "case-studies.html",
         "why-suprgtm.html",
         "about-us.html",

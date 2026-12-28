@@ -11,7 +11,7 @@ const TIMELINE = [
 export function renderHowWeWorkPageIntro() {
   return html`<section class="sp-hero">
   <div class="sp-in">
-    <div class="sp-crumb"><a href="index.html">Home</a><span>/</span><b>How We Work</b></div>
+    <div class="sp-crumb"><a href="index.html">Home</a><span>/</span><b>What &amp; How</b></div>
     <p class="wkk">What we do &amp; how it works</p>
     <h1 class="sp-h1">You take the meeting and close the deal. <em>We run everything before it.</em></h1>
     <p class="sp-sub">SuprGTM is a managed AI-powered B2B sales development service—not another tool for your team to log into. Our internal multi-agent AI workforce and human GTM operators run the legwork end to end.</p>
