@@ -7,8 +7,8 @@ export function renderSubpageNav($) {
     <a href="index.html" aria-label="SuprGTM home" style="display: flex"><img src="assets/logo.png" alt="SuprGTM" style="height: 38px; width: auto; display: block" /></a>
     <div style="display: flex; align-items: center; gap: 18px">
       <div class="links hdr-links">
-        <a class="hdr-link ${$('navHww')}" href="what-and-how.html">What &amp; How</a>
-        <a class="hdr-link ${$('navSol')}" href="services-and-industries.html">Services &amp; Industries</a>
+        <a class="hdr-link ${$('navHww')}" href="what-and-how.html">What & How</a>
+        <a class="hdr-link ${$('navSol')}" href="services-and-industries.html">Services & Industries</a>
         <a class="hdr-link ${$('navCs')}" href="case-studies.html">Case Studies</a>
         <a class="hdr-link ${$('navWhy')}" href="why-suprgtm.html">Why SuprGTM</a>
         <a class="hdr-link ${$('navAbt')}" href="about-us.html">About Us</a>

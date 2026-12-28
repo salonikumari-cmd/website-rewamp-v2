@@ -13,8 +13,8 @@ const INDUSTRIES = [
 export function renderSolutionsPageIntro() {
   return html`<section class="sp-hero">
   <div class="sp-in">
-    <div class="sp-crumb"><a href="index.html">Home</a><span>/</span><b>Services &amp; Industries</b></div>
-    <p class="wkk">Services &amp; industries</p>
+    <div class="sp-crumb"><a href="index.html">Home</a><span>/</span><b>Services & Industries</b></div>
+    <p class="wkk">Services & industries</p>
     <h1 class="sp-h1">Tuned to your market, your buyer, <em>and your team stage.</em></h1>
     <p class="sp-sub">Whether you need qualified pipeline fed straight to ten Account Executives or need us to stand up your very first outbound motion from scratch, we tailor targeting, signals, and channels to how your vertical actually buys.</p>
     <div class="sp-ctas">
@@ -23,7 +23,7 @@ export function renderSolutionsPageIntro() {
     </div>
 
     <div class="sp-block">
-      <div class="chap"><b>VERTICALS</b><span>Industries &amp; decision-makers we book</span><i></i></div>
+      <div class="chap"><b>VERTICALS</b><span>Industries & decision-makers we book</span><i></i></div>
       <div class="sp-3col">
         ${INDUSTRIES.map(([sector, buyers, signals], i) => html`
           <article class="sp-vcard">

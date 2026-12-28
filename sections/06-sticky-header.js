@@ -5,8 +5,8 @@ export function renderStickyHeader($) {
   return html`<header class="uxhd ${$('uxOn')}">
   <a href="index.html" aria-label="SuprGTM home"><img src="assets/logo.png" alt="SuprGTM" /></a>
   <nav class="hdr-links" aria-label="Primary">
-    <a class="hdr-link ${$('navHww')}" href="what-and-how.html">What &amp; How</a>
-    <a class="hdr-link ${$('navSol')}" href="services-and-industries.html">Services &amp; Industries</a>
+    <a class="hdr-link ${$('navHww')}" href="what-and-how.html">What & How</a>
+    <a class="hdr-link ${$('navSol')}" href="services-and-industries.html">Services & Industries</a>
     <a class="hdr-link ${$('navCs')}" href="case-studies.html">Case Studies</a>
     <a class="hdr-link ${$('navWhy')}" href="why-suprgtm.html">Why SuprGTM</a>
     <a class="hdr-link ${$('navAbt')}" href="about-us.html">About Us</a>

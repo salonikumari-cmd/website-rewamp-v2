@@ -13,7 +13,7 @@ export function renderCaseStudiesPageIntro() {
   return html`<section class="sp-hero sp-hero-tight">
   <div class="sp-in">
     <div class="sp-crumb"><a href="index.html">Home</a><span>/</span><b>Case Studies</b></div>
-    <p class="wkk">Customers &amp; results</p>
+    <p class="wkk">Customers & results</p>
     <h1 class="sp-h1">Measured in held meetings and pipeline, <em>never emails sent.</em></h1>
     <p class="sp-sub">Explore how B2B teams across the US, UK, Europe, UAE, and India replaced manual prospecting and noisy volume agencies with steady, 5-point qualified decision-maker conversations.</p>
     <div class="sp-ctas">

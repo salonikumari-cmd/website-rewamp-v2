@@ -11,7 +11,7 @@ export function renderAboutUsPageIntro() {
   return html`<section class="sp-hero">
   <div class="sp-in">
     <div class="sp-crumb"><a href="index.html">Home</a><span>/</span><b>About Us</b></div>
-    <p class="wkk">About SuprGTM · Founders &amp; Team</p>
+    <p class="wkk">About SuprGTM · Founders & Team</p>
     <h1 class="sp-h1">Built so your best closers stop losing half the week <em>to chasing.</em></h1>
     <p class="sp-sub">SuprGTM is an AI-powered B2B Sales Development Service Company headquartered in Bengaluru and serving B2B revenue teams globally. We built an internal multi-agent AI platform—and staffed it with sharp GTM operators—so founders and sales teams get qualified pipeline without managing tools or headcount.</p>
     <div class="sp-ctas">
