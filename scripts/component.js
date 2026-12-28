@@ -194,7 +194,6 @@ export class Component extends DCLogic {
     window.addEventListener('resize', this.onS);
     this.tmPc = setInterval(() => {
       if (!this.idle() || this.pcHover || (this.pcPause && Date.now() < this.pcPause)) return;
-      if (window.innerWidth <= 760) return;
       if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       const r = this.pb && this.pb.getBoundingClientRect();
       if (!r || r.bottom < 0 || r.top > window.innerHeight) return;
