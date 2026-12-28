@@ -3031,6 +3031,18 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .v0 .vg i,.v0 .vg i.cur::after,.v1 .vtab,.v1 .vtab.t5 span,.v2 .vm,.v3 .vcal i,.v4 .vbar i,.v4 .vrow,.v5 .vu i b{animation:none!important}
 }
 
+@media (max-width:560px){
+  #top{min-height:520px!important;padding-bottom:108px!important}
+  #top>nav.up+div{margin-top:96px!important;padding:0 22px!important}
+  #top .icons .gi{--s:36px!important}
+  #top .icons .fl:nth-child(1){left:11%!important;top:21%!important;margin:-18px 0 0 -18px!important}
+  #top .icons .fl:nth-child(2){left:7.5%!important;top:76%!important;margin:-18px 0 0 -18px!important}
+  #top .icons .fl:nth-child(3){left:24%!important;top:88%!important;margin:-18px 0 0 -18px!important}
+  #top .icons .fl:nth-child(4){right:11%!important;top:21%!important;margin:-18px -18px 0 0!important}
+  #top .icons .fl:nth-child(5){right:7.5%!important;top:76%!important;margin:-18px -18px 0 0!important}
+  #top .icons .fl:nth-child(6){right:24%!important;top:88%!important;margin:-18px -18px 0 0!important}
+}
+
 @media (max-width:520px){
   .pcrow{gap:10px!important}
   .pccard{height:58px!important;border-radius:20px!important}
