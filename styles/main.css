@@ -2199,8 +2199,10 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .pctext{min-width:0!important}
   .pctext h3,.pccard:not(.on) .pctext h3{margin:5px 0 8px!important;font-size:20px!important;line-height:1.15!important}
   .pctext p,.pccard:not(.on) .pctext p{display:block!important;margin:0!important;font-size:14.5px!important;line-height:1.5!important}
-  .pcvis{display:flex!important;align-items:center!important;justify-content:center!important;width:210px!important;height:206px!important;padding:10px!important;border-radius:16px!important;position:relative!important;overflow:hidden!important;box-sizing:border-box!important}
-  .pcvis .v{width:216px!important;flex:none!important;animation:none!important;opacity:1!important;transform:scale(.86)!important;transform-origin:center center!important}
+  .pcvis{display:flex!important;align-items:center!important;justify-content:center!important;width:210px!important;height:228px!important;padding:10px!important;border-radius:16px!important;position:relative!important;overflow:hidden!important;box-sizing:border-box!important}
+  .pcvis .v1{height:256px!important}
+  .pcvis .v1 .vtab.t5{height:110px!important}
+  .pcvis .v{width:216px!important;flex:none!important;animation:none!important;opacity:1!important;transform:scale(.85)!important;transform-origin:center center!important}
 
   /* 4b. Plans Tickets (Fixes Managed Monthly text overlap in mobile view) */
   .tkt{grid-template-columns:1fr!important;border-radius:22px!important}
@@ -2918,6 +2920,6 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .pctext .pcn{font-size:11.5px!important}
   .pctext h3,.pccard:not(.on) .pctext h3{font-size:17.5px!important;margin:3px 0 6px!important}
   .pctext p,.pccard:not(.on) .pctext p{font-size:13.5px!important;line-height:1.44!important}
-  .pcvis{width:156px!important;height:174px!important;padding:6px!important;border-radius:14px!important}
+  .pcvis{width:156px!important;height:184px!important;padding:6px!important;border-radius:14px!important}
   .pcvis .v{width:216px!important;transform:scale(.66)!important;transform-origin:center center!important}
 }
