@@ -2083,6 +2083,7 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .pcfull{width:100%;max-width:585px;padding:30px;gap:22px}
   .pctext h3{font-size:30px}
   .pcvis{width:246px;padding:15px}
+  .pccard:not(.on) .v{animation:none!important;opacity:0}
   .wwstage{height:665px}
   .wwtabs{max-width:880px;padding-top:34px}
   .wwlines{width:880px;margin-left:-440px;top:80px;height:74px}
@@ -2189,13 +2190,17 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
   .pband{height:68px!important}
   .plogo{width:142px;height:46px;font-size:13.5px}
 
-  /* 4. Problem Section Header & Mobile Tap Accordion (1 card open at a time) */
+  /* 4. Problem Section Header & Stacked Side-by-Side [Text | Live Animation] Rows on Mobile */
   .pchead{flex-direction:column!important;align-items:flex-start!important;gap:16px!important;margin-bottom:24px!important}
   .pcmore{align-self:flex-start}
-  .pccard{cursor:pointer!important}
-  .pccard:not(.on) .pcfull{padding:16px 20px!important}
-  .pccard:not(.on) .pctext h3{margin:2px 0 0!important;font-size:18px!important}
-  .pccard:not(.on) .pctext p{display:none!important}
+  .pcrow{flex-direction:column!important;height:auto!important;gap:14px!important}
+  .pccard{flex:none!important;height:auto!important;background:#F2F5F3!important;border-radius:20px!important;box-shadow:inset 0 0 0 1px rgba(11,61,46,.08)!important;cursor:default!important;overflow:hidden!important}
+  .pcfull,.pccard:not(.on) .pcfull{position:static!important;width:100%!important;max-width:none!important;opacity:1!important;transform:none!important;pointer-events:auto!important;display:grid!important;grid-template-columns:minmax(0,1fr) 210px!important;align-items:center!important;gap:16px!important;padding:18px!important;box-sizing:border-box!important}
+  .pctext{min-width:0!important}
+  .pctext h3,.pccard:not(.on) .pctext h3{margin:5px 0 8px!important;font-size:20px!important;line-height:1.15!important}
+  .pctext p,.pccard:not(.on) .pctext p{display:block!important;margin:0!important;font-size:14.5px!important;line-height:1.5!important}
+  .pcvis{display:flex!important;align-items:center!important;justify-content:center!important;width:210px!important;height:206px!important;padding:10px!important;border-radius:16px!important;position:relative!important;overflow:hidden!important;box-sizing:border-box!important}
+  .pcvis .v{width:216px!important;flex:none!important;animation:none!important;opacity:1!important;transform:scale(.86)!important;transform-origin:center center!important}
 
   /* 4b. Plans Tickets (Fixes Managed Monthly text overlap in mobile view) */
   .tkt{grid-template-columns:1fr!important;border-radius:22px!important}
