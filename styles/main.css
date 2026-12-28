@@ -2156,22 +2156,42 @@ section.bk{background:#F8F2DF url(../assets/bg-parchment.jpg) center/cover no-re
 
 /* ===== Comprehensive Mobile View Polish (<= 760px) ===== */
 @media (max-width:900px){
-  #top>svg{opacity:.55;-webkit-mask-image:radial-gradient(ellipse 76% 58% at 50% 54%,transparent 42%,rgba(0,0,0,.55) 78%,#000 100%);mask-image:radial-gradient(ellipse 76% 58% at 50% 54%,transparent 42%,rgba(0,0,0,.55) 78%,#000 100%)}
+  #top>svg{
+    opacity:1!important;
+    -webkit-mask-image:radial-gradient(ellipse 44% 34% at 50% 49%,transparent 12%,rgba(0,0,0,.86) 58%,#000 100%);
+    mask-image:radial-gradient(ellipse 44% 34% at 50% 49%,transparent 12%,rgba(0,0,0,.86) 58%,#000 100%);
+  }
+  #top>svg g{stroke-width:1.35}
+  #top .icons{
+    display:block!important;
+    position:absolute;
+    inset:0;
+    z-index:2;
+    pointer-events:none;
+  }
+  #top>nav.up+div{position:relative;z-index:5}
+  #top .icons .gi{--s:40px!important}
+  #top .icons .fl:nth-child(1){left:6.5%!important;top:23%!important;margin:-20px 0 0 -20px!important}
+  #top .icons .fl:nth-child(2){left:6%!important;top:51%!important;margin:-20px 0 0 -20px!important}
+  #top .icons .fl:nth-child(3){left:12.5%!important;top:79%!important;margin:-20px 0 0 -20px!important}
+  #top .icons .fl:nth-child(4){right:6.5%!important;top:23%!important;margin:-20px -20px 0 0!important}
+  #top .icons .fl:nth-child(5){right:6%!important;top:51%!important;margin:-20px -20px 0 0!important}
+  #top .icons .fl:nth-child(6){right:12.5%!important;top:79%!important;margin:-20px -20px 0 0!important}
 }
 @media (max-width:760px){
   html,body{overflow-x:hidden}
   section.pc,section.ww,section.sl,section.ks,section.sk,section.wyx,section.rs,section.tm,section.fitx,section.tk,section.fd,section.fq,section.bk,section.fc,section.smp{padding:68px 18px!important}
   .chap{margin-bottom:28px!important}
 
-  /* 1. Hero & Sticky Header on Phones — Open, Uncluttered Above-the-Fold Rhythm */
-  #top{box-sizing:border-box;min-height:460px!important;padding-bottom:48px!important}
+  /* 1. Hero & Sticky Header on Phones — Full Animated Icons + Radial Waves Visible */
+  #top{box-sizing:border-box;min-height:500px!important;padding-bottom:76px!important}
   #top>nav.up{padding:18px 18px!important;gap:10px!important}
   #top>nav.up img{height:30px!important}
   #top>nav.up>div{gap:10px!important}
   #top>nav.up .btn{min-height:40px!important;padding:0 14px!important;font-size:13.5px!important;border-radius:11px!important}
-  #top>nav.up+div{margin-top:86px!important;padding:0 22px!important}
-  .h1,section h1{font-size:clamp(34px,8.4vw,42px)!important;line-height:1.08!important}
-  #top p.up{max-width:380px!important;font-size:15.5px!important;line-height:1.65!important;margin-top:20px!important}
+  #top>nav.up+div{margin-top:92px!important;padding:0 44px!important}
+  .h1,section h1{font-size:clamp(33px,7.8vw,42px)!important;line-height:1.08!important}
+  #top p.up{max-width:360px!important;font-size:15.5px!important;line-height:1.62!important;margin-top:18px!important}
   .uxhd{width:calc(100% - 20px)!important;top:8px;padding:8px 10px 8px 14px;gap:8px;border-radius:14px}
   .uxhd img{height:23px}
   .nav-burger{width:36px;height:36px}
