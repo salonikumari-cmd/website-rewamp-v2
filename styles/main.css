@@ -2448,93 +2448,121 @@ section.tw{padding:68px 20px;background:#FFFFFF}
 
 .twl-bot{display:flex;flex-direction:column;gap:16px}
 .twcopy-stack{align-items:start}
-.twcount{display:inline-block;margin-bottom:10px;padding:4px 10px;font-family:var(--arch-mono);font-size:10.5px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;border:1px solid rgba(31,122,90,.28);background:#E4F2EA;color:#0B3D2E}
-.twcount.bad{border-color:rgba(217,63,8,.34);background:#FFF0E8;color:#9A2F07}
 .twcopy-stack h3{margin:0;font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:29px;line-height:1.08;color:#141414}
-.twcopy-stack p{margin:7px 0 0;max-width:340px;font-size:14.5px;line-height:1.54;color:#4F5853}
+.twcopy-stack p{margin:8px 0 0;max-width:345px;font-size:15px;line-height:1.56;color:#4F5853}
 .twfoot-line{margin:0;padding-top:15px;border-top:1px dashed rgba(17,20,18,.15);font-size:13.5px;line-height:1.5;color:#5D6761}
 .twfoot-line b{color:#0B3D2E;font-weight:600}
 
-/* Airy Drafting Stage (Right Side — Transparent Over Full-Sheet Watercolor Wash) */
-.twright{position:relative;z-index:3;overflow:hidden;padding:26px 26px 26px 30px;display:flex;align-items:center;justify-content:center;background:transparent}
-.twflow-wrap{position:relative;z-index:3;width:100%;max-width:540px;display:flex;flex-direction:column;align-items:center;gap:8px}
+/* Right Stage — Realistic Tactile Desktop Windows Over Luminous Watercolor Paper */
+.twright{position:relative;z-index:3;overflow:hidden;padding:32px 30px 32px 34px;display:flex;align-items:center;justify-content:center;background:transparent}
+.twstages{display:grid;width:100%;max-width:560px;align-items:center}
+.twstage{grid-area:1/1;width:100%;transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .72s cubic-bezier(.22,1,.36,1);will-change:opacity,transform}
+.twsplit.is-new .st-new{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+.twsplit.is-new .st-old{opacity:0;transform:translateY(12px) scale(.975);pointer-events:none}
+.twsplit.is-old .st-old{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
+.twsplit.is-old .st-new{opacity:0;transform:translateY(-12px) scale(.975);pointer-events:none}
 
-/* Dual-Stage Crossfade: Effortless 2-Node SuprGTM Line vs. Tangled 24-Step Old Way Maze */
-.twstages{display:grid;width:100%;align-items:center}
-.twstage{grid-area:1/1;width:100%;transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .76s cubic-bezier(.22,1,.36,1),filter .62s ease;will-change:opacity,transform}
-.twsplit.is-new .st-new{opacity:1;transform:translateY(0) scale(1);filter:blur(0);pointer-events:auto}
-.twsplit.is-new .st-old{opacity:0;transform:translateY(10px) scale(.97);filter:blur(3px);pointer-events:none}
-.twsplit.is-old .st-old{opacity:1;transform:translateY(0) scale(1);filter:blur(0);pointer-events:auto}
-.twsplit.is-old .st-new{opacity:0;transform:translateY(-10px) scale(.97);filter:blur(3px);pointer-events:none}
+/* =====================================================================
+   NEW WAY — One Calm, Realistic Calendar Window + Attached Meet Invite
+   ===================================================================== */
+.tw-desk-clean{display:flex;flex-direction:column;gap:12px;width:100%}
+.tw-calwin{border-radius:14px;background:#FFFFFF;box-shadow:0 0 0 1px rgba(11,61,46,.11),0 26px 50px -32px rgba(11,61,46,.32);overflow:hidden}
+.tw-winbar{display:flex;align-items:center;gap:12px;height:40px;padding:0 14px;background:#F5F7F6;border-bottom:1px solid #E8EDE9}
+.tw-wdots{display:flex;gap:5px}
+.tw-wdots i{width:8px;height:8px;border-radius:50%;background:#D6DDD9}
+.tw-wtab{display:inline-flex;align-items:center;gap:7px;height:29px;margin-top:auto;padding:0 13px;border-radius:8px 8px 0 0;background:#FFFFFF;box-shadow:0 -1px 0 #E4EAE6,1px 0 0 #E4EAE6,-1px 0 0 #E4EAE6;font-size:12.5px;color:#141414}
+.tw-wtab b{font-weight:600}
+.tw-wtab span{color:#7B8580;font-size:11.5px;margin-left:2px}
+.tw-wbadge{margin-left:auto;padding:3px 9px;border-radius:999px;font-size:11px;font-weight:600}
+.tw-wbadge.ok{background:#E3F2EA;color:#0B3D2E}
+.tw-wbadge.bad{background:#FDECE6;color:#A6340C}
 
-/* STAGE A — THE NEW WAY (Calm, Spacious, Ultra-Simple 2-Step Straight Line) */
-.twsimple-card{position:relative;width:100%;max-width:440px;margin:0 auto;padding:26px 0 4px;display:flex;flex-direction:column;align-items:center}
-.twsimple-loop{position:absolute;left:4px;top:30px;width:142px;height:156px;pointer-events:none}
-.twpulse{stroke-dasharray:26 240;animation:twFlowLoop 2.8s linear infinite}
-@keyframes twFlowLoop{from{stroke-dashoffset:266}to{stroke-dashoffset:0}}
-.twsimple-tag{position:absolute;left:16px;top:20px;z-index:3;padding:3px 9px;background:rgba(255,255,255,.94);border:1px solid rgba(31,122,90,.24);color:#0B3D2E;font-family:var(--arch-mono);font-size:9.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.tw-calgrid{display:grid;grid-template-columns:34px repeat(5,minmax(0,1fr));padding:10px 12px 14px 8px;background:#FFFFFF}
+.tw-times{display:flex;flex-direction:column;justify-content:space-between;padding:30px 6px 14px 0;text-align:right;font-size:10.5px;color:#8E9893}
+.tw-cday{display:flex;flex-direction:column;border-left:1px solid #EFF3F0;padding:0 4px}
+.tw-cday em{font-style:normal;text-align:center;font-size:11px;font-weight:600;color:#545F59;padding:2px 0 8px}
+.tw-cslot{position:relative;height:184px;background:linear-gradient(180deg,#F7F9F8 1px,transparent 1px) 0 0/100% 46px}
+.tw-cev{position:absolute;left:2px;right:2px;padding:6px 7px;border-radius:7px;background:#EAF5EF;border-left:3px solid #1F7A5A;display:flex;flex-direction:column;justify-content:center;gap:2px;box-sizing:border-box;overflow:hidden;transition:transform .25s ease,box-shadow .25s ease}
+.tw-cev b{font-size:11px;font-weight:600;color:#0B3D2E;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tw-cev span{font-size:9.8px;color:#46695B;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tw-cev.sel{background:#0B3D2E;border-left-color:#FB4F14;box-shadow:0 8px 18px -8px rgba(11,61,46,.55);animation:twCalBeat 3.4s ease-in-out infinite}
+.tw-cev.sel b{color:#FFFFFF}
+.tw-cev.sel span{color:#BFE3D1}
+@keyframes twCalBeat{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
 
-.twnode-pill{position:relative;z-index:2;display:inline-flex;align-items:center;gap:9px;padding:9px 22px;border-radius:999px;background:#FFFFFF;border:1px solid rgba(11,61,46,.18);color:#141414;font-size:13.5px;font-weight:600;box-shadow:0 10px 22px -14px rgba(11,61,46,.22)}
-.twstep-n{padding:2px 6px;background:#E5F2EB;border:1px solid rgba(31,122,90,.24);color:#0B3D2E;font-family:var(--arch-mono);font-size:10px;font-weight:700;letter-spacing:.08em}
+/* Attached Calendar Event Popover */
+.tw-invite{padding:13px 15px;border-radius:13px;background:#FFFFFF;box-shadow:0 0 0 1px rgba(11,61,46,.11),0 20px 38px -26px rgba(11,61,46,.35);display:flex;flex-direction:column;gap:10px}
+.tw-invh{display:flex;align-items:center;gap:11px}
+.tw-av{width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;background:linear-gradient(140deg,#1F7A5A,#0B3D2E);color:#FFFFFF;font-size:12px;font-weight:700}
+.tw-av.sm{width:24px;height:24px;font-size:9.5px}
+.tw-av.off{background:#C8C3BE;color:#625E5A;text-decoration:line-through}
+.tw-invt{flex:1;min-width:0}
+.tw-invt b{display:block;font-size:13px;font-weight:600;color:#141414;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tw-invt span{display:block;margin-top:1px;font-size:11.5px;color:#68736D}
+.tw-join{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;background:#0B3D2E;color:#FFFFFF;font-size:12px;font-weight:600;flex:none}
+.tw-invtags{display:flex;flex-wrap:wrap;gap:6px;padding-top:9px;border-top:1px solid #EEF2EF}
+.tw-invtags span{display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border-radius:6px;background:#F4F8F6;font-size:11.5px;font-weight:500;color:#2E4239}
 
-.twstem{position:relative;display:block;width:1.4px;height:20px;background:rgba(11,61,46,.26);overflow:visible}
-.twstem.tall{height:28px}
-.twstem.sm{height:14px}
-.twstem::after{content:'';position:absolute;left:50%;bottom:0;width:5.5px;height:5.5px;border-right:1.3px solid rgba(11,61,46,.55);border-bottom:1.3px solid rgba(11,61,46,.55);transform:translate(-50%,1px) rotate(45deg)}
-.twstem i{position:absolute;left:50%;top:0;width:4px;height:8px;margin-left:-2px;border-radius:99px;background:#1F7A5A;box-shadow:0 0 8px rgba(31,122,90,.7);animation:twDrop 1.5s cubic-bezier(.4,0,.2,1) infinite}
-@keyframes twDrop{0%{transform:translateY(-2px);opacity:0}30%{opacity:1}85%{opacity:1}100%{transform:translateY(22px);opacity:0}}
+/* =====================================================================
+   OLD WAY — Overwhelmed Desktop With 4 Realistic Layered Mini-Windows
+   ===================================================================== */
+.tw-desk-mess{display:flex;flex-direction:column;gap:9px;width:100%}
+.tw-mwin{border-radius:12px;background:#FFFFFF;box-shadow:0 0 0 1px rgba(60,42,32,.12),0 16px 32px -24px rgba(50,30,20,.28);overflow:hidden}
 
-.twnode-agent.hero{position:relative;z-index:2;display:inline-flex;align-items:center;gap:12px;max-width:370px;padding:12px 20px 12px 13px;border-radius:14px;background:#0B3D2E;color:#fff;box-shadow:0 16px 32px -16px rgba(11,61,46,.52)}
-.twag-ic{width:30px;height:30px;flex:none;border-radius:50%;display:grid;place-items:center;background:#FB4F14;box-shadow:0 0 0 4px rgba(251,79,20,.2)}
-.twag-hero-txt{display:flex;flex-direction:column;gap:2px;text-align:left}
-.twag-hero-txt b{font-size:14px;font-weight:600;color:#FFFFFF;letter-spacing:-.01em}
-.twag-hero-txt small{font-size:11.5px;line-height:1.35;color:#C8E4D6}
+/* Window 1: Browser Tab Overload + Broken CSV Sheet */
+.tw-mtabs{display:flex;align-items:center;gap:3px;padding:6px 8px 0;background:#E6E1DC;overflow:hidden}
+.tw-mtabs span{display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 8px;border-radius:6px 6px 0 0;background:rgba(255,255,255,.48);font-size:10.5px;color:#5E5752;white-space:nowrap;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis}
+.tw-mtabs span.on{background:#FFFFFF;color:#141414;font-weight:600;flex:none}
+.tw-mtabs i{width:11px;height:11px;border-radius:3px;flex:none;display:inline-grid;place-items:center;font-style:normal;font-size:8px;font-weight:800;color:#fff}
+.f-csv{background:#217346}.f-in{background:#0A66C2}.f-ml{background:#D94E28}.f-dn{background:#E68A1E}.f-cr{background:#FF7A59}
+.tw-mplus{margin:0 0 4px auto;padding:2px 6px;border-radius:999px;background:#D3CCC5;color:#46403C;font-style:normal;font-size:10px;font-weight:700;flex:none}
 
-.twho-pill{padding:4px 12px;border-radius:0;background:rgba(255,255,255,.94);border:1px solid rgba(31,122,90,.28);color:#0B3D2E;font-family:var(--arch-mono);font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;text-align:center}
-.twho-pill.bad{background:#FFF4EE;border-color:rgba(217,63,8,.38);color:#9A2F07}
+.tw-csv{padding:8px 11px 10px;font-size:11.5px}
+.tw-csvh,.tw-csvr{display:grid;grid-template-columns:1.2fr 1.1fr .65fr .95fr;align-items:center;gap:6px;padding:4.5px 4px}
+.tw-csvh{font-size:10px;font-weight:600;color:#7D756F;border-bottom:1px solid #EFECE8}
+.tw-csvr{border-bottom:1px solid #F6F3F0;color:#2C2825}
+.tw-csvr:last-child{border-bottom:0}
+.tw-csvr em{font-style:normal;color:#A19890}
+.tw-csvr b{justify-self:end;font-size:10px;font-weight:600;padding:2px 7px;border-radius:999px}
+.b-err{background:#FDECE7;color:#B83714}
+.b-warn{background:#FEF4E4;color:#A66312}
+.b-mute{background:#F2EFEA;color:#6E6761}
+.tw-cell-cur{padding:1px 5px;border-radius:3px;box-shadow:inset 0 0 0 1.5px #FB4F14;background:#FFF7F3;color:#B83714;font-size:10.5px;width:max-content;animation:pcCellPulse 1.5s ease-in-out infinite}
 
-/* STAGE B — THE OLD WAY (Tangled 24-Step Multi-Tier Operational Maze) */
-.twmaze{position:relative;width:100%;box-sizing:border-box;padding:9px 10px 6px;border-radius:14px;background:rgba(255,255,255,.52);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px dashed rgba(176,74,28,.32);display:flex;flex-direction:column;gap:6px}
-.twmaze-wires{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-.twmaze-pulse{stroke-dasharray:14 140;animation:twMazeErr 3.2s linear infinite}
-.twmaze-pulse.d2{animation-delay:1.3s;animation-direction:reverse}
-@keyframes twMazeErr{from{stroke-dashoffset:308}to{stroke-dashoffset:0}}
+/* Middle 2-Up Overlapping Windows (Deliverability Drop + Unanswered Sequence) */
+.tw-mrow{display:grid;grid-template-columns:.92fr 1.08fr;gap:9px}
+.w-spam,.w-seq,.w-week{padding:10px 12px}
+.tw-mwh{display:flex;align-items:center;gap:6px;margin-bottom:7px}
+.tw-mwh b{font-size:12px;font-weight:600;color:#1F1C1A}
+.tw-mwh em{margin-left:auto;font-style:normal;font-size:10.5px;font-weight:600;color:#B83714}
+.tw-rdot{width:7px;height:7px;border-radius:50%;background:#D94E28;box-shadow:0 0 0 3px rgba(217,78,40,.18)}
+.tw-spark{width:100%;height:38px;display:block}
+.tw-mwf{display:flex;justify-content:space-between;align-items:center;margin-top:6px;padding-top:6px;border-top:1px solid #F3EFEB;font-size:10.5px;color:#746C66}
+.tw-mwf b{color:#B83714;font-weight:600}
 
-.twmaze-loops{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px}
-.twmaze-loops span{flex:1 1 auto;text-align:center;padding:3px 7px;background:#FFEAE0;border:1px solid rgba(217,63,8,.36);color:#9A2F07;font-family:var(--arch-mono);font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
+.tw-draft{margin:0;padding:7px 9px;border-radius:7px;background:#F8F6F3;border:1px solid #ECE7E2;font-size:11px;line-height:1.4;color:#5B544E}
+.tw-tok{padding:0 4px;border-radius:3px;background:#EFE8FB;color:#6544B8;font-family:inherit;font-size:10.5px}
+.tw-ramp{display:flex;align-items:center;gap:8px;margin-top:8px}
+.tw-rampt{flex:1;min-width:0}
+.tw-rampt span{display:block;font-size:10px;color:#746C66;margin-bottom:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tw-rampt i{display:block;height:5px;border-radius:5px;background:#EDE9E4;overflow:hidden}
+.tw-rampt u{display:block;height:100%;background:#E06D3B;border-radius:5px;text-decoration:none}
 
-.twm-tier{position:relative;z-index:2;padding:5px 7px 6px;border-radius:9px;background:rgba(255,255,255,.68);border:1px solid rgba(143,50,11,.15)}
-.twm-lbl{display:block;font-style:normal;margin-bottom:4px;font-family:var(--arch-mono);font-size:8.8px;font-weight:700;letter-spacing:.12em;color:#8E3D19}
-.twm-chips{display:flex;flex-wrap:wrap;gap:4px}
-.twm-chip{display:inline-flex;align-items:center;gap:4px;padding:2.5px 6.5px;border-radius:5px;background:#FFFFFF;border:1px solid rgba(26,24,22,.14);color:#2A2623;font-size:10.5px;font-weight:500;line-height:1.2;box-shadow:0 2px 5px -3px rgba(0,0,0,.12)}
-.twm-chip i{font-style:normal;font-family:var(--arch-mono);font-size:8.8px;font-weight:700;color:#C94A14;background:#FFF0E8;padding:1px 3.5px;border-radius:3px}
-.twm-choke{position:relative;z-index:2;display:flex;justify-content:center;padding-top:2px}
-
-/* Frosted Paper Widget: A Rep's Week (Staggered Mon -> Fri Wave) */
-.twglass{width:100%;box-sizing:border-box;padding:13px 14px 13px;border-radius:16px;background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border:1px solid rgba(11,61,46,.13);box-shadow:0 18px 36px -26px rgba(11,61,46,.22)}
-.twgh{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;padding:0 2px}
-.twgt{display:inline-flex;align-items:center;gap:8px;color:#141414;font-size:13px}
-.twgt b{font-weight:600;letter-spacing:.01em}
-.twgdot{width:7px;height:7px;border-radius:50%;background:#1F7A5A;box-shadow:0 0 0 3px rgba(31,122,90,.16);transition:background .55s ease,box-shadow .55s ease}
-.twsplit.is-old .twgdot{background:#FB4F14;box-shadow:0 0 0 3px rgba(251,79,20,.16)}
-.twgstat{font-family:var(--arch-mono);font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#0B3D2E;padding:3px 9px;border-radius:0;background:#E5F2EB;border:1px solid rgba(31,122,90,.24);text-align:center;transition:background .55s ease,color .55s ease,border-color .55s ease}
-.twsplit.is-old .twgstat{background:#FFF0E8;color:#8F320B;border-color:rgba(251,79,20,.3)}
-.twgdays{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
-.twgcol{display:flex;flex-direction:column;gap:5px;padding:7px 5px;border-radius:10px;background:rgba(255,255,255,.72);border:1px solid rgba(11,61,46,.08)}
-.twgcol em{font-style:normal;text-align:center;font-family:var(--arch-mono);font-size:9.5px;font-weight:600;letter-spacing:.1em;color:#5C6862;margin-bottom:1px}
-.twgs-wrap{display:grid}
-.twgs{grid-area:1/1;display:flex;align-items:center;justify-content:center;height:24px;padding:0 3px;border-radius:5px;font-size:11px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;transition:opacity .58s cubic-bezier(.22,1,.36,1),transform .64s cubic-bezier(.22,1,.36,1);transition-delay:var(--wd,0ms);will-change:opacity,transform}
-.twsplit.is-new .twgs.new-f{opacity:1;transform:translateY(0) scale(1)}
-.twsplit.is-new .twgs.old-f{opacity:0;transform:translateY(5px) scale(.94);pointer-events:none}
-.twsplit.is-old .twgs.old-f{opacity:1;transform:translateY(0) scale(1)}
-.twsplit.is-old .twgs.new-f{opacity:0;transform:translateY(-5px) scale(.94);pointer-events:none}
-.twgs.s{background:#DFF1E7;color:#0B3D2E;border:1px solid rgba(31,122,90,.24)}
-.twgs.h{background:#FFE8DD;color:#C93B06;border:1px solid rgba(251,79,20,.36)}
-.twgs.l{background:#EFECE6;color:#756F68;border:1px solid rgba(20,20,20,.08);font-weight:500}
-.twgs.d{background:#FFFFFF;color:#1F2422;border:1px solid rgba(20,20,20,.16)}
+/* Window 4: Choked Rep's Mon-Fri Calendar Strip With Visual Micro-Icons */
+.tw-oldweek{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px}
+.tw-owd{display:flex;flex-direction:column;gap:4px;padding:5px 4px;border-radius:8px;background:#F8F6F3;border:1px solid #EEEAE4}
+.tw-owd em{font-style:normal;text-align:center;font-size:10px;font-weight:600;color:#756E68}
+.ow-l,.ow-g{display:flex;align-items:center;justify-content:center;gap:4px;height:22px;padding:0 4px;border-radius:5px;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ow-l{background:repeating-linear-gradient(-45deg,#ECE8E2 0 4px,#E4DFD8 4px 8px);color:#625B55;font-weight:500}
+.ow-g{background:#E3F2EA;color:#0B3D2E;font-weight:600;border:1px solid rgba(31,122,90,.25)}
+.ow-l i{width:9px;height:9px;flex:none;display:inline-block;opacity:.7;background-repeat:no-repeat;background-position:center;background-size:contain}
+.ic-tbl{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234A443F' stroke-width='2.3'%3E%3Crect x='3' y='3' width='18' height='18' rx='2'/%3E%3Cpath d='M3 9h18M9 21V9'/%3E%3C/svg%3E")}
+.ic-sr{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234A443F' stroke-width='2.3'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E")}
+.ic-ml{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234A443F' stroke-width='2.3'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='m3 7 9 6 9-6'/%3E%3C/svg%3E")}
+.ic-ge{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%234A443F' stroke-width='2.3'%3E%3Ccircle cx='12' cy='12' r='3'/%3E%3Cpath d='M12 2v3m0 14v3M2 12h3m14 0h3'/%3E%3C/svg%3E")}
 
 @media (prefers-reduced-motion:reduce){
-  .twpulse,.twstem i,.twsw.on .twprog{animation:none}
+  .tw-cev.sel,.twsw.on .twprog,.tw-cell-cur{animation:none}
 }
 @media (max-width:960px){
   .twsplit{grid-template-columns:minmax(0,1fr)}
@@ -2556,7 +2584,7 @@ section.tw{padding:68px 20px;background:#FFFFFF}
       radial-gradient(ellipse 70% 50% at 80% 65%,rgba(255,164,120,.45),transparent 72%),
       url(../assets/wash-blush.jpg) center bottom/cover no-repeat;
   }
-  .twright{padding:30px 20px 28px}
+  .twright{padding:28px 18px 26px}
 }
 
 section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
