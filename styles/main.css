@@ -2610,26 +2610,27 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .twcopy-stack h3{font-size:24px}
   .twcopy-stack p{font-size:14px;max-width:none}
   .twfoot-line{font-size:13px;padding-top:12px}
-  .twright{padding:22px 12px 22px}
-  .tw-engbrand span{display:none}
-  .tw-engsteps{grid-template-columns:1fr 1fr;gap:6px}
-  .tw-earr{display:none}
-  .tw-pass span{font-size:10.5px;white-space:normal;text-align:center}
-  .tw-calgrid{grid-template-columns:26px repeat(5,minmax(0,1fr));padding:8px 6px 10px 4px}
-  .tw-times{font-size:9.5px;padding:24px 4px 10px 0}
-  .tw-cday{padding:0 2px}
-  .tw-cday em{font-size:10px}
-  .tw-cslot{height:124px;background-size:100% 31px}
-  .tw-cev{padding:4px 4px;border-left-width:2.5px}
-  .tw-cev b{font-size:9.8px}
-  .tw-cev span{display:none}
-  .tw-calbrief{padding:9px 10px;gap:8px}
-  .tw-mrow{grid-template-columns:minmax(0,1fr)}
-  .tw-mtabs span:nth-child(n+4){display:none}
-  .tw-oldweek{gap:3.5px}
-  .tw-owd{padding:4px 2.5px}
-  .ow-l,.ow-g{font-size:9.2px;padding:0 2px;gap:2.5px}
-  .ow-l i{width:8px;height:8px}
+  .twright{padding:24px 10px 22px}
+  .twloop,.twloop-pill{display:none}
+  .twold-loops{display:none}
+  .twbranches{height:24px}
+  .twold-row.r3{width:100%;gap:5px}
+  .twnode-rect.sm{font-size:9.8px;padding:4px 4px}
+  .twtray{padding:9px 8px 10px;border-radius:14px}
+  .tr-new .twtray-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+  .twtray-grid.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+  .twtray-grid.g5{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+  .twtool{min-height:34px;font-size:11.5px}
+  .twtool.sm{min-height:27px;font-size:9.8px;padding:3px 3px}
+  .twtool.sm.sub{min-height:26px;font-size:9.4px}
+  .twglass{padding:11px 9px 10px;border-radius:15px}
+  .twgh{margin-bottom:8px}
+  .twgt{font-size:12px}
+  .twgstat{font-size:9.5px;padding:3px 7px}
+  .twgdays{gap:4px}
+  .twgcol{padding:6px 3px;gap:4px;border-radius:9px}
+  .twgcol em{font-size:9.5px}
+  .twgs{height:22px;font-size:10px;padding:0 2px;border-radius:5px}
   .omgrid{grid-template-columns:minmax(0,1fr);gap:16px}
   .omcard{padding:22px 18px;border-radius:22px}
   .omcard h3{font-size:26px}
