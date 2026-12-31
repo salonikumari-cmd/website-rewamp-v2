@@ -201,7 +201,6 @@ export class Component extends DCLogic {
     }, 3800);
     this.tmWw = setInterval(() => {
       if (!this.idle() || this.wwHover || (this.wwPause && Date.now() < this.wwPause)) return;
-      if (window.innerWidth <= 760) return;
       if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
       const r = this.ww && this.ww.getBoundingClientRect();
       if (!r || r.bottom < 0 || r.top > window.innerHeight) return;

@@ -3218,3 +3218,77 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .sp-zone h3,.sp-card h3,.sp-tlc h3,.sp-vcard h3,.sp-tcard h3{font-size:26px}
   .sp-thead h2{font-size:30px!important}
 }
+
+/* ===== Exact Desktop Animated Compare Stage (#compare / .wwstage) Enabled on Mobile ===== */
+.wwsum{display:none!important}
+@media (max-width:760px){
+  .wwstage{
+    display:block!important;
+    height:610px!important;
+    padding:0!important;
+    border-radius:24px!important;
+    overflow:hidden!important;
+  }
+  .wwtabs{
+    display:grid!important;
+    grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:6px!important;
+    max-width:none!important;
+    width:100%!important;
+    box-sizing:border-box!important;
+    padding:18px 12px 0!important;
+    overflow:visible!important;
+  }
+  .wwtab{
+    width:100%!important;
+    box-sizing:border-box!important;
+    justify-content:center!important;
+    padding:9px 5px!important;
+    gap:5px!important;
+    font-size:9.6px!important;
+    letter-spacing:.05em!important;
+    white-space:nowrap!important;
+  }
+  .wwdot{width:6px!important;height:6px!important;flex:none}
+  .wwlines{
+    display:block!important;
+    left:12px!important;
+    right:12px!important;
+    width:calc(100% - 24px)!important;
+    margin-left:0!important;
+    top:52px!important;
+    height:54px!important;
+  }
+  .wwdeck{
+    top:106px!important;
+    transform:scale(.79)!important;
+    transform-origin:top center!important;
+  }
+  .wwcard{
+    width:420px!important;
+    margin-left:-210px!important;
+    height:600px!important;
+  }
+  .wwcard.r1{transform:translate(275px,34px) scale(.88)!important}
+  .wwcard.l1{transform:translate(-275px,34px) scale(.88)!important}
+}
+@media (max-width:520px){
+  .wwstage{height:526px!important;border-radius:20px!important}
+  .wwtabs{padding:14px 8px 0!important;gap:4px!important}
+  .wwtab{padding:8px 2px!important;gap:3px!important;font-size:8.2px!important;letter-spacing:.02em!important}
+  .wwdot{display:none!important}
+  .wwlines{
+    left:8px!important;
+    right:8px!important;
+    width:calc(100% - 16px)!important;
+    top:44px!important;
+    height:46px!important;
+  }
+  .wwdeck{
+    top:90px!important;
+    transform:scale(.69)!important;
+    transform-origin:top center!important;
+  }
+  .wwcard.r1{transform:translate(260px,32px) scale(.88)!important}
+  .wwcard.l1{transform:translate(-260px,32px) scale(.88)!important}
+}
