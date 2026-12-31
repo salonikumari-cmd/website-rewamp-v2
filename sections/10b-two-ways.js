@@ -1,26 +1,26 @@
-/* Two Ways to Grow — Realistic Cluttered Desktop vs. One Calm Calendar (#two-ways) */
+/* Two Ways to Grow — How SuprGTM Works + Calm Calendar vs. Cluttered Old Way (#two-ways) */
 import { html } from '../scripts/runtime.js';
 
 const CAL_DAYS = [
   ['Mon 12', [
-    { top: '10%', h: '34%', co: 'Halcyon Pay', who: 'VP Sales · 10a' },
-    { top: '56%', h: '32%', co: 'Brightwave', who: 'CRO · 2p' }
+    { top: '8%', h: '38%', co: 'Halcyon Pay', who: 'VP Sales' },
+    { top: '54%', h: '38%', co: 'Brightwave', who: 'CRO' }
   ]],
   ['Tue 13', [
-    { top: '20%', h: '36%', co: 'Northstar', who: 'CISO · 11a', sel: true },
-    { top: '66%', h: '28%', co: 'Kestrel', who: 'Demo · 3p' }
+    { top: '16%', h: '40%', co: 'Northstar', who: 'CISO · 11a', sel: true },
+    { top: '64%', h: '30%', co: 'Kestrel', who: 'Demo' }
   ]],
   ['Wed 14', [
-    { top: '14%', h: '32%', co: 'Lumen Grid', who: 'VP Eng · 10:30a' },
-    { top: '54%', h: '34%', co: 'Orbit Health', who: 'COO · 2p' }
+    { top: '12%', h: '36%', co: 'Lumen Grid', who: 'VP Eng' },
+    { top: '54%', h: '38%', co: 'Orbit Health', who: 'COO' }
   ]],
   ['Thu 15', [
-    { top: '22%', h: '32%', co: 'Veridian', who: 'CHRO · 11a' },
-    { top: '64%', h: '30%', co: 'Crestline', who: 'Proposal · 3:30p' }
+    { top: '18%', h: '36%', co: 'Veridian', who: 'CHRO' },
+    { top: '62%', h: '32%', co: 'Crestline', who: 'Proposal' }
   ]],
   ['Fri 16', [
-    { top: '10%', h: '34%', co: 'Solace AI', who: 'Founder · 10a' },
-    { top: '52%', h: '34%', co: 'Meridian', who: 'Closing · 1:30p' }
+    { top: '8%', h: '38%', co: 'Solace AI', who: 'Founder' },
+    { top: '52%', h: '38%', co: 'Meridian', who: 'Closing' }
   ]]
 ];
 
@@ -52,7 +52,7 @@ export function renderTwoWaysSection($) {
           <div class="twstack twcopy-stack">
             <div class="twlayer l-new">
               <h3>Grow by freeing your team</h3>
-              <p>Your reps open one calm calendar of vetted buyer calls, each with a brief attached. Everything before the invite already happened.</p>
+              <p>You share your ICP once. Our AI agents and GTM operators score accounts, track buying signals, send 1:1 outreach, and handle every reply—putting vetted buyer calls straight onto your calendar.</p>
             </div>
             <div class="twlayer l-old">
               <h3>Grow by piling on legwork</h3>
@@ -68,10 +68,76 @@ export function renderTwoWaysSection($) {
         <div class="twstages">
 
           <!-- ============================================================
-               NEW WAY: ONE CALM, REALISTIC AE CALENDAR + PRE-CALL BRIEF
+               NEW WAY: HOW SUPRGTM WORKS (TOP) -> CALM AE CALENDAR (BOTTOM)
                ============================================================ -->
           <div class="twstage st-new">
             <div class="tw-desk-clean">
+
+              <!-- 1. How SuprGTM Works Behind the Scenes (Realistic Engine Card) -->
+              <div class="tw-engwin">
+                <div class="tw-engh">
+                  <span class="tw-engbrand">
+                    <i class="tw-engic" aria-hidden="true">
+                      <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 6 6 6-6 6M13 6l6 6-6 6"/></svg>
+                    </i>
+                    <b>SuprGTM</b>
+                    <span>AI agents + GTM operators</span>
+                  </span>
+                  <span class="tw-englive"><i></i>From your ICP brief</span>
+                </div>
+
+                <div class="tw-engsteps">
+                  <div class="tw-estep">
+                    <span class="tw-esic" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0B3D2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M8 11h6"/></svg>
+                    </span>
+                    <b>List & score</b>
+                    <small>1,240 ICP accounts</small>
+                  </div>
+
+                  <i class="tw-earr" aria-hidden="true">→</i>
+
+                  <div class="tw-estep">
+                    <span class="tw-esic" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0B3D2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-5 4 4 8-8"/><path d="M16 8h4v4"/></svg>
+                    </span>
+                    <b>Live signals</b>
+                    <small>Funding & hiring</small>
+                  </div>
+
+                  <i class="tw-earr" aria-hidden="true">→</i>
+
+                  <div class="tw-estep">
+                    <span class="tw-esic" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0B3D2E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="m22 2-7 20-4-9-9-4 20-7z"/></svg>
+                    </span>
+                    <b>1:1 outreach</b>
+                    <small>Email · LI · Phone</small>
+                  </div>
+
+                  <i class="tw-earr" aria-hidden="true">→</i>
+
+                  <div class="tw-estep hi">
+                    <span class="tw-esic" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0B3D2E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="m9 10 2 2 4-4"/></svg>
+                    </span>
+                    <b>Replies & vet</b>
+                    <small>SDR + 5/5 check</small>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Tactile Handoff Connector -->
+              <div class="tw-pass">
+                <i class="tw-pass-line" aria-hidden="true"></i>
+                <span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1F7A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                  Handed to your team's calendar — reps just close
+                </span>
+                <i class="tw-pass-line" aria-hidden="true"></i>
+              </div>
+
+              <!-- 2. What Your Team Sees: One Calm Calendar + Briefed Invite -->
               <div class="tw-calwin">
                 <div class="tw-winbar">
                   <span class="tw-wdots"><i></i><i></i><i></i></span>
@@ -101,41 +167,26 @@ export function renderTwoWaysSection($) {
                     </div>
                   `)}
                 </div>
-              </div>
 
-              <!-- Realistic Calendar Invite Popover Card -->
-              <div class="tw-invite">
-                <div class="tw-invh">
-                  <span class="tw-av">MC</span>
+                <!-- Attached Brief Footer Inside Calendar -->
+                <div class="tw-calbrief">
+                  <span class="tw-av sm">MC</span>
                   <div class="tw-invt">
                     <b>Maya Chen · CISO, Northstar</b>
-                    <span>Tue 11:00 – 11:30 AM · Google Meet</span>
+                    <span>Tue 11:00 AM · $32M Series B · Brief attached</span>
                   </div>
                   <span class="tw-join">
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+                    <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
                     Join
                   </span>
                 </div>
-                <div class="tw-invtags">
-                  <span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
-                    5/5 fit verified
-                  </span>
-                  <span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1F7A5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
-                    $32M Series B
-                  </span>
-                  <span>
-                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1F7A5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
-                    Brief attached
-                  </span>
-                </div>
               </div>
+
             </div>
           </div>
 
           <!-- ============================================================
-               OLD WAY: REALISTIC OVERWHELMED DESKTOP OF 5 LAYERED WINDOWS
+               OLD WAY: REALISTIC OVERWHELMED DESKTOP OF 4 LAYERED WINDOWS
                ============================================================ -->
           <div class="twstage st-old">
             <div class="tw-desk-mess">
