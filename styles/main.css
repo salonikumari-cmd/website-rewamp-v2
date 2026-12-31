@@ -2595,12 +2595,19 @@ section.om{padding:68px 20px;background:#fff;border-top:1px solid #EBF0ED}
   .twcopy-stack h3{font-size:24px}
   .twcopy-stack p{font-size:14px;max-width:none}
   .twfoot-line{font-size:13px;padding-top:12px}
-  .twright{padding:26px 12px 22px}
-  .twloop,.twloop-pill{display:none}
-  .twbranches{height:24px}
-  .twtray{padding:9px 9px 10px;border-radius:14px}
-  .twtray-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
-  .twtool{min-height:34px;font-size:12px}
+  .twright{padding:22px 12px 22px}
+  .twsimple-loop,.twsimple-tag{display:none}
+  .twsimple-card{padding:14px 0 4px}
+  .twnode-agent.hero{padding:10px 14px 10px 11px;max-width:100%}
+  .twag-hero-txt b{font-size:13px}
+  .twag-hero-txt small{font-size:11px}
+  .twmaze{padding:7px 8px 6px;gap:5px}
+  .twmaze-loops span{font-size:8.5px;padding:3px 5px}
+  .twm-tier{padding:4px 6px 5px}
+  .twm-lbl{font-size:8px}
+  .twm-chips{gap:3.5px}
+  .twm-chip{font-size:9.8px;padding:2px 5px}
+  .twm-chip i{font-size:8px;padding:1px 3px}
   .twglass{padding:11px 9px 10px;border-radius:15px}
   .twgh{margin-bottom:8px}
   .twgt{font-size:12px}
