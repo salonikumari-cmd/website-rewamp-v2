@@ -1,46 +1,26 @@
-/* Two Ways to Grow — Simple SuprGTM Flow vs. Tangled 22-Step Old Way (#two-ways) */
+/* Two Ways to Grow — Realistic Cluttered Desktop vs. One Calm Calendar (#two-ways) */
 import { html } from '../scripts/runtime.js';
 
-const WEEK = [
-  ['MON', 0, [['Selling', 's'], ['Legwork', 'l']], [['Selling', 's'], ['Legwork', 'l']], [['Handoff', 'h'], ['Legwork', 'l']]],
-  ['TUE', 1, [['Selling', 's'], ['Legwork', 'l']], [['Selling', 's'], ['Demo', 'd']],    [['Selling', 's'], ['Legwork', 'l']]],
-  ['WED', 2, [['Selling', 's'], ['Legwork', 'l']], [['Selling', 's'], ['Legwork', 'l']], [['Selling', 's'], ['Legwork', 'l']]],
-  ['THU', 3, [['Handoff', 'h'], ['Legwork', 'l']], [['Selling', 's'], ['Legwork', 'l']], [['Selling', 's'], ['Call', 'd']]],
-  ['FRI', 4, [['Selling', 's'], ['Legwork', 'l']], [['Selling', 's'], ['Legwork', 'l']], [['Selling', 's'], ['Legwork', 'l']]]
-];
-
-const OLD_TIERS = [
-  ['SETUP, HIRING & TOOL SPRAWL', [
-    ['01', 'Write JD & interview'],
-    ['02', '90-day SDR onboarding'],
-    ['03', 'Buy 6+ data & send tools'],
-    ['04', 'Buy secondary domains'],
-    ['05', 'Configure SPF / DKIM / DMARC'],
-    ['06', '21-day inbox warm-up']
+const CAL_DAYS = [
+  ['Mon 12', [
+    { top: '10%', h: '34%', co: 'Halcyon Pay', who: 'VP Sales · 10a' },
+    { top: '56%', h: '32%', co: 'Brightwave', who: 'CRO · 2p' }
   ]],
-  ['DAILY HUNTING, SCRAPING & TAB-JUMPING', [
-    ['07', 'Export raw CSV lists'],
-    ['08', 'Dedupe against CRM'],
-    ['09', 'Scrub bounced emails'],
-    ['10', '23 browser tabs / account'],
-    ['11', 'Read funding & job posts'],
-    ['12', 'Guess decision-maker'],
-    ['13', 'Hunt direct dial #s']
+  ['Tue 13', [
+    { top: '20%', h: '36%', co: 'Northstar', who: 'CISO · 11a', sel: true },
+    { top: '66%', h: '28%', co: 'Kestrel', who: 'Demo · 3p' }
   ]],
-  ['MANUAL WRITING, CHASING & CRM BABYSITTING', [
-    ['14', 'Rewrite cold intros'],
-    ['15', 'Stitch 5-step email bumps'],
-    ['16', 'Manual LinkedIn requests'],
-    ['17', 'Cold call blocks'],
-    ['18', 'Chase ghosted replies'],
-    ['19', 'Fix spam placement drops'],
-    ['20', 'Log CRM stages by hand']
+  ['Wed 14', [
+    { top: '14%', h: '32%', co: 'Lumen Grid', who: 'VP Eng · 10:30a' },
+    { top: '54%', h: '34%', co: 'Orbit Health', who: 'COO · 2p' }
   ]],
-  ['MANAGER OVERHEAD & PIPELINE LEAKAGE', [
-    ['21', 'Sit on unqualified calls'],
-    ['22', 'Reschedule no-shows'],
-    ['23', 'Rewrite failing scripts'],
-    ['24', 'Friday pipeline post-mortem']
+  ['Thu 15', [
+    { top: '22%', h: '32%', co: 'Veridian', who: 'CHRO · 11a' },
+    { top: '64%', h: '30%', co: 'Crestline', who: 'Proposal · 3:30p' }
+  ]],
+  ['Fri 16', [
+    { top: '10%', h: '34%', co: 'Solace AI', who: 'Founder · 10a' },
+    { top: '52%', h: '34%', co: 'Meridian', who: 'Closing · 1:30p' }
   ]]
 ];
 
@@ -48,21 +28,19 @@ export function renderTwoWaysSection($) {
   return html`<section id="two-ways" class="tw">
   <div class="twin">
     <div class="twsplit ${$('twMode')}" onMouseEnter=${$('twIn')} onMouseLeave=${$('twOut')}>
-      <!-- Fin.ai-style subtle 4-corner architectural registration marks -->
       <div class="twdots" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-
-      <!-- Full-sheet luminous high-key watercolor paper washes (crossfade smoothly) -->
       <span class="twbg bg-new" aria-hidden="true"></span>
       <span class="twbg bg-old" aria-hidden="true"></span>
       <span class="twgrain" aria-hidden="true"></span>
 
+      <!-- Left Editorial Column -->
       <div class="twleft">
         <div class="twl-top">
           <p class="wkk">Two ways to grow</p>
           <h2>Only one ends in <em>more closed deals.</em></h2>
           <div class="twswitch" role="tablist" aria-label="Two ways to grow">
             <button type="button" role="tab" class="twsw me ${$('tw1')}" aria-selected=${$('twa1')} onClick=${$('twg1')}>
-              <span class="twdot"></span><span>The new way</span><i class="twprog" aria-hidden="true"></i>
+              <span class="twdot"></span><span>With SuprGTM</span><i class="twprog" aria-hidden="true"></i>
             </button>
             <button type="button" role="tab" class="twsw old ${$('tw0')}" aria-selected=${$('twa0')} onClick=${$('twg0')}>
               <span class="twdot"></span><span>The old way</span><i class="twprog" aria-hidden="true"></i>
@@ -73,126 +51,167 @@ export function renderTwoWaysSection($) {
         <div class="twl-bot">
           <div class="twstack twcopy-stack">
             <div class="twlayer l-new">
-              <span class="twcount ok">2 simple steps for your team</span>
               <h3>Grow by freeing your team</h3>
-              <p>Share your ICP once. SuprGTM runs the entire engine behind the scenes, and your reps spend their week closing.</p>
+              <p>Your reps open one calm calendar of vetted buyer calls, each with a brief attached. Everything before the invite already happened.</p>
             </div>
             <div class="twlayer l-old">
-              <span class="twcount bad">24 manual steps & reset loops</span>
-              <h3>Grow by adding more work</h3>
-              <p>Hiring, 6+ tools, DNS setup, 23 tabs per account, spam fires, and CRM admin—leaving deals to whatever hours remain.</p>
+              <h3>Grow by piling on legwork</h3>
+              <p>Nineteen open tabs, half-built spreadsheets, spam drops, and unanswered bumps—squeezing actual selling into whatever Friday hours remain.</p>
             </div>
           </div>
-          <p class="twfoot-line">Piling legwork on people doesn't scale. <b>An engine does, with you steering.</b></p>
+          <p class="twfoot-line">Adding people to legwork doesn't scale. <b>An engine does, with your team steering.</b></p>
         </div>
       </div>
 
+      <!-- Right Visual Workspace Stage -->
       <div class="twright">
-        <div class="twflow-wrap">
-          <!-- Dual-Stage Upper Comparison: Effortless 2-Node SuprGTM Line vs. Tangled 24-Step Old Way Maze -->
-          <div class="twstages">
+        <div class="twstages">
 
-            <!-- STAGE A: THE NEW WAY (Ultra-Simple, Calm, Spacious Straight Line) -->
-            <div class="twstage st-new">
-              <div class="twsimple-card">
-                <svg class="twsimple-loop" viewBox="0 0 180 188" fill="none" aria-hidden="true">
-                  <path d="M56 172 H18 Q8 172 8 162 V24 Q8 14 18 14 H168" stroke="rgba(11,61,46,.22)" stroke-width="1.25" />
-                  <path class="twpulse" d="M56 172 H18 Q8 172 8 162 V24 Q8 14 18 14 H168" stroke="#1F7A5A" stroke-width="1.8" stroke-linecap="round" />
-                  <path d="M163 10 L170 14 L163 18" stroke="rgba(11,61,46,.5)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-                <span class="twsimple-tag">Wins sharpen targeting</span>
-
-                <div class="twnode-pill lg">
-                  <span class="twstep-n">01</span>
-                  <span>You share your ICP brief</span>
-                </div>
-
-                <span class="twstem tall" aria-hidden="true"><i></i></span>
-
-                <div class="twnode-agent hero">
-                  <span class="twag-ic" aria-hidden="true">
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 6 6 6-6 6M13 6l6 6-6 6"/></svg>
+          <!-- ============================================================
+               NEW WAY: ONE CALM, REALISTIC AE CALENDAR + PRE-CALL BRIEF
+               ============================================================ -->
+          <div class="twstage st-new">
+            <div class="tw-desk-clean">
+              <div class="tw-calwin">
+                <div class="tw-winbar">
+                  <span class="tw-wdots"><i></i><i></i><i></i></span>
+                  <span class="tw-wtab">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#1F7A5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                    <b>Calendar</b>
+                    <span>Jan 12 – 16</span>
                   </span>
-                  <div class="twag-hero-txt">
-                    <b>SuprGTM runs everything</b>
-                    <small>AI agents + GTM operators handle all research, signals, outreach & replies</small>
+                  <span class="tw-wbadge ok">10 buyer calls</span>
+                </div>
+
+                <div class="tw-calgrid">
+                  <div class="tw-times" aria-hidden="true">
+                    <span>10a</span><span>12p</span><span>2p</span><span>4p</span>
                   </div>
-                </div>
-
-                <span class="twstem tall" aria-hidden="true"><i style="animation-delay:.45s"></i></span>
-
-                <div class="twho-pill ok">02 · Vetted invite + brief lands on your calendar</div>
-                <span class="twstem sm" aria-hidden="true"><i style="animation-delay:.8s"></i></span>
-              </div>
-            </div>
-
-            <!-- STAGE B: THE OLD WAY (Dense 24-Step Tangled Operational Web & Failure Loops) -->
-            <div class="twstage st-old">
-              <div class="twmaze">
-                <!-- Crisscrossing tangled dependency web & loop-back wires -->
-                <svg class="twmaze-wires" viewBox="0 0 500 320" preserveAspectRatio="none" aria-hidden="true">
-                  <g stroke="rgba(143,50,11,.24)" stroke-width="1.15" fill="none">
-                    <path d="M55 24 C140 62, 30 92, 120 124 S260 88, 340 132 S160 198, 250 226" />
-                    <path d="M435 28 C330 74, 465 104, 370 136 S205 166, 115 204 S310 258, 250 298" />
-                    <path d="M185 26 V294 M315 26 V294" stroke-dasharray="3 3" />
-                    <path d="M18 196 H6 V22 H92" />
-                    <path d="M482 246 H494 V76 H418" />
-                    <path d="M74 84 L412 152 M418 84 L82 156 M96 164 L396 238 M398 164 L104 238" stroke-opacity=".55" />
-                  </g>
-                  <path class="twmaze-pulse" d="M55 24 C140 62, 30 92, 120 124 S260 88, 340 132 S160 198, 250 298" stroke="#D95B26" stroke-width="1.6" fill="none" />
-                  <path class="twmaze-pulse d2" d="M482 246 H494 V76 H418 L82 156 L396 238" stroke="#D95B26" stroke-width="1.5" fill="none" />
-                </svg>
-
-                <!-- Failure & Reset Loop Alerts -->
-                <div class="twmaze-loops">
-                  <span>↻ Rep quits — reset 90d</span>
-                  <span>⚠ Domain spam >38%</span>
-                  <span>↻ Stale CSVs & bounces</span>
-                </div>
-
-                ${OLD_TIERS.map(([lbl, items]) => html`
-                  <div class="twm-tier">
-                    <em class="twm-lbl">${lbl}</em>
-                    <div class="twm-chips">
-                      ${items.map(([n, txt]) => html`<span class="twm-chip"><i>${n}</i>${txt}</span>`)}
-                    </div>
-                  </div>
-                `)}
-
-                <div class="twm-choke">
-                  <span class="twho-pill bad">Whatever hours remain at 4:30 PM Friday</span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Shared Bottom Outcome: Frosted Paper A Rep's Week (Staggered Mon -> Fri Wave) -->
-          <div class="twglass">
-            <div class="twgh">
-              <span class="twgt">
-                <i class="twgdot"></i>
-                <b>A rep's week</b>
-              </span>
-              <div class="twgstat twstack">
-                <span class="twlayer l-new">13 selling · 2 handoffs</span>
-                <span class="twlayer l-old">2 selling · 13 legwork</span>
-              </div>
-            </div>
-            <div class="twgdays">
-              ${WEEK.map(([day, dIdx, r0, r1, r2]) => html`
-                <div class="twgcol" style="--wd:${dIdx * 55}ms">
-                  <em>${day}</em>
-                  ${[r0, r1, r2].map(([nSlot, oSlot]) => html`
-                    <div class="twgs-wrap">
-                      <span class="twgs new-f ${nSlot[1]}">${nSlot[0]}</span>
-                      <span class="twgs old-f ${oSlot[1]}">${oSlot[0]}</span>
+                  ${CAL_DAYS.map(([dName, evs]) => html`
+                    <div class="tw-cday">
+                      <em>${dName}</em>
+                      <div class="tw-cslot">
+                        ${evs.map((ev) => html`
+                          <div class="tw-cev ${ev.sel ? 'sel' : ''}" style="top:${ev.top};height:${ev.h}">
+                            <b>${ev.co}</b>
+                            <span>${ev.who}</span>
+                          </div>
+                        `)}
+                      </div>
                     </div>
                   `)}
                 </div>
-              `)}
+              </div>
+
+              <!-- Realistic Calendar Invite Popover Card -->
+              <div class="tw-invite">
+                <div class="tw-invh">
+                  <span class="tw-av">MC</span>
+                  <div class="tw-invt">
+                    <b>Maya Chen · CISO, Northstar</b>
+                    <span>Tue 11:00 – 11:30 AM · Google Meet</span>
+                  </div>
+                  <span class="tw-join">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+                    Join
+                  </span>
+                </div>
+                <div class="tw-invtags">
+                  <span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1F7A5A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg>
+                    5/5 fit verified
+                  </span>
+                  <span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1F7A5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg>
+                    $32M Series B
+                  </span>
+                  <span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#1F7A5A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+                    Brief attached
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
+
+          <!-- ============================================================
+               OLD WAY: REALISTIC OVERWHELMED DESKTOP OF 5 LAYERED WINDOWS
+               ============================================================ -->
+          <div class="twstage st-old">
+            <div class="tw-desk-mess">
+
+              <!-- Window 1: Browser crammed with 19 tabs + half-broken CSV spreadsheet -->
+              <div class="tw-mwin w-csv">
+                <div class="tw-mtabs" aria-hidden="true">
+                  <span class="on"><i class="f-csv"></i>leads_v4_final.csv</span>
+                  <span><i class="f-in">in</i>Sales Nav (23)</span>
+                  <span><i class="f-ml"></i>Bounces (14)</span>
+                  <span><i class="f-dn"></i>SPF / DKIM</span>
+                  <span><i class="f-cr"></i>CRM</span>
+                  <em class="tw-mplus">+14</em>
+                </div>
+                <div class="tw-csv">
+                  <div class="tw-csvh"><span>Account</span><span>Buyer</span><span>Email</span><span>Status</span></div>
+                  <div class="tw-csvr"><span>Northstar</span><span>—</span><em>?</em><b class="b-err">Bounced</b></div>
+                  <div class="tw-csvr"><span>Kestrel</span><span>Wrong VP</span><em>—</em><b class="b-warn">No reply</b></div>
+                  <div class="tw-csvr"><span>Halcyon</span><span class="tw-cell-cur">typing…</span><em>?</em><b class="b-mute">Row 4 / 500</b></div>
+                </div>
+              </div>
+
+              <!-- Middle 2-up overlapping mini-windows: Domain Spam Drop + Unanswered Bump Draft -->
+              <div class="tw-mrow">
+                <!-- Window 2: Domain Deliverability Warning -->
+                <div class="tw-mwin w-spam">
+                  <div class="tw-mwh">
+                    <span class="tw-rdot"></span>
+                    <b>Deliverability</b>
+                    <em>38% spam</em>
+                  </div>
+                  <svg class="tw-spark" viewBox="0 0 160 40" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M0 12 H160 M0 28 H160" stroke="#F1ECE8" stroke-width="1"/>
+                    <polyline points="2,8 28,10 54,13 80,19 106,25 132,31 158,36" fill="none" stroke="#D94E28" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <polygon points="2,40 2,8 28,10 54,13 80,19 106,25 132,31 158,36 158,40" fill="rgba(217,78,40,.12)"/>
+                  </svg>
+                  <div class="tw-mwf"><span>2 domains paused</span><b>Fix DNS</b></div>
+                </div>
+
+                <!-- Window 3: Unanswered Sequence & SDR Turnover -->
+                <div class="tw-mwin w-seq">
+                  <div class="tw-mwh">
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7A6A60" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                    <b>Follow-up #4</b>
+                    <em>0.4% reply</em>
+                  </div>
+                  <p class="tw-draft">"Hi <code class="tw-tok">{{first_name}}</code>, just bumping this to the top of your inbox…"</p>
+                  <div class="tw-ramp">
+                    <span class="tw-av sm off">JR</span>
+                    <div class="tw-rampt">
+                      <span>SDR #1 quit · New hire Day 12/90</span>
+                      <i><u style="width:15%"></u></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Window 4: Their Actual Choked Mon-Fri Calendar Strip -->
+              <div class="tw-mwin w-week">
+                <div class="tw-mwh">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#7A6A60" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/></svg>
+                  <b>Rep's calendar this week</b>
+                  <span class="tw-wbadge bad">Only 2 calls</span>
+                </div>
+                <div class="tw-oldweek">
+                  <div class="tw-owd"><em>Mon</em><span class="ow-l"><i class="ic-tbl"></i>Lists</span><span class="ow-l"><i class="ic-sr"></i>23 tabs</span></div>
+                  <div class="tw-owd"><em>Tue</em><span class="ow-l"><i class="ic-ml"></i>Bumps</span><span class="ow-g">2p Demo</span></div>
+                  <div class="tw-owd"><em>Wed</em><span class="ow-l"><i class="ic-tbl"></i>Scrub</span><span class="ow-l"><i class="ic-ge"></i>CRM</span></div>
+                  <div class="tw-owd"><em>Thu</em><span class="ow-l"><i class="ic-ml"></i>Chasing</span><span class="ow-g">4p Intro</span></div>
+                  <div class="tw-owd"><em>Fri</em><span class="ow-l"><i class="ic-ge"></i>Spam fix</span><span class="ow-l"><i class="ic-sr"></i>Review</span></div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
         </div>
       </div>
     </div>
